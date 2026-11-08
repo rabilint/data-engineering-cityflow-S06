@@ -13,3 +13,11 @@ __pycache__/
 *.py[cod]
 дан?/ 
 дан?/ 
+
+# Lab04
+.env.lab04
+data/lab04_variant/
+data/raw/lab04/
+04-ingestion/
+*.log
+.DS_Store

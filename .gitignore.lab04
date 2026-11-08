@@ -1,0 +1,8 @@
+# Додайте ці правила у свій .gitignore.
+.env.lab04
+.venv/
+__pycache__/
+.pytest_cache/
+data/lab04_variant/
+data/raw/lab04/
+*.log
