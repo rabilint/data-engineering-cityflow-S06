@@ -82,3 +82,35 @@ python src/lab04/main.py verify
 ```sql
 -- sql/lab04/01_verify.sql
 ```
+
+---
+
+## Лабораторна робота 5: Контракт якості даних, Quarantine та публікація
+
+### Версії середовища
+- Python `3.14.2`
+- PostgreSQL `16.15`
+- Залежності: `lab5/lab05/requirements.txt` (`psycopg 3.3.8`, `pytest 9.1.1`)
+
+### Команди запуску (без секретів)
+1. Встановіть змінну підключення до БД у терміналі:
+   ```powershell
+   $env:DATABASE_URL="postgresql://<user>:<password>@localhost:5432/<database>"
+   ```
+2. Підготовка експорту та схем (`quality`, `quarantine`, `validated`):
+   ```bash
+   python lab5/lab05/export_sources.py --student S06 --out lab5/runtime/source_01
+   python lab5/lab05/inspect_export.py lab5/runtime/source_01
+   python lab5/lab05/run_sql.py lab5/lab05/05_schema.sql
+   ```
+3. Запуск тестів без БД:
+   ```bash
+   python -m pytest -q tests/lab05
+   ```
+4. Запуск конвеєра якості та публікації:
+   ```bash
+   python -m pipeline quality --student S06 --input lab5/runtime/source_01 --reference-time 2026-09-08T08:00:00Z
+   ```
+   - Додаткові прапорці: `--dry-run` (без запису в БД), `--scope test` (без публікації в `validated`), `--fail-before-commit` (перевірка відкату транзакції).
+   - Коди завершення: `0` — `PASS` або `WARN`; `1` — `BLOCKED` або `FAILED`.
+

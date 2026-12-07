@@ -1,0 +1,19 @@
+source_batch_id,source_available_at,customer_id,full_name,email,phone,city,service_zone_id,registered_at,customer_status,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000307,Nazar Havryliuk,s04.customer000307@example.test,+380739779160,Kharkiv,KHA-Z03,2026-02-27T22:00:00.169388115Z,active,2026-09-24T05:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000453,Marko Kravets,s04.customer000453@example.test,+380991879591,Kyiv,KYI-Z01,2024-08-12T07:00:27.779890463Z,active,2026-09-23T07:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000103,Marko Petrenko,s04.customer000103@example.test,+380672408944,Kyiv,KYI-Z01,2025-12-29T03:17:39.023803431Z,active,2026-09-23T17:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000301,Marta Shevchenko,s04.customer000301@example.test,+380685573046,Kyiv,KYI-Z03,2025-09-23T20:32:41.795467406Z,active,2026-09-24T20:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000353,Anna Bondarenko,s04.customer000353@example.test,+380954180765,Lviv,LVI-Z03,2025-07-07T03:03:46.897777740Z,active,2026-09-24T02:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000477,Denys Vasylenko,s04.customer000477@example.test,+380670863608,Dnipro,DNI-Z01,2025-11-25T05:36:28.692063237Z,suspended,2026-09-22T16:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000092,Roman Petrenko,s04.customer000092@example.test,+380667930450,Dnipro,DNI-Z02,2024-08-10T23:37:33.679486820Z,active,2026-09-23T13:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000449,Anna Savchenko,s04.customer000449@example.test,+380683051911,Lviv,LVI-Z04,2025-04-28T05:41:49.917992479Z,active,2026-09-24T21:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000433,Iryna Kravchenko,s04.customer000433@example.test,+380961773335,Odesa,ODE-Z02,2026-06-01T02:35:25.890842554Z,active,2026-09-24T10:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000615,Nazar Kravets,s04.customer000615@example.test,+380501139922,Kyiv,KYI-Z02,2026-04-09T08:25:23.615475194Z,suspended,2026-09-24T03:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000267,Tetiana Bondarenko,s04.customer000267@example.test,+380735829981,Lviv,LVI-Z02,2026-08-09T02:53:51.172361Z,active,2026-09-24T01:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000774,Marta Kravets,s04.customer000774@example.test,+380978336158,Lviv,LVI-Z03,2025-04-14T01:08:37.002081060Z,active,2026-09-22T08:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000708,Volodymyr Bondarenko,s04.customer000708@example.test,+380934376712,Odesa,ODE-Z01,2025-11-02T02:50:51.482869535Z,active,2026-09-24T16:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000049,Artem Havryliuk,s04.customer000049@example.test,+380936534110,Kharkiv,KHA-Z02,2025-10-10T23:39:51.207399428Z,active,2026-09-22T08:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000354,Sofiia Petrenko,s04.customer000354@example.test,+380967964550,Dnipro,DNI-Z02,2025-01-14T20:09:41.487919792Z,active,2026-09-24T18:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000416,Anna Bondarenko,s04.customer000416@example.test,+380674341762,Odesa,ODE-Z02,2026-05-19T17:51:09.785120947Z,active,2026-09-24T05:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000762,Yaroslav Polishchuk,s04.customer000762@example.test,+380998349159,Kyiv,KYI-Z04,2024-06-27T03:46:53.387054089Z,active,2026-09-23T00:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-C000312,Andrii Tkachenko,s04.customer000312@example.test,+380993400329,Odesa,ODE-Z02,2025-04-14T10:44:18.476640393Z,active,2026-09-23T05:00:00Z,address_change

@@ -1,0 +1,31 @@
+source_batch_id,source_available_at,product_id,merchant_id,product_name,category,unit_price_uah,is_active,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000287,S08-M00024,Shrimp Set,sushi,259.46,True,2026-09-24T06:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000396,S08-M00033,Leash,pet_accessories,543.25,True,2026-09-23T10:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000087,S08-M00007,Rice Bowl,ready_meals,116.89,False,2026-09-24T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000094,S08-M00007,Water,beverages,26.58,True,2026-09-25T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000366,S08-M00030,Wholegrain Bread,bakery,136.55,True,2026-09-23T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000190,S08-M00015,Cheesecake,desserts,197.41,True,2026-09-22T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000231,S08-M00019,Classic Burger,burgers,308.06,True,2026-09-22T15:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000465,S08-M00037,Classic Burger,burgers,221.64,True,2026-09-23T02:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000189,S08-M00015,Shrimp Set,sushi,335.69,True,2026-09-23T12:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000101,S08-M00008,Caesar Salad,salads,145.25,True,2026-09-24T23:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000303,S08-M00025,Energy Drink,beverages,46.21,True,2026-09-22T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000503,S08-M00040,Toothpaste,personal_care,165.04,True,2026-09-24T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000330,S08-M00027,Baguette,bakery,78.78,True,2026-09-24T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000326,S08-M00027,Sourdough Bread,bakery,58.05,True,2026-09-24T14:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000055,S08-M00005,Tiramisu,desserts,189.82,True,2026-09-23T06:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000011,S08-M00001,Greek Salad,salads,268.1,True,2026-09-23T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000138,S08-M00011,Mineral Water,beverages,69.01,True,2026-09-24T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000247,S08-M00021,Sourdough Bread,bakery,39.54,True,2026-09-22T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000128,S08-M00010,Brownie,desserts,114.74,True,2026-09-23T12:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000291,S08-M00024,Chicken Burger,burgers,205.4,True,2026-09-24T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000293,S08-M00024,Caesar Salad,salads,148.92,True,2026-09-23T13:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000521,S08-M00041,Salmon Roll,sushi,257.97,False,2026-09-23T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000493,S08-M00039,Cappuccino,coffee,121.92,True,2026-09-23T20:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000284,S08-M00023,Green Bowl,salads,217.72,True,2026-09-22T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000254,S08-M00021,Kefir 1L,dairy,175.76,True,2026-09-22T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000261,S08-M00022,Juice,beverages,76.07,True,2026-09-24T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000334,S08-M00027,Trash Bags,household,299.31,True,2026-09-23T17:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000145,S08-M00012,Potatoes 2kg,produce,39.75,True,2026-09-22T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000226,S08-M00019,Apple Pie,desserts,193.02,True,2026-09-25T07:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S08-P000025,S08-M00002,Green Bowl,salads,219.74,True,2026-09-23T16:00:00Z,price_or_status_change

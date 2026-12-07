@@ -1,0 +1,19 @@
+source_batch_id,source_available_at,customer_id,full_name,email,phone,city,service_zone_id,registered_at,customer_status,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000160,Artem Polishchuk,s09.customer000160@example.test,+380630186982,Kharkiv,KHA-Z02,2025-03-25T18:20:14.327712966Z,active,2026-09-25T07:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000251,Marko Havryliuk,s09.customer000251@example.test,+380673591523,Odesa,ODE-Z03,2026-04-12T09:13:12.518192474Z,active,2026-09-24T23:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000062,Taras Marchenko,s09.customer000062@example.test,+380633101780,Lviv,LVI-Z02,2024-07-09T17:41:54.015598882Z,active,2026-09-23T16:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000485,Viktor Kovalchuk,s09.customer000485@example.test,+380506002125,Dnipro,DNI-Z02,2026-03-14T07:36:12.070783629Z,active,2026-09-23T08:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000543,Ivan Polishchuk,s09.customer000543@example.test,+380977694665,Lviv,LVI-Z02,2026-08-27T15:34:04.904762657Z,active,2026-09-24T21:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000359,Viktor Kravets,s09.customer000359@example.test,+380686673398,Kyiv,KYI-Z05,2024-11-30T23:05:08.395027603Z,active,2026-09-22T17:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000375,Roman Tkachenko,s09.customer000375@example.test,+380688062521,Odesa,ODE-Z02,2026-04-22T03:12:15.134658605Z,active,2026-09-24T22:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000576,Ivan Oliinyk,s09.customer000576@example.test,+380667939114,Kyiv,KYI-Z03,2025-10-20T00:59:52.362224164Z,active,2026-09-23T08:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000007,Oleh Moroz,s09.customer000007@example.test,+380673912366,Dnipro,DNI-Z03,2026-05-11T03:40:51.697730390Z,inactive,2026-09-23T06:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000731,Oleh Moroz,s09.customer000731@example.test,+380738788886,Kyiv,KYI-Z01,2026-07-29T17:45:08.196261728Z,active,2026-09-23T14:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000515,Olena Hnatiuk,s09.customer000515@example.test,+380984378363,Odesa,ODE-Z01,2025-07-10T15:22:36.347889856Z,active,2026-09-23T19:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000186,Artem Kovalchuk,s09.customer000186@example.test,+380975997649,Kyiv,KYI-Z02,2025-02-20T01:30:37.762110698Z,active,2026-09-23T14:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000601,Anna Yaremchuk,s09.customer000601@example.test,+380972488591,Odesa,ODE-Z02,2024-04-18T16:52:53.334809724Z,active,2026-09-24T02:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000579,Anna Kuzmenko,s09.customer000579@example.test,+380677408423,Kharkiv,KHA-Z01,2025-02-02T07:40:36.781553682Z,active,2026-09-23T15:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000656,Danylo Tkachenko,s09.customer000656@example.test,+380509003644,Lviv,LVI-Z01,2024-03-20T19:17:00.403645448Z,suspended,2026-09-23T01:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000446,Mykhailo Zakharchenko,s09.customer000446@example.test,+380936553792,Dnipro,DNI-Z01,2026-06-24T15:57:53.181322551Z,active,2026-09-23T22:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000396,Roman Hnatiuk,s09.customer000396@example.test,+380968066781,Odesa,ODE-Z01,2024-10-16T02:09:10.839231001Z,active,2026-09-23T18:00:00Z,address_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-C000793,Mykhailo Petrenko,s09.customer000793@example.test,+380733846850,Lviv,LVI-Z01,2024-08-25T20:45:59.353714012Z,active,2026-09-22T15:00:00Z,address_change

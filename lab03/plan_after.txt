@@ -1,0 +1,17 @@
+Index Scan using idx_lab03_cf_bench_merchant_created on bench_orders  (cost=42.88..50.90 rows=1 width=27) (actual time=0.044..0.060 rows=44 loops=1)
+  Index Cond: (((merchant_id)::text = ($0)::text) AND (created_at >= $1) AND (created_at < $2))
+  Buffers: shared hit=9
+  InitPlan 1 (returns $0)
+    ->  Seq Scan on bench_parameters  (cost=0.00..14.20 rows=420 width=146) (actual time=0.007..0.007 rows=1 loops=1)
+          Buffers: shared hit=1
+  InitPlan 2 (returns $1)
+    ->  Seq Scan on bench_parameters bench_parameters_1  (cost=0.00..14.20 rows=420 width=8) (actual time=0.002..0.002 rows=1 loops=1)
+          Buffers: shared hit=1
+  InitPlan 3 (returns $2)
+    ->  Seq Scan on bench_parameters bench_parameters_2  (cost=0.00..14.20 rows=420 width=8) (actual time=0.002..0.002 rows=1 loops=1)
+          Buffers: shared hit=1
+Planning:
+  Buffers: shared hit=95
+Planning Time: 1.638 ms
+Execution Time: 0.119 ms
+

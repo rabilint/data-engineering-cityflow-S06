@@ -21,3 +21,8 @@ data/raw/lab04/
 04-ingestion/
 *.log
 .DS_Store
+
+# Lab05
+runtime/
+lab5/runtime/
+config.local.json

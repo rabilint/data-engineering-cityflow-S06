@@ -1,0 +1,31 @@
+source_batch_id,source_available_at,product_id,merchant_id,product_name,category,unit_price_uah,is_active,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000121,S05-M00011,Thermometer,health,59.37,True,2026-09-22T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000002,S05-M00001,Paw Balm,pet_care,92.16,True,2026-09-24T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000366,S05-M00031,Tea,beverages,72.78,True,2026-09-24T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000422,S05-M00035,Tea,beverages,37.37,False,2026-09-23T02:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000461,S05-M00038,Leash,pet_accessories,583.97,True,2026-09-24T15:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000404,S05-M00034,Shrimp Set,sushi,229.72,False,2026-09-23T00:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000101,S05-M00009,Tissues,household,175.23,False,2026-09-25T00:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000342,S05-M00029,Potatoes 2kg,produce,22.13,True,2026-09-24T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000500,S05-M00041,Croissant,bakery,112.86,True,2026-09-22T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000144,S05-M00013,California Roll,sushi,277.84,True,2026-09-25T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000292,S05-M00025,Classic Burger,burgers,205.25,True,2026-09-24T15:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000141,S05-M00013,California Roll,sushi,238.68,True,2026-09-22T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000036,S05-M00003,Veggie Pizza,pizza,415.46,True,2026-09-23T13:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000043,S05-M00004,Americano,coffee,98.01,True,2026-09-24T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000320,S05-M00027,Butter,dairy,49.18,True,2026-09-22T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000009,S05-M00001,Collar,pet_accessories,180.74,True,2026-09-24T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000151,S05-M00014,Vitamin C,vitamins,180.28,True,2026-09-23T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000326,S05-M00028,Potato Chips,snacks,169.71,True,2026-09-24T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000378,S05-M00032,Veggie Roll,sushi,518.37,True,2026-09-24T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000032,S05-M00003,Salmon Roll,sushi,318.72,True,2026-09-22T14:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000060,S05-M00005,Greek Salad,salads,227.23,True,2026-09-23T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000258,S05-M00022,Sandwich,ready_meals,131.28,True,2026-09-22T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000475,S05-M00039,Sandwich,ready_meals,192.46,False,2026-09-23T06:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000122,S05-M00011,Skin Cream,personal_care,61.78,True,2026-09-22T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000293,S05-M00025,Classic Burger,burgers,183.24,True,2026-09-23T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000156,S05-M00014,Skin Cream,personal_care,51.08,True,2026-09-22T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000228,S05-M00020,Latte,coffee,102.17,True,2026-09-24T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000406,S05-M00034,Chicken Burger,burgers,354.44,True,2026-09-22T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000129,S05-M00012,Croissant,bakery,83.29,True,2026-09-24T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S05-P000210,S05-M00019,Sourdough Bread,bakery,59.3,True,2026-09-24T17:00:00Z,price_or_status_change

@@ -1,0 +1,31 @@
+source_batch_id,source_available_at,product_id,merchant_id,product_name,category,unit_price_uah,is_active,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000472,S06-M00040,Flea Care,pet_care,363.22,True,2026-09-23T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000223,S06-M00019,Pepperoni,pizza,278.54,True,2026-09-23T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000154,S06-M00013,Chocolate,snacks,111.49,True,2026-09-25T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000402,S06-M00035,Omega 3,vitamins,490.3,True,2026-09-23T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000229,S06-M00020,Greek Salad,salads,125.37,False,2026-09-23T17:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000046,S06-M00004,Pasta Box,ready_meals,216.79,False,2026-09-23T23:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000323,S06-M00028,Soup,ready_meals,238.29,True,2026-09-24T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000173,S06-M00015,Salmon Roll,sushi,246.72,True,2026-09-23T00:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000067,S06-M00006,Potatoes 2kg,produce,30.09,True,2026-09-24T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000141,S06-M00012,Avocado,produce,21.81,True,2026-09-25T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000492,S06-M00042,Croissant,pastries,147.87,True,2026-09-23T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000168,S06-M00015,Chicken Bowl,salads,137.85,True,2026-09-23T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000462,S06-M00040,Leash,pet_accessories,295.21,True,2026-09-24T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000049,S06-M00004,Sandwich,ready_meals,148.58,True,2026-09-23T07:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000324,S06-M00028,Juice,beverages,51.97,True,2026-09-24T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000445,S06-M00039,Chicken Bowl,salads,147.06,True,2026-09-24T00:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000221,S06-M00019,Cheesecake,desserts,154.7,False,2026-09-24T13:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000124,S06-M00011,Four Cheese,pizza,222.89,True,2026-09-22T13:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000442,S06-M00038,Baby Shampoo,baby_care,311.8,True,2026-09-24T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000266,S06-M00022,Sourdough Bread,bakery,49.65,True,2026-09-23T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000370,S06-M00031,Green Bowl,salads,122.9,True,2026-09-22T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000077,S06-M00007,Tomatoes 1kg,produce,92.54,True,2026-09-24T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000097,S06-M00009,Energy Drink,beverages,75.38,True,2026-09-25T02:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000030,S06-M00003,Cheesecake,cakes,126.94,True,2026-09-24T16:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000051,S06-M00005,Chicken Burger,burgers,157.87,False,2026-09-22T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000163,S06-M00014,Pet Shampoo,pet_care,281.22,True,2026-09-24T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000371,S06-M00032,Sandwich,ready_meals,89.37,True,2026-09-22T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000301,S06-M00025,Latte,coffee,103.67,True,2026-09-23T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000033,S06-M00003,Latte,coffee,106.85,True,2026-09-25T02:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S06-P000497,S06-M00042,Danish,pastries,110.86,True,2026-09-22T16:00:00Z,price_or_status_change
