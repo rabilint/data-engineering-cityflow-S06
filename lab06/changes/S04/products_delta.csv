@@ -1,0 +1,31 @@
+source_batch_id,source_available_at,product_id,merchant_id,product_name,category,unit_price_uah,is_active,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000157,S04-M00012,Chicken Bowl,salads,171.53,False,2026-09-23T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000135,S04-M00011,Batteries,household,230.24,False,2026-09-23T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000376,S04-M00032,Greek Salad,salads,201.01,True,2026-09-24T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000020,S04-M00002,Dish Soap,household,93.69,True,2026-09-22T10:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000472,S04-M00040,Cleaning Spray,household,86.05,True,2026-09-22T15:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000295,S04-M00024,Cappuccino,coffee,57.07,True,2026-09-24T07:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000251,S04-M00020,Baguette,bakery,50.95,False,2026-09-22T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000130,S04-M00010,Skin Cream,personal_care,93.27,False,2026-09-22T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000224,S04-M00018,Sourdough,bread,60.23,True,2026-09-24T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000182,S04-M00015,Cat Food,pet_food,346.37,False,2026-09-24T15:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000101,S04-M00008,Baguette,bread,39.58,True,2026-09-24T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000413,S04-M00036,Vitamin C,vitamins,161.42,True,2026-09-22T20:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000248,S04-M00020,Croissant,bakery,43.36,True,2026-09-23T02:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000048,S04-M00004,Shrimp Set,sushi,216.41,True,2026-09-23T07:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000423,S04-M00036,Pain Relief,health,366.91,True,2026-09-22T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000132,S04-M00011,Nuts,snacks,37.63,False,2026-09-25T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000193,S04-M00016,Latte,coffee,100.95,True,2026-09-24T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000238,S04-M00019,Baguette,bakery,26.36,False,2026-09-23T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000469,S04-M00040,Nuts,snacks,160.86,False,2026-09-24T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000093,S04-M00007,Juice,beverages,33.06,True,2026-09-23T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000188,S04-M00015,Treats,pet_food,93.45,True,2026-09-24T10:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000125,S04-M00010,Magnesium,vitamins,532.9,False,2026-09-24T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000322,S04-M00026,Chicken Burger,burgers,183.05,True,2026-09-24T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000382,S04-M00033,Orange Juice,beverages,129.91,True,2026-09-23T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000432,S04-M00037,Pet Shampoo,pet_care,325.22,True,2026-09-25T06:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000323,S04-M00026,California Roll,sushi,403.98,True,2026-09-24T07:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000311,S04-M00026,Chicken Pizza,pizza,247.35,True,2026-09-24T07:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000050,S04-M00004,Caesar Salad,salads,217.04,True,2026-09-22T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000494,S04-M00042,Chicken Burger,burgers,199.48,True,2026-09-22T12:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S04-P000154,S04-M00012,Margherita,pizza,289.42,True,2026-09-22T13:00:00Z,price_or_status_change

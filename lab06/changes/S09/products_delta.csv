@@ -1,0 +1,31 @@
+source_batch_id,source_available_at,product_id,merchant_id,product_name,category,unit_price_uah,is_active,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000029,S09-M00002,Croissant,pastries,54.55,False,2026-09-24T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000449,S09-M00039,Vitamin C,vitamins,188.77,True,2026-09-22T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000020,S09-M00002,Honey Cake,cakes,357.86,False,2026-09-23T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000230,S09-M00021,Honey Cake,cakes,165.93,True,2026-09-23T15:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000129,S09-M00011,Trash Bags,household,248.34,True,2026-09-23T12:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000204,S09-M00019,Wholegrain Bread,bakery,41.4,True,2026-09-23T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000321,S09-M00029,Danish,pastries,103.13,False,2026-09-22T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000293,S09-M00027,Greek Salad,salads,145.54,True,2026-09-23T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000034,S09-M00003,Toothpaste,personal_care,96.1,True,2026-09-25T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000031,S09-M00003,Shampoo,personal_care,226.39,True,2026-09-24T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000347,S09-M00031,Batteries,household,104.57,False,2026-09-24T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000328,S09-M00030,Bananas 1kg,produce,37.24,True,2026-09-23T07:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000163,S09-M00015,Classic Burger,burgers,227.82,True,2026-09-24T16:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000111,S09-M00010,Laundry Gel,household,170.89,False,2026-09-23T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000424,S09-M00037,Crackers,snacks,65.52,True,2026-09-24T00:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000126,S09-M00011,Tomatoes 1kg,produce,29.79,True,2026-09-22T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000292,S09-M00027,Chicken Burger,burgers,270.75,False,2026-09-25T00:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000288,S09-M00027,Salmon Roll,sushi,325.88,True,2026-09-24T23:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000455,S09-M00040,Baguette,bread,40.72,True,2026-09-23T14:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000241,S09-M00022,Leash,pet_accessories,590.38,True,2026-09-23T23:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000008,S09-M00001,Cheese Burger,burgers,159.23,False,2026-09-24T20:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000103,S09-M00009,Rice Bowl,ready_meals,80.44,True,2026-09-24T20:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000249,S09-M00023,Croissant,pastries,141.18,True,2026-09-24T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000376,S09-M00033,Baguette,bakery,64.89,False,2026-09-23T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000348,S09-M00031,Crackers,snacks,68.07,False,2026-09-22T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000301,S09-M00028,Avocado,produce,39.84,True,2026-09-23T15:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000461,S09-M00040,Berry Cake,cakes,198.46,False,2026-09-25T02:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000385,S09-M00034,Tomatoes 1kg,produce,39.45,True,2026-09-23T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000428,S09-M00038,Treats,pet_food,485.36,True,2026-09-25T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S09-P000344,S09-M00031,Tissues,household,322.35,True,2026-09-22T23:00:00Z,price_or_status_change

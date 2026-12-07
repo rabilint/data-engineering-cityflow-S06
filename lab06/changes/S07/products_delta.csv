@@ -1,0 +1,31 @@
+source_batch_id,source_available_at,product_id,merchant_id,product_name,category,unit_price_uah,is_active,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000470,S07-M00040,Apple Pie,desserts,148.83,True,2026-09-24T14:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000365,S07-M00031,Wholegrain Bread,bakery,92.54,True,2026-09-22T23:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000293,S07-M00024,Vitamin D,vitamins,254.37,True,2026-09-23T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000050,S07-M00004,Laundry Gel,household,245.02,True,2026-09-25T00:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000260,S07-M00022,Hand Soap,personal_care,96.61,True,2026-09-22T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000109,S07-M00010,Skin Cream,personal_care,73.01,True,2026-09-22T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000322,S07-M00027,Bandage Set,health,126.38,False,2026-09-23T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000415,S07-M00036,Bananas 1kg,produce,106.48,True,2026-09-22T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000443,S07-M00039,Apple Pie,desserts,93.0,True,2026-09-24T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000087,S07-M00008,Greek Salad,salads,139.57,False,2026-09-22T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000039,S07-M00003,Four Cheese,pizza,210.1,True,2026-09-24T00:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000016,S07-M00002,Bananas 1kg,produce,18.58,True,2026-09-23T21:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000334,S07-M00028,Croissant,pastries,78.33,True,2026-09-24T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000067,S07-M00006,Veggie Roll,sushi,231.57,True,2026-09-23T14:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000117,S07-M00011,Apple Pie,desserts,167.35,False,2026-09-24T06:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000035,S07-M00003,Cheese Burger,burgers,205.53,True,2026-09-23T08:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000273,S07-M00023,Treats,pet_food,378.84,False,2026-09-24T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000267,S07-M00022,Skin Cream,personal_care,166.74,True,2026-09-22T10:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000165,S07-M00014,Baby Cream,baby_care,657.57,True,2026-09-23T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000383,S07-M00033,Brownie,desserts,214.32,True,2026-09-24T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000030,S07-M00003,Apple Pie,desserts,153.78,True,2026-09-22T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000416,S07-M00036,Trash Bags,household,407.26,False,2026-09-25T01:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000345,S07-M00029,Vitamin C,vitamins,271.87,True,2026-09-22T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000303,S07-M00026,Cheesecake,cakes,341.47,False,2026-09-22T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000401,S07-M00035,Thermometer,health,286.59,True,2026-09-25T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000106,S07-M00009,Potatoes 2kg,produce,91.87,True,2026-09-24T06:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000333,S07-M00028,Croissant,pastries,87.22,False,2026-09-24T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000318,S07-M00027,Diapers,baby_care,526.0,True,2026-09-24T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000471,S07-M00041,Veggie Burger,burgers,234.98,True,2026-09-22T17:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S07-P000472,S07-M00041,Pepperoni,pizza,395.47,True,2026-09-23T16:00:00Z,price_or_status_change

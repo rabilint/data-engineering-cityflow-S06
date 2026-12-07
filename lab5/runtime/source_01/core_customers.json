@@ -1,0 +1,4796 @@
+[
+  {
+    "customer_id": "S06-C000001",
+    "full_name": "Roman Moroz",
+    "city": "Kyiv",
+    "registered_at": "2024-11-26T18:13:18.859859+02:00"
+  },
+  {
+    "customer_id": "S06-C000002",
+    "full_name": "Natalia Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-05-24T02:57:47.626627+03:00"
+  },
+  {
+    "customer_id": "S06-C000003",
+    "full_name": "Viktor Oliinyk",
+    "city": "Kharkiv",
+    "registered_at": "2024-10-20T19:43:24.424680+03:00"
+  },
+  {
+    "customer_id": "S06-C000004",
+    "full_name": "Volodymyr Kravets",
+    "city": "Lviv",
+    "registered_at": "2024-08-21T23:27:12.333817+03:00"
+  },
+  {
+    "customer_id": "S06-C000005",
+    "full_name": "Pavlo Melnyk",
+    "city": "Odesa",
+    "registered_at": "2025-11-13T01:36:49.574226+02:00"
+  },
+  {
+    "customer_id": "S06-C000006",
+    "full_name": "Tetiana Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2024-09-13T00:58:12.034807+03:00"
+  },
+  {
+    "customer_id": "S06-C000007",
+    "full_name": "Viktor Havryliuk",
+    "city": "Dnipro",
+    "registered_at": "2026-05-14T16:30:19.490073+03:00"
+  },
+  {
+    "customer_id": "S06-C000008",
+    "full_name": "Daria Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2026-02-08T07:09:35.438025+02:00"
+  },
+  {
+    "customer_id": "S06-C000009",
+    "full_name": "Yaroslav Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2025-08-05T06:28:56.898511+03:00"
+  },
+  {
+    "customer_id": "S06-C000010",
+    "full_name": "Oleh Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2025-06-23T04:59:58.471137+03:00"
+  },
+  {
+    "customer_id": "S06-C000011",
+    "full_name": "Viktoriia Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2024-09-22T15:43:20.310108+03:00"
+  },
+  {
+    "customer_id": "S06-C000012",
+    "full_name": "Pavlo Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-02-23T18:40:27.277912+02:00"
+  },
+  {
+    "customer_id": "S06-C000013",
+    "full_name": "Viktoriia Moroz",
+    "city": "Lviv",
+    "registered_at": "2026-05-01T18:20:57.586516+03:00"
+  },
+  {
+    "customer_id": "S06-C000014",
+    "full_name": "Marko Kravchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-01-02T09:31:52.941705+02:00"
+  },
+  {
+    "customer_id": "S06-C000015",
+    "full_name": "Mykhailo Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2026-02-01T11:37:24.979711+02:00"
+  },
+  {
+    "customer_id": "S06-C000016",
+    "full_name": "Daria Koval",
+    "city": "Lviv",
+    "registered_at": "2024-05-25T14:44:19.701493+03:00"
+  },
+  {
+    "customer_id": "S06-C000017",
+    "full_name": "Mariia Zakharchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-04-26T21:14:35.587387+03:00"
+  },
+  {
+    "customer_id": "S06-C000018",
+    "full_name": "Maksym Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2024-12-04T01:53:02.358714+02:00"
+  },
+  {
+    "customer_id": "S06-C000019",
+    "full_name": "Viktoriia Zakharchenko",
+    "city": "Dnipro",
+    "registered_at": "2026-04-04T07:24:38.794665+03:00"
+  },
+  {
+    "customer_id": "S06-C000020",
+    "full_name": "Oleksandr Voloshyn",
+    "city": "Dnipro",
+    "registered_at": "2026-07-12T14:49:01.921909+03:00"
+  },
+  {
+    "customer_id": "S06-C000021",
+    "full_name": "Pavlo Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-07-02T02:13:26.215024+03:00"
+  },
+  {
+    "customer_id": "S06-C000022",
+    "full_name": "Bohdan Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2024-12-03T08:08:58.593604+02:00"
+  },
+  {
+    "customer_id": "S06-C000023",
+    "full_name": "Maksym Marchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-04-04T15:46:02.350673+03:00"
+  },
+  {
+    "customer_id": "S06-C000024",
+    "full_name": "Anna Hnatiuk",
+    "city": "Lviv",
+    "registered_at": "2024-07-18T09:16:04.059253+03:00"
+  },
+  {
+    "customer_id": "S06-C000025",
+    "full_name": "Tetiana Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2025-02-09T21:08:25.620592+02:00"
+  },
+  {
+    "customer_id": "S06-C000026",
+    "full_name": "Oleksandr Moroz",
+    "city": "Kyiv",
+    "registered_at": "2025-02-19T10:46:09.051724+02:00"
+  },
+  {
+    "customer_id": "S06-C000027",
+    "full_name": "Oleh Kovalchuk",
+    "city": "Odesa",
+    "registered_at": "2025-07-02T15:47:32.641314+03:00"
+  },
+  {
+    "customer_id": "S06-C000028",
+    "full_name": "Artem Zakharchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-06-23T12:29:05.413532+03:00"
+  },
+  {
+    "customer_id": "S06-C000029",
+    "full_name": "Taras Polishchuk",
+    "city": "Odesa",
+    "registered_at": "2024-07-20T07:18:32.621893+03:00"
+  },
+  {
+    "customer_id": "S06-C000030",
+    "full_name": "Nazar Vasylenko",
+    "city": "Odesa",
+    "registered_at": "2025-07-23T12:38:07.340296+03:00"
+  },
+  {
+    "customer_id": "S06-C000031",
+    "full_name": "Iryna Boyko",
+    "city": "Lviv",
+    "registered_at": "2025-03-26T21:02:54.809787+02:00"
+  },
+  {
+    "customer_id": "S06-C000032",
+    "full_name": "Taras Koval",
+    "city": "Kyiv",
+    "registered_at": "2025-01-20T11:03:05.266019+02:00"
+  },
+  {
+    "customer_id": "S06-C000033",
+    "full_name": "Natalia Savchenko",
+    "city": "Lviv",
+    "registered_at": "2025-02-15T09:39:42.996425+02:00"
+  },
+  {
+    "customer_id": "S06-C000034",
+    "full_name": "Maksym Yaremchuk",
+    "city": "Lviv",
+    "registered_at": "2026-03-09T20:58:00.962718+02:00"
+  },
+  {
+    "customer_id": "S06-C000035",
+    "full_name": "Olena Petrenko",
+    "city": "Lviv",
+    "registered_at": "2024-12-20T16:29:42.830688+02:00"
+  },
+  {
+    "customer_id": "S06-C000036",
+    "full_name": "Viktor Moroz",
+    "city": "Lviv",
+    "registered_at": "2025-12-08T06:07:34.652798+02:00"
+  },
+  {
+    "customer_id": "S06-C000037",
+    "full_name": "Marta Vasylenko",
+    "city": "Odesa",
+    "registered_at": "2025-03-08T05:21:02.183573+02:00"
+  },
+  {
+    "customer_id": "S06-C000038",
+    "full_name": "Mariia Voloshyn",
+    "city": "Kyiv",
+    "registered_at": "2026-05-18T01:10:15.763338+03:00"
+  },
+  {
+    "customer_id": "S06-C000039",
+    "full_name": "Volodymyr Shevchenko",
+    "city": "Lviv",
+    "registered_at": "2025-11-28T18:30:44.307299+02:00"
+  },
+  {
+    "customer_id": "S06-C000040",
+    "full_name": "Artem Romanenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-18T16:03:48.136093+03:00"
+  },
+  {
+    "customer_id": "S06-C000041",
+    "full_name": "Marko Koval",
+    "city": "Lviv",
+    "registered_at": "2024-03-29T10:17:01.100355+02:00"
+  },
+  {
+    "customer_id": "S06-C000042",
+    "full_name": "Bohdan Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2026-08-15T20:29:16.809535+03:00"
+  },
+  {
+    "customer_id": "S06-C000043",
+    "full_name": "Daria Polishchuk",
+    "city": "Odesa",
+    "registered_at": "2026-04-14T23:06:55.159446+03:00"
+  },
+  {
+    "customer_id": "S06-C000044",
+    "full_name": "Taras Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2024-12-09T21:55:50.679236+02:00"
+  },
+  {
+    "customer_id": "S06-C000045",
+    "full_name": "Volodymyr Marchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-06-01T13:33:16.902798+03:00"
+  },
+  {
+    "customer_id": "S06-C000046",
+    "full_name": "Viktor Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2026-01-01T16:55:44.208581+02:00"
+  },
+  {
+    "customer_id": "S06-C000047",
+    "full_name": "Volodymyr Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2026-03-02T23:03:12.828544+02:00"
+  },
+  {
+    "customer_id": "S06-C000048",
+    "full_name": "Mykhailo Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2026-02-26T08:47:17.648906+02:00"
+  },
+  {
+    "customer_id": "S06-C000049",
+    "full_name": "Viktoriia Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-05-06T11:24:46.972612+03:00"
+  },
+  {
+    "customer_id": "S06-C000050",
+    "full_name": "Marko Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2026-03-07T12:43:12.026087+02:00"
+  },
+  {
+    "customer_id": "S06-C000051",
+    "full_name": "Oleh Kuzmenko",
+    "city": "Odesa",
+    "registered_at": "2024-09-01T14:43:05.629332+03:00"
+  },
+  {
+    "customer_id": "S06-C000052",
+    "full_name": "Vasyl Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-03-20T07:33:18.034060+02:00"
+  },
+  {
+    "customer_id": "S06-C000053",
+    "full_name": "Roman Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2026-06-21T12:00:34.859060+03:00"
+  },
+  {
+    "customer_id": "S06-C000054",
+    "full_name": "Olena Lysenko",
+    "city": "Lviv",
+    "registered_at": "2026-02-07T03:19:39.368001+02:00"
+  },
+  {
+    "customer_id": "S06-C000055",
+    "full_name": "Bohdan Lysenko",
+    "city": "Lviv",
+    "registered_at": "2025-05-01T21:02:09.311804+03:00"
+  },
+  {
+    "customer_id": "S06-C000056",
+    "full_name": "Pavlo Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2025-07-25T07:29:59.959742+03:00"
+  },
+  {
+    "customer_id": "S06-C000057",
+    "full_name": "Marta Shevchenko",
+    "city": "Dnipro",
+    "registered_at": "2026-04-01T17:45:59.943068+03:00"
+  },
+  {
+    "customer_id": "S06-C000058",
+    "full_name": "Olena Boyko",
+    "city": "Dnipro",
+    "registered_at": "2026-05-20T21:45:17.645884+03:00"
+  },
+  {
+    "customer_id": "S06-C000059",
+    "full_name": "Kateryna Savchenko",
+    "city": "Lviv",
+    "registered_at": "2024-06-18T16:15:19.912692+03:00"
+  },
+  {
+    "customer_id": "S06-C000060",
+    "full_name": "Ihor Tkachenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-06-05T20:41:08.468075+03:00"
+  },
+  {
+    "customer_id": "S06-C000061",
+    "full_name": "Artem Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-07-23T20:24:50.021389+03:00"
+  },
+  {
+    "customer_id": "S06-C000062",
+    "full_name": "Pavlo Lysenko",
+    "city": "Lviv",
+    "registered_at": "2026-03-15T11:59:29.370737+02:00"
+  },
+  {
+    "customer_id": "S06-C000063",
+    "full_name": "Daria Kravets",
+    "city": "Dnipro",
+    "registered_at": "2025-05-28T05:02:15.801660+03:00"
+  },
+  {
+    "customer_id": "S06-C000064",
+    "full_name": "Kateryna Kravets",
+    "city": "Dnipro",
+    "registered_at": "2024-08-14T09:56:22.619404+03:00"
+  },
+  {
+    "customer_id": "S06-C000065",
+    "full_name": "Roman Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2026-05-16T16:45:01.225252+03:00"
+  },
+  {
+    "customer_id": "S06-C000066",
+    "full_name": "Maksym Koval",
+    "city": "Kyiv",
+    "registered_at": "2024-07-16T15:20:26.709217+03:00"
+  },
+  {
+    "customer_id": "S06-C000067",
+    "full_name": "Nazar Tkachenko",
+    "city": "Dnipro",
+    "registered_at": "2024-07-04T12:45:19.903945+03:00"
+  },
+  {
+    "customer_id": "S06-C000068",
+    "full_name": "Ihor Boyko",
+    "city": "Lviv",
+    "registered_at": "2024-07-04T05:17:52.255507+03:00"
+  },
+  {
+    "customer_id": "S06-C000069",
+    "full_name": "Pavlo Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2024-06-21T19:12:41.239370+03:00"
+  },
+  {
+    "customer_id": "S06-C000070",
+    "full_name": "Ivan Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2025-11-15T16:05:47.086195+02:00"
+  },
+  {
+    "customer_id": "S06-C000071",
+    "full_name": "Ivan Marchenko",
+    "city": "Lviv",
+    "registered_at": "2025-09-06T21:08:59.819377+03:00"
+  },
+  {
+    "customer_id": "S06-C000072",
+    "full_name": "Natalia Kravchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-01-17T15:49:17.022568+02:00"
+  },
+  {
+    "customer_id": "S06-C000073",
+    "full_name": "Ivan Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-09-09T06:56:05.152709+03:00"
+  },
+  {
+    "customer_id": "S06-C000074",
+    "full_name": "Vasyl Petrenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-23T12:35:08.710694+03:00"
+  },
+  {
+    "customer_id": "S06-C000075",
+    "full_name": "Ivan Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2025-07-27T06:10:59.587566+03:00"
+  },
+  {
+    "customer_id": "S06-C000076",
+    "full_name": "Oleksandr Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-24T18:21:54.253062+03:00"
+  },
+  {
+    "customer_id": "S06-C000077",
+    "full_name": "Artem Moroz",
+    "city": "Lviv",
+    "registered_at": "2026-05-07T02:47:53.581340+03:00"
+  },
+  {
+    "customer_id": "S06-C000078",
+    "full_name": "Viktoriia Yaremchuk",
+    "city": "Lviv",
+    "registered_at": "2026-08-23T08:15:35.546346+03:00"
+  },
+  {
+    "customer_id": "S06-C000079",
+    "full_name": "Ivan Kravchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-10-27T06:26:10.079414+02:00"
+  },
+  {
+    "customer_id": "S06-C000080",
+    "full_name": "Denys Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2025-06-21T18:19:42.805848+03:00"
+  },
+  {
+    "customer_id": "S06-C000081",
+    "full_name": "Bohdan Marchenko",
+    "city": "Lviv",
+    "registered_at": "2026-01-01T13:08:13.739240+02:00"
+  },
+  {
+    "customer_id": "S06-C000082",
+    "full_name": "Viktor Marchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-05-19T23:06:23.410990+03:00"
+  },
+  {
+    "customer_id": "S06-C000083",
+    "full_name": "Denys Koval",
+    "city": "Dnipro",
+    "registered_at": "2025-01-15T14:06:40.921745+02:00"
+  },
+  {
+    "customer_id": "S06-C000084",
+    "full_name": "Kateryna Kravets",
+    "city": "Kyiv",
+    "registered_at": "2024-05-12T06:27:57.414279+03:00"
+  },
+  {
+    "customer_id": "S06-C000085",
+    "full_name": "Artem Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2024-09-06T23:00:04.816671+03:00"
+  },
+  {
+    "customer_id": "S06-C000086",
+    "full_name": "Oleksandr Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-06-05T05:04:37.086768+03:00"
+  },
+  {
+    "customer_id": "S06-C000087",
+    "full_name": "Pavlo Yaremchuk",
+    "city": "Kharkiv",
+    "registered_at": "2024-11-30T00:11:27.825391+02:00"
+  },
+  {
+    "customer_id": "S06-C000088",
+    "full_name": "Mariia Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2024-06-29T10:24:00.488397+03:00"
+  },
+  {
+    "customer_id": "S06-C000089",
+    "full_name": "Vasyl Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2026-04-12T08:30:16.992486+03:00"
+  },
+  {
+    "customer_id": "S06-C000090",
+    "full_name": "Maksym Vasylenko",
+    "city": "Odesa",
+    "registered_at": "2025-09-02T19:08:38.281133+03:00"
+  },
+  {
+    "customer_id": "S06-C000091",
+    "full_name": "Oleh Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2024-12-30T03:08:20.260923+02:00"
+  },
+  {
+    "customer_id": "S06-C000092",
+    "full_name": "Viktor Lysenko",
+    "city": "Dnipro",
+    "registered_at": "2024-11-22T13:55:14.734570+02:00"
+  },
+  {
+    "customer_id": "S06-C000093",
+    "full_name": "Tetiana Bondarenko",
+    "city": "Odesa",
+    "registered_at": "2024-10-21T01:43:25.336355+03:00"
+  },
+  {
+    "customer_id": "S06-C000094",
+    "full_name": "Bohdan Koval",
+    "city": "Dnipro",
+    "registered_at": "2024-11-01T13:11:01.671645+02:00"
+  },
+  {
+    "customer_id": "S06-C000095",
+    "full_name": "Natalia Tkachenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-03-02T12:10:56.095819+02:00"
+  },
+  {
+    "customer_id": "S06-C000096",
+    "full_name": "Pavlo Lysenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-07-03T09:20:55.643082+03:00"
+  },
+  {
+    "customer_id": "S06-C000097",
+    "full_name": "Iryna Koval",
+    "city": "Odesa",
+    "registered_at": "2026-05-11T14:30:32.251261+03:00"
+  },
+  {
+    "customer_id": "S06-C000098",
+    "full_name": "Pavlo Kravets",
+    "city": "Odesa",
+    "registered_at": "2025-06-13T04:49:39.968405+03:00"
+  },
+  {
+    "customer_id": "S06-C000099",
+    "full_name": "Nazar Boyko",
+    "city": "Kharkiv",
+    "registered_at": "2026-08-05T12:04:16.523975+03:00"
+  },
+  {
+    "customer_id": "S06-C000100",
+    "full_name": "Kateryna Petrenko",
+    "city": "Kyiv",
+    "registered_at": "2024-09-13T14:08:37.369790+03:00"
+  },
+  {
+    "customer_id": "S06-C000101",
+    "full_name": "Andrii Petrenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-01-21T17:51:56.684185+02:00"
+  },
+  {
+    "customer_id": "S06-C000102",
+    "full_name": "Solomiia Hnatiuk",
+    "city": "Lviv",
+    "registered_at": "2024-06-12T03:05:47.129153+03:00"
+  },
+  {
+    "customer_id": "S06-C000103",
+    "full_name": "Bohdan Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2026-02-09T20:25:04.713624+02:00"
+  },
+  {
+    "customer_id": "S06-C000104",
+    "full_name": "Danylo Marchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-07-16T22:52:55.156318+03:00"
+  },
+  {
+    "customer_id": "S06-C000105",
+    "full_name": "Maksym Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2024-04-25T07:31:43.273387+03:00"
+  },
+  {
+    "customer_id": "S06-C000106",
+    "full_name": "Anna Tkachenko",
+    "city": "Dnipro",
+    "registered_at": "2025-08-12T03:20:00.701723+03:00"
+  },
+  {
+    "customer_id": "S06-C000107",
+    "full_name": "Taras Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2026-07-06T18:09:05.881913+03:00"
+  },
+  {
+    "customer_id": "S06-C000108",
+    "full_name": "Ihor Melnyk",
+    "city": "Lviv",
+    "registered_at": "2024-05-12T12:52:03.999365+03:00"
+  },
+  {
+    "customer_id": "S06-C000109",
+    "full_name": "Anna Melnyk",
+    "city": "Odesa",
+    "registered_at": "2024-07-02T00:19:35.702089+03:00"
+  },
+  {
+    "customer_id": "S06-C000110",
+    "full_name": "Ivan Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2025-04-05T06:39:08.431744+03:00"
+  },
+  {
+    "customer_id": "S06-C000111",
+    "full_name": "Olena Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2025-04-29T08:40:28.952234+03:00"
+  },
+  {
+    "customer_id": "S06-C000112",
+    "full_name": "Ihor Bondarenko",
+    "city": "Odesa",
+    "registered_at": "2025-07-22T17:17:54.289635+03:00"
+  },
+  {
+    "customer_id": "S06-C000113",
+    "full_name": "Solomiia Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-01-11T13:58:02.017079+02:00"
+  },
+  {
+    "customer_id": "S06-C000114",
+    "full_name": "Iryna Polishchuk",
+    "city": "Lviv",
+    "registered_at": "2025-02-18T05:18:10.667642+02:00"
+  },
+  {
+    "customer_id": "S06-C000115",
+    "full_name": "Volodymyr Voloshyn",
+    "city": "Kyiv",
+    "registered_at": "2025-12-16T17:28:27.677282+02:00"
+  },
+  {
+    "customer_id": "S06-C000116",
+    "full_name": "Denys Melnyk",
+    "city": "Kharkiv",
+    "registered_at": "2026-06-03T09:23:28.537753+03:00"
+  },
+  {
+    "customer_id": "S06-C000117",
+    "full_name": "Daria Voloshyn",
+    "city": "Odesa",
+    "registered_at": "2025-05-31T04:17:53.662728+03:00"
+  },
+  {
+    "customer_id": "S06-C000118",
+    "full_name": "Ivan Shevchenko",
+    "city": "Lviv",
+    "registered_at": "2024-10-16T03:42:59.236938+03:00"
+  },
+  {
+    "customer_id": "S06-C000119",
+    "full_name": "Oleh Melnyk",
+    "city": "Odesa",
+    "registered_at": "2024-06-29T16:51:15.376934+03:00"
+  },
+  {
+    "customer_id": "S06-C000120",
+    "full_name": "Mariia Petrenko",
+    "city": "Dnipro",
+    "registered_at": "2025-05-02T13:04:36.389803+03:00"
+  },
+  {
+    "customer_id": "S06-C000121",
+    "full_name": "Danylo Koval",
+    "city": "Odesa",
+    "registered_at": "2025-06-02T02:31:14.253134+03:00"
+  },
+  {
+    "customer_id": "S06-C000122",
+    "full_name": "Mykhailo Lysenko",
+    "city": "Dnipro",
+    "registered_at": "2025-01-17T00:37:13.573857+02:00"
+  },
+  {
+    "customer_id": "S06-C000123",
+    "full_name": "Anna Shevchenko",
+    "city": "Lviv",
+    "registered_at": "2024-06-05T16:53:17.048228+03:00"
+  },
+  {
+    "customer_id": "S06-C000124",
+    "full_name": "Oleksandr Kovalchuk",
+    "city": "Odesa",
+    "registered_at": "2025-11-06T11:25:51.479070+02:00"
+  },
+  {
+    "customer_id": "S06-C000125",
+    "full_name": "Danylo Voloshyn",
+    "city": "Odesa",
+    "registered_at": "2026-01-05T14:00:46.271279+02:00"
+  },
+  {
+    "customer_id": "S06-C000126",
+    "full_name": "Maksym Polishchuk",
+    "city": "Lviv",
+    "registered_at": "2024-05-20T23:41:22.318575+03:00"
+  },
+  {
+    "customer_id": "S06-C000127",
+    "full_name": "Marta Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2025-10-27T06:16:15.851177+02:00"
+  },
+  {
+    "customer_id": "S06-C000128",
+    "full_name": "Yaroslav Boyko",
+    "city": "Dnipro",
+    "registered_at": "2026-02-09T22:39:58.152641+02:00"
+  },
+  {
+    "customer_id": "S06-C000129",
+    "full_name": "Viktoriia Hnatiuk",
+    "city": "Kyiv",
+    "registered_at": "2025-03-07T16:53:16.085572+02:00"
+  },
+  {
+    "customer_id": "S06-C000130",
+    "full_name": "Marko Melnyk",
+    "city": "Lviv",
+    "registered_at": "2026-05-17T21:25:36.141369+03:00"
+  },
+  {
+    "customer_id": "S06-C000131",
+    "full_name": "Roman Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2025-12-30T20:31:37.102619+02:00"
+  },
+  {
+    "customer_id": "S06-C000132",
+    "full_name": "Denys Zakharchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-09-24T03:24:49.181023+03:00"
+  },
+  {
+    "customer_id": "S06-C000133",
+    "full_name": "Viktoriia Kravchenko",
+    "city": "Odesa",
+    "registered_at": "2026-08-19T23:21:56.093881+03:00"
+  },
+  {
+    "customer_id": "S06-C000134",
+    "full_name": "Roman Hnatiuk",
+    "city": "Odesa",
+    "registered_at": "2025-09-30T13:46:46.187737+03:00"
+  },
+  {
+    "customer_id": "S06-C000135",
+    "full_name": "Mariia Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2025-04-21T18:44:05.573864+03:00"
+  },
+  {
+    "customer_id": "S06-C000136",
+    "full_name": "Mykhailo Zakharchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-01-15T20:20:23.070016+02:00"
+  },
+  {
+    "customer_id": "S06-C000137",
+    "full_name": "Bohdan Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2025-07-31T09:33:26.404798+03:00"
+  },
+  {
+    "customer_id": "S06-C000138",
+    "full_name": "Bohdan Bondarenko",
+    "city": "Dnipro",
+    "registered_at": "2026-03-28T21:32:52.721191+02:00"
+  },
+  {
+    "customer_id": "S06-C000139",
+    "full_name": "Andrii Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-02-11T00:53:06.835866+02:00"
+  },
+  {
+    "customer_id": "S06-C000140",
+    "full_name": "Viktor Melnyk",
+    "city": "Dnipro",
+    "registered_at": "2025-09-11T04:07:04.725007+03:00"
+  },
+  {
+    "customer_id": "S06-C000141",
+    "full_name": "Tetiana Voloshyn",
+    "city": "Odesa",
+    "registered_at": "2025-11-28T20:07:47.675066+02:00"
+  },
+  {
+    "customer_id": "S06-C000142",
+    "full_name": "Nazar Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2025-09-25T10:06:50.304246+03:00"
+  },
+  {
+    "customer_id": "S06-C000143",
+    "full_name": "Danylo Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2026-05-27T00:09:47.326882+03:00"
+  },
+  {
+    "customer_id": "S06-C000144",
+    "full_name": "Oleh Romanenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-07-21T22:52:22.408551+03:00"
+  },
+  {
+    "customer_id": "S06-C000145",
+    "full_name": "Daria Kuzmenko",
+    "city": "Dnipro",
+    "registered_at": "2025-01-09T22:22:42.693650+02:00"
+  },
+  {
+    "customer_id": "S06-C000146",
+    "full_name": "Ivan Voloshyn",
+    "city": "Kyiv",
+    "registered_at": "2026-03-07T15:27:11.158408+02:00"
+  },
+  {
+    "customer_id": "S06-C000147",
+    "full_name": "Roman Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2025-09-16T01:15:19.114191+03:00"
+  },
+  {
+    "customer_id": "S06-C000148",
+    "full_name": "Tetiana Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2025-12-11T03:22:28.961158+02:00"
+  },
+  {
+    "customer_id": "S06-C000149",
+    "full_name": "Solomiia Kravets",
+    "city": "Kyiv",
+    "registered_at": "2025-03-12T14:26:54.795438+02:00"
+  },
+  {
+    "customer_id": "S06-C000150",
+    "full_name": "Vasyl Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-12-16T17:55:22.762661+02:00"
+  },
+  {
+    "customer_id": "S06-C000151",
+    "full_name": "Yaroslav Marchenko",
+    "city": "Lviv",
+    "registered_at": "2025-03-06T07:33:28.223328+02:00"
+  },
+  {
+    "customer_id": "S06-C000152",
+    "full_name": "Artem Petrenko",
+    "city": "Odesa",
+    "registered_at": "2025-04-20T07:41:57.450352+03:00"
+  },
+  {
+    "customer_id": "S06-C000153",
+    "full_name": "Kateryna Zakharchenko",
+    "city": "Dnipro",
+    "registered_at": "2026-05-13T10:57:20.688928+03:00"
+  },
+  {
+    "customer_id": "S06-C000154",
+    "full_name": "Marta Voloshyn",
+    "city": "Odesa",
+    "registered_at": "2025-03-18T22:57:24.114196+02:00"
+  },
+  {
+    "customer_id": "S06-C000155",
+    "full_name": "Ivan Kravets",
+    "city": "Odesa",
+    "registered_at": "2025-03-20T03:21:14.631828+02:00"
+  },
+  {
+    "customer_id": "S06-C000156",
+    "full_name": "Natalia Savchenko",
+    "city": "Lviv",
+    "registered_at": "2026-05-13T11:00:31.372034+03:00"
+  },
+  {
+    "customer_id": "S06-C000157",
+    "full_name": "Mykhailo Kovalchuk",
+    "city": "Odesa",
+    "registered_at": "2025-01-17T10:52:42.589897+02:00"
+  },
+  {
+    "customer_id": "S06-C000158",
+    "full_name": "Marta Koval",
+    "city": "Kharkiv",
+    "registered_at": "2025-08-08T08:38:23.538469+03:00"
+  },
+  {
+    "customer_id": "S06-C000159",
+    "full_name": "Mariia Romanenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-06-24T16:53:52.554194+03:00"
+  },
+  {
+    "customer_id": "S06-C000160",
+    "full_name": "Olena Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2025-11-17T14:59:49.762254+02:00"
+  },
+  {
+    "customer_id": "S06-C000161",
+    "full_name": "Taras Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2025-11-10T08:58:57.352894+02:00"
+  },
+  {
+    "customer_id": "S06-C000162",
+    "full_name": "Artem Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-06-02T15:47:50.669072+03:00"
+  },
+  {
+    "customer_id": "S06-C000163",
+    "full_name": "Anna Petrenko",
+    "city": "Kyiv",
+    "registered_at": "2026-03-24T08:38:32.702370+02:00"
+  },
+  {
+    "customer_id": "S06-C000164",
+    "full_name": "Danylo Kravets",
+    "city": "Dnipro",
+    "registered_at": "2025-08-10T23:20:09.912976+03:00"
+  },
+  {
+    "customer_id": "S06-C000165",
+    "full_name": "Anna Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2026-06-09T21:19:28.561600+03:00"
+  },
+  {
+    "customer_id": "S06-C000166",
+    "full_name": "Danylo Bondarenko",
+    "city": "Lviv",
+    "registered_at": "2024-03-14T08:33:44.485582+02:00"
+  },
+  {
+    "customer_id": "S06-C000167",
+    "full_name": "Sofiia Lysenko",
+    "city": "Odesa",
+    "registered_at": "2025-08-10T22:00:55.219660+03:00"
+  },
+  {
+    "customer_id": "S06-C000168",
+    "full_name": "Natalia Melnyk",
+    "city": "Odesa",
+    "registered_at": "2026-07-20T11:16:52.482793+03:00"
+  },
+  {
+    "customer_id": "S06-C000169",
+    "full_name": "Vasyl Petrenko",
+    "city": "Odesa",
+    "registered_at": "2025-01-14T10:06:17.401990+02:00"
+  },
+  {
+    "customer_id": "S06-C000170",
+    "full_name": "Oleh Kravets",
+    "city": "Odesa",
+    "registered_at": "2024-07-01T17:10:24.068560+03:00"
+  },
+  {
+    "customer_id": "S06-C000171",
+    "full_name": "Tetiana Kravets",
+    "city": "Dnipro",
+    "registered_at": "2026-03-30T11:09:06.585861+03:00"
+  },
+  {
+    "customer_id": "S06-C000172",
+    "full_name": "Mykhailo Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2026-03-14T12:15:41.853343+02:00"
+  },
+  {
+    "customer_id": "S06-C000173",
+    "full_name": "Marta Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2025-12-18T21:53:45.565870+02:00"
+  },
+  {
+    "customer_id": "S06-C000174",
+    "full_name": "Marko Savchenko",
+    "city": "Odesa",
+    "registered_at": "2024-05-19T22:24:40.824013+03:00"
+  },
+  {
+    "customer_id": "S06-C000175",
+    "full_name": "Roman Kravets",
+    "city": "Lviv",
+    "registered_at": "2025-05-30T19:37:50.931330+03:00"
+  },
+  {
+    "customer_id": "S06-C000176",
+    "full_name": "Vasyl Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2025-10-15T11:01:05.799512+03:00"
+  },
+  {
+    "customer_id": "S06-C000177",
+    "full_name": "Tetiana Moroz",
+    "city": "Kharkiv",
+    "registered_at": "2025-01-24T17:36:37.755781+02:00"
+  },
+  {
+    "customer_id": "S06-C000178",
+    "full_name": "Viktor Savchenko",
+    "city": "Odesa",
+    "registered_at": "2024-07-02T18:29:25.197136+03:00"
+  },
+  {
+    "customer_id": "S06-C000179",
+    "full_name": "Viktoriia Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-08-21T13:10:21.362220+03:00"
+  },
+  {
+    "customer_id": "S06-C000180",
+    "full_name": "Daria Lysenko",
+    "city": "Lviv",
+    "registered_at": "2024-05-11T14:09:57.627793+03:00"
+  },
+  {
+    "customer_id": "S06-C000181",
+    "full_name": "Solomiia Voloshyn",
+    "city": "Lviv",
+    "registered_at": "2025-07-21T01:32:29.329748+03:00"
+  },
+  {
+    "customer_id": "S06-C000182",
+    "full_name": "Volodymyr Voloshyn",
+    "city": "Lviv",
+    "registered_at": "2025-02-07T15:28:46.388996+02:00"
+  },
+  {
+    "customer_id": "S06-C000183",
+    "full_name": "Mariia Melnyk",
+    "city": "Kharkiv",
+    "registered_at": "2024-12-22T04:23:56.175947+02:00"
+  },
+  {
+    "customer_id": "S06-C000184",
+    "full_name": "Oleh Oliinyk",
+    "city": "Kharkiv",
+    "registered_at": "2026-07-30T12:40:39.345011+03:00"
+  },
+  {
+    "customer_id": "S06-C000185",
+    "full_name": "Roman Melnyk",
+    "city": "Dnipro",
+    "registered_at": "2024-12-21T22:38:03.213557+02:00"
+  },
+  {
+    "customer_id": "S06-C000186",
+    "full_name": "Vasyl Bondarenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-06-01T04:49:27.802197+03:00"
+  },
+  {
+    "customer_id": "S06-C000187",
+    "full_name": "Solomiia Kravchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-09-21T03:42:53.012134+03:00"
+  },
+  {
+    "customer_id": "S06-C000188",
+    "full_name": "Volodymyr Zakharchenko",
+    "city": "Odesa",
+    "registered_at": "2025-08-07T23:29:03.047545+03:00"
+  },
+  {
+    "customer_id": "S06-C000189",
+    "full_name": "Artem Polishchuk",
+    "city": "Lviv",
+    "registered_at": "2024-03-18T09:47:44.240949+02:00"
+  },
+  {
+    "customer_id": "S06-C000190",
+    "full_name": "Mykhailo Kuzmenko",
+    "city": "Dnipro",
+    "registered_at": "2025-07-07T22:17:04.537172+03:00"
+  },
+  {
+    "customer_id": "S06-C000191",
+    "full_name": "Vasyl Romanenko",
+    "city": "Lviv",
+    "registered_at": "2025-03-24T04:17:49.449909+02:00"
+  },
+  {
+    "customer_id": "S06-C000192",
+    "full_name": "Viktoriia Hnatiuk",
+    "city": "Kharkiv",
+    "registered_at": "2026-05-08T14:42:46.114502+03:00"
+  },
+  {
+    "customer_id": "S06-C000193",
+    "full_name": "Daria Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-05-29T06:05:53.850122+03:00"
+  },
+  {
+    "customer_id": "S06-C000194",
+    "full_name": "Bohdan Moroz",
+    "city": "Lviv",
+    "registered_at": "2026-08-07T05:51:18.838613+03:00"
+  },
+  {
+    "customer_id": "S06-C000195",
+    "full_name": "Oleksandr Boyko",
+    "city": "Odesa",
+    "registered_at": "2024-10-11T22:02:57.757515+03:00"
+  },
+  {
+    "customer_id": "S06-C000196",
+    "full_name": "Yaroslav Kravets",
+    "city": "Odesa",
+    "registered_at": "2024-04-16T05:46:35.033684+03:00"
+  },
+  {
+    "customer_id": "S06-C000197",
+    "full_name": "Viktor Romanenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-09-23T17:28:23.963428+03:00"
+  },
+  {
+    "customer_id": "S06-C000198",
+    "full_name": "Yaroslav Lysenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-03-15T18:48:41.963153+02:00"
+  },
+  {
+    "customer_id": "S06-C000199",
+    "full_name": "Danylo Boyko",
+    "city": "Kharkiv",
+    "registered_at": "2024-12-20T13:30:27.951560+02:00"
+  },
+  {
+    "customer_id": "S06-C000200",
+    "full_name": "Iryna Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-06-05T01:24:40.601641+03:00"
+  },
+  {
+    "customer_id": "S06-C000201",
+    "full_name": "Viktoriia Kravchenko",
+    "city": "Odesa",
+    "registered_at": "2024-05-07T15:07:08.009447+03:00"
+  },
+  {
+    "customer_id": "S06-C000202",
+    "full_name": "Natalia Kravets",
+    "city": "Odesa",
+    "registered_at": "2025-01-14T00:10:03.412354+02:00"
+  },
+  {
+    "customer_id": "S06-C000203",
+    "full_name": "Oleh Boyko",
+    "city": "Lviv",
+    "registered_at": "2026-02-05T10:57:55.658295+02:00"
+  },
+  {
+    "customer_id": "S06-C000204",
+    "full_name": "Tetiana Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2025-06-22T23:02:21.581219+03:00"
+  },
+  {
+    "customer_id": "S06-C000205",
+    "full_name": "Artem Kovalchuk",
+    "city": "Odesa",
+    "registered_at": "2025-07-22T13:40:05.147488+03:00"
+  },
+  {
+    "customer_id": "S06-C000206",
+    "full_name": "Bohdan Moroz",
+    "city": "Kharkiv",
+    "registered_at": "2024-12-08T04:15:55.800652+02:00"
+  },
+  {
+    "customer_id": "S06-C000207",
+    "full_name": "Anna Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2026-05-07T08:03:52.474340+03:00"
+  },
+  {
+    "customer_id": "S06-C000208",
+    "full_name": "Tetiana Boyko",
+    "city": "Lviv",
+    "registered_at": "2026-08-21T08:13:45.792524+03:00"
+  },
+  {
+    "customer_id": "S06-C000209",
+    "full_name": "Viktor Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2025-12-18T15:38:44.538164+02:00"
+  },
+  {
+    "customer_id": "S06-C000210",
+    "full_name": "Sofiia Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-08-16T19:04:08.885471+03:00"
+  },
+  {
+    "customer_id": "S06-C000211",
+    "full_name": "Mariia Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2026-07-27T11:03:16.692157+03:00"
+  },
+  {
+    "customer_id": "S06-C000212",
+    "full_name": "Volodymyr Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2025-10-25T15:46:44.861872+03:00"
+  },
+  {
+    "customer_id": "S06-C000213",
+    "full_name": "Pavlo Moroz",
+    "city": "Kharkiv",
+    "registered_at": "2026-04-28T14:00:46.363828+03:00"
+  },
+  {
+    "customer_id": "S06-C000214",
+    "full_name": "Solomiia Tkachenko",
+    "city": "Dnipro",
+    "registered_at": "2026-08-11T03:36:06.664572+03:00"
+  },
+  {
+    "customer_id": "S06-C000215",
+    "full_name": "Yaroslav Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2025-11-26T23:45:27.905289+02:00"
+  },
+  {
+    "customer_id": "S06-C000216",
+    "full_name": "Tetiana Polishchuk",
+    "city": "Odesa",
+    "registered_at": "2026-07-21T19:15:11.303876+03:00"
+  },
+  {
+    "customer_id": "S06-C000217",
+    "full_name": "Danylo Kravets",
+    "city": "Kyiv",
+    "registered_at": "2025-01-10T23:31:08.739677+02:00"
+  },
+  {
+    "customer_id": "S06-C000218",
+    "full_name": "Marko Kravets",
+    "city": "Lviv",
+    "registered_at": "2026-05-22T21:08:33.902372+03:00"
+  },
+  {
+    "customer_id": "S06-C000219",
+    "full_name": "Daria Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2026-07-12T06:26:47.139876+03:00"
+  },
+  {
+    "customer_id": "S06-C000220",
+    "full_name": "Kateryna Romanenko",
+    "city": "Dnipro",
+    "registered_at": "2024-03-23T12:57:23.790945+02:00"
+  },
+  {
+    "customer_id": "S06-C000221",
+    "full_name": "Denys Marchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-06-21T03:47:17.364601+03:00"
+  },
+  {
+    "customer_id": "S06-C000222",
+    "full_name": "Olena Kravets",
+    "city": "Dnipro",
+    "registered_at": "2024-07-25T18:34:52.823494+03:00"
+  },
+  {
+    "customer_id": "S06-C000223",
+    "full_name": "Andrii Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-12-04T08:59:45.618221+02:00"
+  },
+  {
+    "customer_id": "S06-C000224",
+    "full_name": "Marta Hnatiuk",
+    "city": "Odesa",
+    "registered_at": "2024-10-09T05:40:32.565924+03:00"
+  },
+  {
+    "customer_id": "S06-C000225",
+    "full_name": "Denys Kovalchuk",
+    "city": "Kharkiv",
+    "registered_at": "2025-12-20T09:06:07.717548+02:00"
+  },
+  {
+    "customer_id": "S06-C000226",
+    "full_name": "Viktoriia Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-08-18T15:17:20.905639+03:00"
+  },
+  {
+    "customer_id": "S06-C000227",
+    "full_name": "Mariia Melnyk",
+    "city": "Odesa",
+    "registered_at": "2024-06-08T10:43:59.022112+03:00"
+  },
+  {
+    "customer_id": "S06-C000228",
+    "full_name": "Vasyl Voloshyn",
+    "city": "Kharkiv",
+    "registered_at": "2024-09-29T03:46:14.513844+03:00"
+  },
+  {
+    "customer_id": "S06-C000229",
+    "full_name": "Bohdan Moroz",
+    "city": "Lviv",
+    "registered_at": "2024-07-22T14:38:40.066964+03:00"
+  },
+  {
+    "customer_id": "S06-C000230",
+    "full_name": "Oleksandr Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-04-09T12:08:01.420622+03:00"
+  },
+  {
+    "customer_id": "S06-C000231",
+    "full_name": "Oleksandr Havryliuk",
+    "city": "Dnipro",
+    "registered_at": "2026-02-08T00:06:09.342728+02:00"
+  },
+  {
+    "customer_id": "S06-C000232",
+    "full_name": "Artem Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2024-06-15T06:11:55.679553+03:00"
+  },
+  {
+    "customer_id": "S06-C000233",
+    "full_name": "Marta Polishchuk",
+    "city": "Kharkiv",
+    "registered_at": "2024-04-15T07:23:42.281662+03:00"
+  },
+  {
+    "customer_id": "S06-C000234",
+    "full_name": "Maksym Kuzmenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-08-26T21:36:24.309597+03:00"
+  },
+  {
+    "customer_id": "S06-C000235",
+    "full_name": "Vasyl Savchenko",
+    "city": "Lviv",
+    "registered_at": "2024-05-18T01:07:02.294825+03:00"
+  },
+  {
+    "customer_id": "S06-C000236",
+    "full_name": "Viktoriia Lysenko",
+    "city": "Lviv",
+    "registered_at": "2026-08-06T17:11:49.557992+03:00"
+  },
+  {
+    "customer_id": "S06-C000237",
+    "full_name": "Ihor Shevchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-04-06T08:54:47.230009+03:00"
+  },
+  {
+    "customer_id": "S06-C000238",
+    "full_name": "Anna Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2026-01-13T15:59:06.645777+02:00"
+  },
+  {
+    "customer_id": "S06-C000239",
+    "full_name": "Natalia Lysenko",
+    "city": "Dnipro",
+    "registered_at": "2025-08-25T03:54:05.873857+03:00"
+  },
+  {
+    "customer_id": "S06-C000240",
+    "full_name": "Ihor Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2025-06-14T11:22:55.363940+03:00"
+  },
+  {
+    "customer_id": "S06-C000241",
+    "full_name": "Daria Vasylenko",
+    "city": "Odesa",
+    "registered_at": "2024-11-27T17:05:33.031064+02:00"
+  },
+  {
+    "customer_id": "S06-C000242",
+    "full_name": "Mariia Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-07-13T06:14:36.334160+03:00"
+  },
+  {
+    "customer_id": "S06-C000243",
+    "full_name": "Oleh Moroz",
+    "city": "Odesa",
+    "registered_at": "2026-08-02T03:22:52.996957+03:00"
+  },
+  {
+    "customer_id": "S06-C000244",
+    "full_name": "Volodymyr Tkachenko",
+    "city": "Odesa",
+    "registered_at": "2026-05-20T22:51:59.885010+03:00"
+  },
+  {
+    "customer_id": "S06-C000245",
+    "full_name": "Volodymyr Hnatiuk",
+    "city": "Kyiv",
+    "registered_at": "2026-03-27T17:34:09.000368+02:00"
+  },
+  {
+    "customer_id": "S06-C000246",
+    "full_name": "Mykhailo Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2025-06-04T05:48:11.423688+03:00"
+  },
+  {
+    "customer_id": "S06-C000247",
+    "full_name": "Ivan Yaremchuk",
+    "city": "Lviv",
+    "registered_at": "2024-04-11T22:24:43.256493+03:00"
+  },
+  {
+    "customer_id": "S06-C000248",
+    "full_name": "Yaroslav Boyko",
+    "city": "Odesa",
+    "registered_at": "2025-11-02T17:55:59.036863+02:00"
+  },
+  {
+    "customer_id": "S06-C000249",
+    "full_name": "Iryna Tkachenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-06-10T07:44:35.416733+03:00"
+  },
+  {
+    "customer_id": "S06-C000250",
+    "full_name": "Ihor Savchenko",
+    "city": "Lviv",
+    "registered_at": "2025-07-16T04:25:43.336256+03:00"
+  },
+  {
+    "customer_id": "S06-C000251",
+    "full_name": "Volodymyr Koval",
+    "city": "Lviv",
+    "registered_at": "2024-11-05T04:39:50.362496+02:00"
+  },
+  {
+    "customer_id": "S06-C000252",
+    "full_name": "Roman Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-09-23T05:50:55.401777+03:00"
+  },
+  {
+    "customer_id": "S06-C000253",
+    "full_name": "Artem Moroz",
+    "city": "Dnipro",
+    "registered_at": "2025-02-13T09:30:29.191588+02:00"
+  },
+  {
+    "customer_id": "S06-C000254",
+    "full_name": "Maksym Kovalchuk",
+    "city": "Kharkiv",
+    "registered_at": "2024-06-12T14:49:05.543497+03:00"
+  },
+  {
+    "customer_id": "S06-C000255",
+    "full_name": "Maksym Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-06-27T12:54:12.462688+03:00"
+  },
+  {
+    "customer_id": "S06-C000256",
+    "full_name": "Yaroslav Hnatiuk",
+    "city": "Dnipro",
+    "registered_at": "2026-02-02T03:03:41.092429+02:00"
+  },
+  {
+    "customer_id": "S06-C000257",
+    "full_name": "Viktoriia Savchenko",
+    "city": "Lviv",
+    "registered_at": "2025-10-05T07:04:59.474986+03:00"
+  },
+  {
+    "customer_id": "S06-C000258",
+    "full_name": "Anna Polishchuk",
+    "city": "Odesa",
+    "registered_at": "2025-07-29T18:24:33.454049+03:00"
+  },
+  {
+    "customer_id": "S06-C000259",
+    "full_name": "Marta Oliinyk",
+    "city": "Dnipro",
+    "registered_at": "2026-02-24T10:00:46.442005+02:00"
+  },
+  {
+    "customer_id": "S06-C000260",
+    "full_name": "Mykhailo Kuzmenko",
+    "city": "Odesa",
+    "registered_at": "2025-05-15T03:00:21.436712+03:00"
+  },
+  {
+    "customer_id": "S06-C000261",
+    "full_name": "Mariia Savchenko",
+    "city": "Lviv",
+    "registered_at": "2024-07-20T05:24:48.706550+03:00"
+  },
+  {
+    "customer_id": "S06-C000262",
+    "full_name": "Viktor Tkachenko",
+    "city": "Dnipro",
+    "registered_at": "2025-01-31T18:23:02.188385+02:00"
+  },
+  {
+    "customer_id": "S06-C000263",
+    "full_name": "Nazar Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2025-03-27T17:16:23.806950+02:00"
+  },
+  {
+    "customer_id": "S06-C000264",
+    "full_name": "Oleh Petrenko",
+    "city": "Kyiv",
+    "registered_at": "2025-08-16T19:59:36.049076+03:00"
+  },
+  {
+    "customer_id": "S06-C000265",
+    "full_name": "Vasyl Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-10-10T08:37:29.956733+03:00"
+  },
+  {
+    "customer_id": "S06-C000266",
+    "full_name": "Ihor Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2024-09-11T03:53:16.637411+03:00"
+  },
+  {
+    "customer_id": "S06-C000267",
+    "full_name": "Yaroslav Kovalchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-12-27T06:51:20.730952+02:00"
+  },
+  {
+    "customer_id": "S06-C000268",
+    "full_name": "Maksym Koval",
+    "city": "Odesa",
+    "registered_at": "2026-05-17T20:33:28.051286+03:00"
+  },
+  {
+    "customer_id": "S06-C000269",
+    "full_name": "Iryna Boyko",
+    "city": "Dnipro",
+    "registered_at": "2026-04-04T13:39:34.836261+03:00"
+  },
+  {
+    "customer_id": "S06-C000270",
+    "full_name": "Tetiana Hnatiuk",
+    "city": "Kyiv",
+    "registered_at": "2025-12-04T14:10:52.213885+02:00"
+  },
+  {
+    "customer_id": "S06-C000271",
+    "full_name": "Mariia Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-10-12T00:25:35.004294+03:00"
+  },
+  {
+    "customer_id": "S06-C000272",
+    "full_name": "Mykhailo Petrenko",
+    "city": "Odesa",
+    "registered_at": "2026-08-04T14:54:44.045167+03:00"
+  },
+  {
+    "customer_id": "S06-C000273",
+    "full_name": "Danylo Petrenko",
+    "city": "Kyiv",
+    "registered_at": "2026-04-07T00:00:17.931632+03:00"
+  },
+  {
+    "customer_id": "S06-C000274",
+    "full_name": "Marta Tkachenko",
+    "city": "Dnipro",
+    "registered_at": "2025-05-09T21:47:09.846207+03:00"
+  },
+  {
+    "customer_id": "S06-C000275",
+    "full_name": "Anna Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-02-28T03:24:17.588560+02:00"
+  },
+  {
+    "customer_id": "S06-C000276",
+    "full_name": "Ivan Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2024-11-05T15:59:22.095851+02:00"
+  },
+  {
+    "customer_id": "S06-C000277",
+    "full_name": "Ihor Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2025-04-26T10:48:06.758215+03:00"
+  },
+  {
+    "customer_id": "S06-C000278",
+    "full_name": "Denys Polishchuk",
+    "city": "Lviv",
+    "registered_at": "2026-08-14T02:14:24.782023+03:00"
+  },
+  {
+    "customer_id": "S06-C000279",
+    "full_name": "Danylo Shevchenko",
+    "city": "Odesa",
+    "registered_at": "2025-05-01T23:17:47.537463+03:00"
+  },
+  {
+    "customer_id": "S06-C000280",
+    "full_name": "Taras Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2025-02-01T20:30:47.355688+02:00"
+  },
+  {
+    "customer_id": "S06-C000281",
+    "full_name": "Taras Melnyk",
+    "city": "Lviv",
+    "registered_at": "2025-11-07T05:36:54.085292+02:00"
+  },
+  {
+    "customer_id": "S06-C000282",
+    "full_name": "Vasyl Lysenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-01-29T20:28:33.188682+02:00"
+  },
+  {
+    "customer_id": "S06-C000283",
+    "full_name": "Maksym Kovalchuk",
+    "city": "Odesa",
+    "registered_at": "2025-05-11T04:11:13.283802+03:00"
+  },
+  {
+    "customer_id": "S06-C000284",
+    "full_name": "Olena Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2025-10-23T06:54:25.031087+03:00"
+  },
+  {
+    "customer_id": "S06-C000285",
+    "full_name": "Danylo Melnyk",
+    "city": "Lviv",
+    "registered_at": "2024-07-17T16:35:02.977879+03:00"
+  },
+  {
+    "customer_id": "S06-C000286",
+    "full_name": "Maksym Polishchuk",
+    "city": "Odesa",
+    "registered_at": "2026-05-30T01:15:19.146729+03:00"
+  },
+  {
+    "customer_id": "S06-C000287",
+    "full_name": "Solomiia Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2024-11-18T18:26:54.530576+02:00"
+  },
+  {
+    "customer_id": "S06-C000288",
+    "full_name": "Ivan Tkachenko",
+    "city": "Dnipro",
+    "registered_at": "2024-08-12T12:16:39.257645+03:00"
+  },
+  {
+    "customer_id": "S06-C000289",
+    "full_name": "Daria Lysenko",
+    "city": "Odesa",
+    "registered_at": "2024-07-04T14:00:40.743084+03:00"
+  },
+  {
+    "customer_id": "S06-C000290",
+    "full_name": "Oleksandr Melnyk",
+    "city": "Kharkiv",
+    "registered_at": "2025-07-03T16:05:44.169737+03:00"
+  },
+  {
+    "customer_id": "S06-C000291",
+    "full_name": "Daria Marchenko",
+    "city": "Odesa",
+    "registered_at": "2026-02-11T17:51:07.971464+02:00"
+  },
+  {
+    "customer_id": "S06-C000292",
+    "full_name": "Ivan Savchenko",
+    "city": "Lviv",
+    "registered_at": "2026-04-29T09:54:09.405266+03:00"
+  },
+  {
+    "customer_id": "S06-C000293",
+    "full_name": "Roman Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2025-03-01T21:24:20.390102+02:00"
+  },
+  {
+    "customer_id": "S06-C000294",
+    "full_name": "Volodymyr Petrenko",
+    "city": "Lviv",
+    "registered_at": "2025-03-10T17:22:02.286919+02:00"
+  },
+  {
+    "customer_id": "S06-C000295",
+    "full_name": "Artem Koval",
+    "city": "Kharkiv",
+    "registered_at": "2025-10-19T07:46:28.561805+03:00"
+  },
+  {
+    "customer_id": "S06-C000296",
+    "full_name": "Solomiia Boyko",
+    "city": "Lviv",
+    "registered_at": "2026-04-17T08:01:01.937531+03:00"
+  },
+  {
+    "customer_id": "S06-C000297",
+    "full_name": "Bohdan Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-06-13T21:09:57.339897+03:00"
+  },
+  {
+    "customer_id": "S06-C000298",
+    "full_name": "Roman Kravchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-12-15T14:45:05.492072+02:00"
+  },
+  {
+    "customer_id": "S06-C000299",
+    "full_name": "Andrii Petrenko",
+    "city": "Dnipro",
+    "registered_at": "2024-06-14T02:39:42.796938+03:00"
+  },
+  {
+    "customer_id": "S06-C000300",
+    "full_name": "Natalia Romanenko",
+    "city": "Odesa",
+    "registered_at": "2026-04-06T13:35:15.910347+03:00"
+  },
+  {
+    "customer_id": "S06-C000301",
+    "full_name": "Denys Vasylenko",
+    "city": "Lviv",
+    "registered_at": "2025-07-09T22:39:12.417723+03:00"
+  },
+  {
+    "customer_id": "S06-C000302",
+    "full_name": "Sofiia Marchenko",
+    "city": "Odesa",
+    "registered_at": "2025-07-24T12:01:03.082090+03:00"
+  },
+  {
+    "customer_id": "S06-C000303",
+    "full_name": "Denys Yaremchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-12-01T05:53:12.453640+02:00"
+  },
+  {
+    "customer_id": "S06-C000304",
+    "full_name": "Mariia Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2024-03-22T15:26:42.352838+02:00"
+  },
+  {
+    "customer_id": "S06-C000305",
+    "full_name": "Vasyl Kravets",
+    "city": "Lviv",
+    "registered_at": "2024-09-22T00:15:51.423265+03:00"
+  },
+  {
+    "customer_id": "S06-C000306",
+    "full_name": "Marko Petrenko",
+    "city": "Lviv",
+    "registered_at": "2025-05-30T07:04:51.511860+03:00"
+  },
+  {
+    "customer_id": "S06-C000307",
+    "full_name": "Andrii Boyko",
+    "city": "Dnipro",
+    "registered_at": "2026-01-27T16:54:34.794046+02:00"
+  },
+  {
+    "customer_id": "S06-C000308",
+    "full_name": "Bohdan Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2024-03-27T02:30:55.503694+02:00"
+  },
+  {
+    "customer_id": "S06-C000309",
+    "full_name": "Iryna Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2026-05-05T23:42:59.098805+03:00"
+  },
+  {
+    "customer_id": "S06-C000310",
+    "full_name": "Nazar Koval",
+    "city": "Kyiv",
+    "registered_at": "2024-08-17T16:32:34.641698+03:00"
+  },
+  {
+    "customer_id": "S06-C000311",
+    "full_name": "Roman Boyko",
+    "city": "Kharkiv",
+    "registered_at": "2026-05-19T16:28:21.887443+03:00"
+  },
+  {
+    "customer_id": "S06-C000312",
+    "full_name": "Yaroslav Koval",
+    "city": "Odesa",
+    "registered_at": "2025-03-08T07:39:07.347671+02:00"
+  },
+  {
+    "customer_id": "S06-C000313",
+    "full_name": "Tetiana Melnyk",
+    "city": "Kharkiv",
+    "registered_at": "2024-04-13T16:06:09.549410+03:00"
+  },
+  {
+    "customer_id": "S06-C000314",
+    "full_name": "Ivan Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2024-05-24T13:00:07.684614+03:00"
+  },
+  {
+    "customer_id": "S06-C000315",
+    "full_name": "Vasyl Moroz",
+    "city": "Kyiv",
+    "registered_at": "2025-01-09T06:13:52.701636+02:00"
+  },
+  {
+    "customer_id": "S06-C000316",
+    "full_name": "Tetiana Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2025-12-26T09:37:01.975944+02:00"
+  },
+  {
+    "customer_id": "S06-C000317",
+    "full_name": "Vasyl Kravchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-03-20T17:08:37.748728+02:00"
+  },
+  {
+    "customer_id": "S06-C000318",
+    "full_name": "Mykhailo Bondarenko",
+    "city": "Dnipro",
+    "registered_at": "2026-04-11T20:47:30.987352+03:00"
+  },
+  {
+    "customer_id": "S06-C000319",
+    "full_name": "Natalia Marchenko",
+    "city": "Lviv",
+    "registered_at": "2026-03-06T04:34:55.652402+02:00"
+  },
+  {
+    "customer_id": "S06-C000320",
+    "full_name": "Denys Moroz",
+    "city": "Dnipro",
+    "registered_at": "2025-11-20T18:12:38.051254+02:00"
+  },
+  {
+    "customer_id": "S06-C000321",
+    "full_name": "Yaroslav Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2025-06-07T12:55:33.917054+03:00"
+  },
+  {
+    "customer_id": "S06-C000322",
+    "full_name": "Daria Moroz",
+    "city": "Kyiv",
+    "registered_at": "2026-03-27T05:16:50.973412+02:00"
+  },
+  {
+    "customer_id": "S06-C000323",
+    "full_name": "Pavlo Moroz",
+    "city": "Kharkiv",
+    "registered_at": "2025-11-22T20:04:22.964083+02:00"
+  },
+  {
+    "customer_id": "S06-C000324",
+    "full_name": "Marta Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2026-04-29T01:22:38.133778+03:00"
+  },
+  {
+    "customer_id": "S06-C000325",
+    "full_name": "Kateryna Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-12-31T19:17:50.045111+02:00"
+  },
+  {
+    "customer_id": "S06-C000326",
+    "full_name": "Daria Moroz",
+    "city": "Lviv",
+    "registered_at": "2026-06-27T13:45:49.552290+03:00"
+  },
+  {
+    "customer_id": "S06-C000327",
+    "full_name": "Mykhailo Shevchenko",
+    "city": "Odesa",
+    "registered_at": "2024-06-16T18:52:50.601940+03:00"
+  },
+  {
+    "customer_id": "S06-C000328",
+    "full_name": "Olena Havryliuk",
+    "city": "Dnipro",
+    "registered_at": "2026-08-08T19:01:47.603664+03:00"
+  },
+  {
+    "customer_id": "S06-C000329",
+    "full_name": "Mykhailo Boyko",
+    "city": "Dnipro",
+    "registered_at": "2024-11-06T22:13:56.749807+02:00"
+  },
+  {
+    "customer_id": "S06-C000330",
+    "full_name": "Ihor Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-03-17T13:45:37.674352+02:00"
+  },
+  {
+    "customer_id": "S06-C000331",
+    "full_name": "Roman Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2026-06-24T14:27:53.541191+03:00"
+  },
+  {
+    "customer_id": "S06-C000332",
+    "full_name": "Mariia Yaremchuk",
+    "city": "Kharkiv",
+    "registered_at": "2026-07-12T16:05:15.147986+03:00"
+  },
+  {
+    "customer_id": "S06-C000333",
+    "full_name": "Natalia Kravets",
+    "city": "Odesa",
+    "registered_at": "2026-07-19T07:28:29.367346+03:00"
+  },
+  {
+    "customer_id": "S06-C000334",
+    "full_name": "Oleh Yaremchuk",
+    "city": "Kharkiv",
+    "registered_at": "2024-03-19T15:45:32.209576+02:00"
+  },
+  {
+    "customer_id": "S06-C000335",
+    "full_name": "Viktoriia Petrenko",
+    "city": "Kyiv",
+    "registered_at": "2024-08-06T10:59:30.568976+03:00"
+  },
+  {
+    "customer_id": "S06-C000336",
+    "full_name": "Danylo Lysenko",
+    "city": "Lviv",
+    "registered_at": "2024-05-16T03:52:31.920065+03:00"
+  },
+  {
+    "customer_id": "S06-C000337",
+    "full_name": "Mykhailo Kravets",
+    "city": "Kyiv",
+    "registered_at": "2025-07-20T14:57:33.816243+03:00"
+  },
+  {
+    "customer_id": "S06-C000338",
+    "full_name": "Viktor Kravets",
+    "city": "Kyiv",
+    "registered_at": "2025-05-12T08:29:12.824228+03:00"
+  },
+  {
+    "customer_id": "S06-C000339",
+    "full_name": "Ihor Polishchuk",
+    "city": "Lviv",
+    "registered_at": "2026-04-25T14:22:16.689256+03:00"
+  },
+  {
+    "customer_id": "S06-C000340",
+    "full_name": "Solomiia Voloshyn",
+    "city": "Kharkiv",
+    "registered_at": "2025-05-27T19:23:37.238141+03:00"
+  },
+  {
+    "customer_id": "S06-C000341",
+    "full_name": "Pavlo Bondarenko",
+    "city": "Lviv",
+    "registered_at": "2024-11-03T14:38:49.046070+02:00"
+  },
+  {
+    "customer_id": "S06-C000342",
+    "full_name": "Viktoriia Oliinyk",
+    "city": "Kharkiv",
+    "registered_at": "2024-05-31T00:16:53.835821+03:00"
+  },
+  {
+    "customer_id": "S06-C000343",
+    "full_name": "Pavlo Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2025-12-11T18:40:56.853801+02:00"
+  },
+  {
+    "customer_id": "S06-C000344",
+    "full_name": "Solomiia Havryliuk",
+    "city": "Odesa",
+    "registered_at": "2025-09-26T08:49:59.221655+03:00"
+  },
+  {
+    "customer_id": "S06-C000345",
+    "full_name": "Denys Melnyk",
+    "city": "Odesa",
+    "registered_at": "2026-07-09T06:58:11.559241+03:00"
+  },
+  {
+    "customer_id": "S06-C000346",
+    "full_name": "Ihor Zakharchenko",
+    "city": "Odesa",
+    "registered_at": "2025-10-24T15:58:59.347407+03:00"
+  },
+  {
+    "customer_id": "S06-C000347",
+    "full_name": "Danylo Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2025-01-26T21:49:38.344893+02:00"
+  },
+  {
+    "customer_id": "S06-C000348",
+    "full_name": "Ivan Voloshyn",
+    "city": "Kyiv",
+    "registered_at": "2025-10-02T21:22:53.004560+03:00"
+  },
+  {
+    "customer_id": "S06-C000349",
+    "full_name": "Iryna Zakharchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-05-28T13:57:09.756309+03:00"
+  },
+  {
+    "customer_id": "S06-C000350",
+    "full_name": "Vasyl Savchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-11-09T15:02:17.556778+02:00"
+  },
+  {
+    "customer_id": "S06-C000351",
+    "full_name": "Mariia Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-11-23T22:55:58.623008+02:00"
+  },
+  {
+    "customer_id": "S06-C000352",
+    "full_name": "Volodymyr Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-05-19T10:09:23.009291+03:00"
+  },
+  {
+    "customer_id": "S06-C000353",
+    "full_name": "Nazar Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-02-18T03:21:54.686917+02:00"
+  },
+  {
+    "customer_id": "S06-C000354",
+    "full_name": "Andrii Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2025-03-10T07:54:55.301039+02:00"
+  },
+  {
+    "customer_id": "S06-C000355",
+    "full_name": "Maksym Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2024-07-01T22:56:15.654934+03:00"
+  },
+  {
+    "customer_id": "S06-C000356",
+    "full_name": "Taras Kuzmenko",
+    "city": "Dnipro",
+    "registered_at": "2026-05-11T23:56:28.281646+03:00"
+  },
+  {
+    "customer_id": "S06-C000357",
+    "full_name": "Iryna Shevchenko",
+    "city": "Lviv",
+    "registered_at": "2024-11-15T00:04:53.235003+02:00"
+  },
+  {
+    "customer_id": "S06-C000358",
+    "full_name": "Volodymyr Romanenko",
+    "city": "Lviv",
+    "registered_at": "2025-11-20T17:08:38.671057+02:00"
+  },
+  {
+    "customer_id": "S06-C000359",
+    "full_name": "Roman Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2024-05-02T07:03:50.871189+03:00"
+  },
+  {
+    "customer_id": "S06-C000361",
+    "full_name": "Iryna Boyko",
+    "city": "Kharkiv",
+    "registered_at": "2026-04-23T09:18:25.898051+03:00"
+  },
+  {
+    "customer_id": "S06-C000362",
+    "full_name": "Pavlo Hnatiuk",
+    "city": "Lviv",
+    "registered_at": "2024-06-09T10:11:57.594660+03:00"
+  },
+  {
+    "customer_id": "S06-C000363",
+    "full_name": "Taras Savchenko",
+    "city": "Lviv",
+    "registered_at": "2024-11-23T02:56:51.508385+02:00"
+  },
+  {
+    "customer_id": "S06-C000364",
+    "full_name": "Ihor Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2025-04-11T04:45:11.480528+03:00"
+  },
+  {
+    "customer_id": "S06-C000365",
+    "full_name": "Andrii Boyko",
+    "city": "Lviv",
+    "registered_at": "2025-02-14T11:25:20.593334+02:00"
+  },
+  {
+    "customer_id": "S06-C000366",
+    "full_name": "Anna Vasylenko",
+    "city": "Lviv",
+    "registered_at": "2025-01-09T10:46:46.571080+02:00"
+  },
+  {
+    "customer_id": "S06-C000367",
+    "full_name": "Viktoriia Melnyk",
+    "city": "Lviv",
+    "registered_at": "2025-09-03T23:16:24.195376+03:00"
+  },
+  {
+    "customer_id": "S06-C000368",
+    "full_name": "Roman Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2024-03-24T11:06:25.275315+02:00"
+  },
+  {
+    "customer_id": "S06-C000369",
+    "full_name": "Oleksandr Shevchenko",
+    "city": "Lviv",
+    "registered_at": "2025-06-22T10:30:39.603632+03:00"
+  },
+  {
+    "customer_id": "S06-C000370",
+    "full_name": "Ivan Vasylenko",
+    "city": "Lviv",
+    "registered_at": "2026-08-26T03:32:16.520962+03:00"
+  },
+  {
+    "customer_id": "S06-C000371",
+    "full_name": "Pavlo Kravchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-12-20T08:04:39.790317+02:00"
+  },
+  {
+    "customer_id": "S06-C000372",
+    "full_name": "Andrii Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-03-19T05:32:13.883062+02:00"
+  },
+  {
+    "customer_id": "S06-C000373",
+    "full_name": "Nazar Zakharchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-04-14T22:38:15.498242+03:00"
+  },
+  {
+    "customer_id": "S06-C000374",
+    "full_name": "Andrii Yaremchuk",
+    "city": "Lviv",
+    "registered_at": "2024-10-01T19:14:35.046482+03:00"
+  },
+  {
+    "customer_id": "S06-C000375",
+    "full_name": "Marko Tkachenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-20T02:01:58.899666+03:00"
+  },
+  {
+    "customer_id": "S06-C000376",
+    "full_name": "Marko Marchenko",
+    "city": "Lviv",
+    "registered_at": "2026-03-08T09:34:36.443167+02:00"
+  },
+  {
+    "customer_id": "S06-C000377",
+    "full_name": "Kateryna Savchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-09-09T21:17:47.016870+03:00"
+  },
+  {
+    "customer_id": "S06-C000378",
+    "full_name": "Artem Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-02-20T17:13:28.143898+02:00"
+  },
+  {
+    "customer_id": "S06-C000379",
+    "full_name": "Oleksandr Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2024-04-11T21:18:12.017063+03:00"
+  },
+  {
+    "customer_id": "S06-C000380",
+    "full_name": "Nazar Yaremchuk",
+    "city": "Odesa",
+    "registered_at": "2026-06-03T14:39:36.132567+03:00"
+  },
+  {
+    "customer_id": "S06-C000381",
+    "full_name": "Oleksandr Voloshyn",
+    "city": "Lviv",
+    "registered_at": "2025-01-21T13:56:25.291544+02:00"
+  },
+  {
+    "customer_id": "S06-C000382",
+    "full_name": "Olena Kuzmenko",
+    "city": "Dnipro",
+    "registered_at": "2025-07-29T12:03:27.810332+03:00"
+  },
+  {
+    "customer_id": "S06-C000383",
+    "full_name": "Kateryna Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2024-03-19T19:17:25.965457+02:00"
+  },
+  {
+    "customer_id": "S06-C000384",
+    "full_name": "Natalia Vasylenko",
+    "city": "Lviv",
+    "registered_at": "2024-06-11T07:07:15.521557+03:00"
+  },
+  {
+    "customer_id": "S06-C000385",
+    "full_name": "Mykhailo Moroz",
+    "city": "Lviv",
+    "registered_at": "2026-05-21T04:44:48.610828+03:00"
+  },
+  {
+    "customer_id": "S06-C000386",
+    "full_name": "Olena Zakharchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-11-18T18:42:05.333724+02:00"
+  },
+  {
+    "customer_id": "S06-C000387",
+    "full_name": "Kateryna Lysenko",
+    "city": "Dnipro",
+    "registered_at": "2025-06-23T11:30:13.621628+03:00"
+  },
+  {
+    "customer_id": "S06-C000388",
+    "full_name": "Artem Koval",
+    "city": "Dnipro",
+    "registered_at": "2024-10-09T16:28:38.075297+03:00"
+  },
+  {
+    "customer_id": "S06-C000389",
+    "full_name": "Viktoriia Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2025-02-28T04:59:26.249016+02:00"
+  },
+  {
+    "customer_id": "S06-C000390",
+    "full_name": "Volodymyr Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2026-07-22T20:36:10.714650+03:00"
+  },
+  {
+    "customer_id": "S06-C000391",
+    "full_name": "Oleksandr Savchenko",
+    "city": "Lviv",
+    "registered_at": "2025-11-22T18:12:05.331434+02:00"
+  },
+  {
+    "customer_id": "S06-C000392",
+    "full_name": "Tetiana Savchenko",
+    "city": "Odesa",
+    "registered_at": "2024-12-28T01:23:38.153296+02:00"
+  },
+  {
+    "customer_id": "S06-C000393",
+    "full_name": "Mykhailo Zakharchenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-07-24T21:14:35.928066+03:00"
+  },
+  {
+    "customer_id": "S06-C000394",
+    "full_name": "Marko Yaremchuk",
+    "city": "Dnipro",
+    "registered_at": "2026-03-14T12:23:23.390981+02:00"
+  },
+  {
+    "customer_id": "S06-C000395",
+    "full_name": "Bohdan Zakharchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-07-23T18:57:17.373464+03:00"
+  },
+  {
+    "customer_id": "S06-C000396",
+    "full_name": "Roman Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2024-05-12T18:56:02.511681+03:00"
+  },
+  {
+    "customer_id": "S06-C000397",
+    "full_name": "Mykhailo Hnatiuk",
+    "city": "Lviv",
+    "registered_at": "2026-07-08T00:54:06.389953+03:00"
+  },
+  {
+    "customer_id": "S06-C000398",
+    "full_name": "Daria Romanenko",
+    "city": "Dnipro",
+    "registered_at": "2026-03-13T22:20:41.218373+02:00"
+  },
+  {
+    "customer_id": "S06-C000399",
+    "full_name": "Pavlo Boyko",
+    "city": "Lviv",
+    "registered_at": "2026-01-25T21:27:56.205294+02:00"
+  },
+  {
+    "customer_id": "S06-C000400",
+    "full_name": "Maksym Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-06-13T04:12:51.205586+03:00"
+  },
+  {
+    "customer_id": "S06-C000401",
+    "full_name": "Artem Boyko",
+    "city": "Lviv",
+    "registered_at": "2026-08-08T00:35:29.756912+03:00"
+  },
+  {
+    "customer_id": "S06-C000402",
+    "full_name": "Iryna Bondarenko",
+    "city": "Odesa",
+    "registered_at": "2026-07-30T09:32:14.664508+03:00"
+  },
+  {
+    "customer_id": "S06-C000403",
+    "full_name": "Viktor Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-06-21T21:09:52.944507+03:00"
+  },
+  {
+    "customer_id": "S06-C000404",
+    "full_name": "Pavlo Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2026-03-03T10:28:17.389573+02:00"
+  },
+  {
+    "customer_id": "S06-C000405",
+    "full_name": "Volodymyr Kuzmenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-05-28T20:16:07.410661+03:00"
+  },
+  {
+    "customer_id": "S06-C000406",
+    "full_name": "Kateryna Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2025-08-10T15:52:06.520296+03:00"
+  },
+  {
+    "customer_id": "S06-C000407",
+    "full_name": "Solomiia Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2026-08-13T10:01:53.116825+03:00"
+  },
+  {
+    "customer_id": "S06-C000408",
+    "full_name": "Ihor Bondarenko",
+    "city": "Lviv",
+    "registered_at": "2025-06-07T11:38:15.535679+03:00"
+  },
+  {
+    "customer_id": "S06-C000409",
+    "full_name": "Volodymyr Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2024-08-19T17:46:39.717317+03:00"
+  },
+  {
+    "customer_id": "S06-C000410",
+    "full_name": "Denys Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2024-10-21T18:41:43.067028+03:00"
+  },
+  {
+    "customer_id": "S06-C000411",
+    "full_name": "Ihor Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-06-22T16:58:43.569609+03:00"
+  },
+  {
+    "customer_id": "S06-C000412",
+    "full_name": "Anna Tkachenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-10-11T20:30:18.139815+03:00"
+  },
+  {
+    "customer_id": "S06-C000413",
+    "full_name": "Olena Kravets",
+    "city": "Lviv",
+    "registered_at": "2024-11-16T15:17:41.543375+02:00"
+  },
+  {
+    "customer_id": "S06-C000414",
+    "full_name": "Marta Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2025-11-17T06:14:44.925086+02:00"
+  },
+  {
+    "customer_id": "S06-C000415",
+    "full_name": "Solomiia Voloshyn",
+    "city": "Odesa",
+    "registered_at": "2026-01-05T15:16:51.118010+02:00"
+  },
+  {
+    "customer_id": "S06-C000416",
+    "full_name": "Kateryna Havryliuk",
+    "city": "Kharkiv",
+    "registered_at": "2026-06-02T23:42:36.634563+03:00"
+  },
+  {
+    "customer_id": "S06-C000417",
+    "full_name": "Marta Petrenko",
+    "city": "Odesa",
+    "registered_at": "2025-09-13T23:14:58.626377+03:00"
+  },
+  {
+    "customer_id": "S06-C000418",
+    "full_name": "Ivan Tkachenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-04-16T16:46:18.701738+03:00"
+  },
+  {
+    "customer_id": "S06-C000419",
+    "full_name": "Ivan Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2025-10-03T14:26:55.808760+03:00"
+  },
+  {
+    "customer_id": "S06-C000420",
+    "full_name": "Natalia Vasylenko",
+    "city": "Odesa",
+    "registered_at": "2025-11-30T06:21:06.011904+02:00"
+  },
+  {
+    "customer_id": "S06-C000421",
+    "full_name": "Oleh Petrenko",
+    "city": "Dnipro",
+    "registered_at": "2026-05-27T18:01:17.474153+03:00"
+  },
+  {
+    "customer_id": "S06-C000422",
+    "full_name": "Bohdan Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-06-08T10:52:47.444491+03:00"
+  },
+  {
+    "customer_id": "S06-C000423",
+    "full_name": "Viktoriia Koval",
+    "city": "Kharkiv",
+    "registered_at": "2026-01-20T00:42:55.517178+02:00"
+  },
+  {
+    "customer_id": "S06-C000424",
+    "full_name": "Roman Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2024-12-01T04:19:03.921473+02:00"
+  },
+  {
+    "customer_id": "S06-C000425",
+    "full_name": "Oleksandr Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2026-04-07T21:58:19.599669+03:00"
+  },
+  {
+    "customer_id": "S06-C000426",
+    "full_name": "Olena Zakharchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-06-20T10:50:19.528360+03:00"
+  },
+  {
+    "customer_id": "S06-C000427",
+    "full_name": "Marko Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2026-04-07T07:30:20.474794+03:00"
+  },
+  {
+    "customer_id": "S06-C000428",
+    "full_name": "Volodymyr Bondarenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-06-11T05:21:40.933862+03:00"
+  },
+  {
+    "customer_id": "S06-C000429",
+    "full_name": "Pavlo Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2025-07-26T10:34:10.709745+03:00"
+  },
+  {
+    "customer_id": "S06-C000430",
+    "full_name": "Marko Zakharchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-12-17T20:59:23.243159+02:00"
+  },
+  {
+    "customer_id": "S06-C000431",
+    "full_name": "Anna Yaremchuk",
+    "city": "Kharkiv",
+    "registered_at": "2025-08-08T00:24:54.956598+03:00"
+  },
+  {
+    "customer_id": "S06-C000432",
+    "full_name": "Solomiia Moroz",
+    "city": "Lviv",
+    "registered_at": "2025-02-20T20:12:10.371963+02:00"
+  },
+  {
+    "customer_id": "S06-C000433",
+    "full_name": "Mykhailo Bondarenko",
+    "city": "Lviv",
+    "registered_at": "2025-04-12T09:15:23.909631+03:00"
+  },
+  {
+    "customer_id": "S06-C000434",
+    "full_name": "Kateryna Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2024-10-23T17:37:03.748279+03:00"
+  },
+  {
+    "customer_id": "S06-C000435",
+    "full_name": "Kateryna Hnatiuk",
+    "city": "Lviv",
+    "registered_at": "2026-02-28T11:30:41.784770+02:00"
+  },
+  {
+    "customer_id": "S06-C000436",
+    "full_name": "Bohdan Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-12-24T05:16:55.416027+02:00"
+  },
+  {
+    "customer_id": "S06-C000437",
+    "full_name": "Roman Vasylenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-02-08T23:50:06.366225+02:00"
+  },
+  {
+    "customer_id": "S06-C000438",
+    "full_name": "Olena Savchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-09-11T03:10:22.122545+03:00"
+  },
+  {
+    "customer_id": "S06-C000439",
+    "full_name": "Marko Kravchenko",
+    "city": "Odesa",
+    "registered_at": "2026-07-03T16:44:19.467914+03:00"
+  },
+  {
+    "customer_id": "S06-C000440",
+    "full_name": "Marko Melnyk",
+    "city": "Kharkiv",
+    "registered_at": "2024-07-23T13:36:55.114028+03:00"
+  },
+  {
+    "customer_id": "S06-C000441",
+    "full_name": "Denys Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2025-10-13T11:55:01.254403+03:00"
+  },
+  {
+    "customer_id": "S06-C000442",
+    "full_name": "Marta Hnatiuk",
+    "city": "Kyiv",
+    "registered_at": "2026-04-04T09:38:49.282564+03:00"
+  },
+  {
+    "customer_id": "S06-C000443",
+    "full_name": "Artem Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2024-07-16T19:36:48.391245+03:00"
+  },
+  {
+    "customer_id": "S06-C000444",
+    "full_name": "Olena Romanenko",
+    "city": "Dnipro",
+    "registered_at": "2025-10-03T13:01:30.746428+03:00"
+  },
+  {
+    "customer_id": "S06-C000445",
+    "full_name": "Roman Hnatiuk",
+    "city": "Dnipro",
+    "registered_at": "2024-12-17T08:28:31.386355+02:00"
+  },
+  {
+    "customer_id": "S06-C000446",
+    "full_name": "Marta Yaremchuk",
+    "city": "Lviv",
+    "registered_at": "2026-04-30T22:06:40.430704+03:00"
+  },
+  {
+    "customer_id": "S06-C000447",
+    "full_name": "Viktor Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-07-29T23:42:18.373679+03:00"
+  },
+  {
+    "customer_id": "S06-C000448",
+    "full_name": "Iryna Lysenko",
+    "city": "Lviv",
+    "registered_at": "2026-07-14T17:42:55.236277+03:00"
+  },
+  {
+    "customer_id": "S06-C000449",
+    "full_name": "Pavlo Tkachenko",
+    "city": "Odesa",
+    "registered_at": "2024-05-31T00:38:28.964505+03:00"
+  },
+  {
+    "customer_id": "S06-C000450",
+    "full_name": "Nazar Kovalchuk",
+    "city": "Odesa",
+    "registered_at": "2024-08-10T20:02:29.571671+03:00"
+  },
+  {
+    "customer_id": "S06-C000451",
+    "full_name": "Iryna Petrenko",
+    "city": "Lviv",
+    "registered_at": "2026-04-03T15:03:44.278071+03:00"
+  },
+  {
+    "customer_id": "S06-C000452",
+    "full_name": "Daria Lysenko",
+    "city": "Lviv",
+    "registered_at": "2026-04-27T09:48:11.190520+03:00"
+  },
+  {
+    "customer_id": "S06-C000453",
+    "full_name": "Taras Petrenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-06-06T10:44:32.258094+03:00"
+  },
+  {
+    "customer_id": "S06-C000454",
+    "full_name": "Iryna Koval",
+    "city": "Lviv",
+    "registered_at": "2025-08-30T01:55:19.210500+03:00"
+  },
+  {
+    "customer_id": "S06-C000455",
+    "full_name": "Pavlo Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2025-02-17T02:53:48.074977+02:00"
+  },
+  {
+    "customer_id": "S06-C000456",
+    "full_name": "Kateryna Vasylenko",
+    "city": "Lviv",
+    "registered_at": "2025-10-20T07:05:39.856166+03:00"
+  },
+  {
+    "customer_id": "S06-C000457",
+    "full_name": "Bohdan Kravchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-10-31T20:54:45.220950+02:00"
+  },
+  {
+    "customer_id": "S06-C000458",
+    "full_name": "Taras Boyko",
+    "city": "Lviv",
+    "registered_at": "2025-03-26T05:25:56.613747+02:00"
+  },
+  {
+    "customer_id": "S06-C000459",
+    "full_name": "Bohdan Hnatiuk",
+    "city": "Kharkiv",
+    "registered_at": "2025-09-10T02:04:22.048267+03:00"
+  },
+  {
+    "customer_id": "S06-C000460",
+    "full_name": "Ivan Hnatiuk",
+    "city": "Kyiv",
+    "registered_at": "2026-01-23T19:54:20.419407+02:00"
+  },
+  {
+    "customer_id": "S06-C000461",
+    "full_name": "Taras Savchenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-11-22T16:10:57.203691+02:00"
+  },
+  {
+    "customer_id": "S06-C000462",
+    "full_name": "Mariia Havryliuk",
+    "city": "Dnipro",
+    "registered_at": "2025-10-22T04:08:19.472350+03:00"
+  },
+  {
+    "customer_id": "S06-C000463",
+    "full_name": "Ivan Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2026-05-04T05:10:13.046040+03:00"
+  },
+  {
+    "customer_id": "S06-C000464",
+    "full_name": "Kateryna Havryliuk",
+    "city": "Kharkiv",
+    "registered_at": "2025-01-10T18:05:10.858795+02:00"
+  },
+  {
+    "customer_id": "S06-C000465",
+    "full_name": "Ihor Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2024-03-24T19:49:27.039716+02:00"
+  },
+  {
+    "customer_id": "S06-C000466",
+    "full_name": "Taras Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-01-15T19:10:58.744473+02:00"
+  },
+  {
+    "customer_id": "S06-C000467",
+    "full_name": "Oleh Polishchuk",
+    "city": "Kharkiv",
+    "registered_at": "2026-02-18T10:30:00.433356+02:00"
+  },
+  {
+    "customer_id": "S06-C000468",
+    "full_name": "Solomiia Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2026-06-19T18:35:26.163651+03:00"
+  },
+  {
+    "customer_id": "S06-C000469",
+    "full_name": "Viktoriia Hnatiuk",
+    "city": "Lviv",
+    "registered_at": "2024-10-10T19:21:43.343139+03:00"
+  },
+  {
+    "customer_id": "S06-C000470",
+    "full_name": "Mariia Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-10-29T06:34:59.140813+02:00"
+  },
+  {
+    "customer_id": "S06-C000471",
+    "full_name": "Natalia Petrenko",
+    "city": "Dnipro",
+    "registered_at": "2026-06-06T14:44:41.630932+03:00"
+  },
+  {
+    "customer_id": "S06-C000472",
+    "full_name": "Taras Vasylenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-12-18T21:01:18.283569+02:00"
+  },
+  {
+    "customer_id": "S06-C000473",
+    "full_name": "Olena Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-02-02T16:19:09.961186+02:00"
+  },
+  {
+    "customer_id": "S06-C000474",
+    "full_name": "Oleh Boyko",
+    "city": "Kyiv",
+    "registered_at": "2025-06-09T04:22:58.061760+03:00"
+  },
+  {
+    "customer_id": "S06-C000475",
+    "full_name": "Nazar Hnatiuk",
+    "city": "Odesa",
+    "registered_at": "2025-06-27T01:59:36.677184+03:00"
+  },
+  {
+    "customer_id": "S06-C000476",
+    "full_name": "Anna Shevchenko",
+    "city": "Odesa",
+    "registered_at": "2024-05-28T02:48:31.812749+03:00"
+  },
+  {
+    "customer_id": "S06-C000477",
+    "full_name": "Marta Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-04-05T17:44:00.613772+03:00"
+  },
+  {
+    "customer_id": "S06-C000478",
+    "full_name": "Sofiia Kravets",
+    "city": "Kyiv",
+    "registered_at": "2025-07-08T13:41:47.931501+03:00"
+  },
+  {
+    "customer_id": "S06-C000479",
+    "full_name": "Mariia Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2024-03-20T22:17:59.655260+02:00"
+  },
+  {
+    "customer_id": "S06-C000480",
+    "full_name": "Mariia Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2025-11-19T18:15:56.796477+02:00"
+  },
+  {
+    "customer_id": "S06-C000481",
+    "full_name": "Taras Kuzmenko",
+    "city": "Lviv",
+    "registered_at": "2024-03-31T14:41:51.023540+03:00"
+  },
+  {
+    "customer_id": "S06-C000482",
+    "full_name": "Viktoriia Romanenko",
+    "city": "Dnipro",
+    "registered_at": "2026-08-11T21:25:35.415556+03:00"
+  },
+  {
+    "customer_id": "S06-C000483",
+    "full_name": "Maksym Kravets",
+    "city": "Kyiv",
+    "registered_at": "2024-08-11T13:57:42.365307+03:00"
+  },
+  {
+    "customer_id": "S06-C000484",
+    "full_name": "Viktoriia Kravets",
+    "city": "Kyiv",
+    "registered_at": "2025-06-17T11:24:52.377156+03:00"
+  },
+  {
+    "customer_id": "S06-C000485",
+    "full_name": "Nazar Marchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-05-24T19:31:06.523266+03:00"
+  },
+  {
+    "customer_id": "S06-C000486",
+    "full_name": "Ivan Voloshyn",
+    "city": "Lviv",
+    "registered_at": "2025-06-07T00:27:52.023309+03:00"
+  },
+  {
+    "customer_id": "S06-C000487",
+    "full_name": "Bohdan Kuzmenko",
+    "city": "Lviv",
+    "registered_at": "2024-05-24T21:55:13.195432+03:00"
+  },
+  {
+    "customer_id": "S06-C000488",
+    "full_name": "Ivan Kovalchuk",
+    "city": "Kharkiv",
+    "registered_at": "2024-03-18T20:28:05.281311+02:00"
+  },
+  {
+    "customer_id": "S06-C000489",
+    "full_name": "Tetiana Tkachenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-23T14:28:20.868811+03:00"
+  },
+  {
+    "customer_id": "S06-C000490",
+    "full_name": "Oleh Shevchenko",
+    "city": "Lviv",
+    "registered_at": "2026-06-24T04:05:52.931664+03:00"
+  },
+  {
+    "customer_id": "S06-C000491",
+    "full_name": "Mykhailo Savchenko",
+    "city": "Lviv",
+    "registered_at": "2025-05-10T06:11:48.169327+03:00"
+  },
+  {
+    "customer_id": "S06-C000492",
+    "full_name": "Bohdan Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2025-04-28T10:24:28.374037+03:00"
+  },
+  {
+    "customer_id": "S06-C000493",
+    "full_name": "Maksym Shevchenko",
+    "city": "Lviv",
+    "registered_at": "2025-03-10T01:25:42.506945+02:00"
+  },
+  {
+    "customer_id": "S06-C000494",
+    "full_name": "Mariia Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2025-12-05T10:32:50.055966+02:00"
+  },
+  {
+    "customer_id": "S06-C000495",
+    "full_name": "Oleksandr Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2025-10-30T13:29:46.481429+02:00"
+  },
+  {
+    "customer_id": "S06-C000496",
+    "full_name": "Solomiia Koval",
+    "city": "Odesa",
+    "registered_at": "2025-11-30T20:55:07.654824+02:00"
+  },
+  {
+    "customer_id": "S06-C000497",
+    "full_name": "Marta Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-06-01T20:46:47.373090+03:00"
+  },
+  {
+    "customer_id": "S06-C000498",
+    "full_name": "Mykhailo Melnyk",
+    "city": "Dnipro",
+    "registered_at": "2024-05-21T00:06:47.071348+03:00"
+  },
+  {
+    "customer_id": "S06-C000499",
+    "full_name": "Viktor Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2026-08-01T11:35:01.342824+03:00"
+  },
+  {
+    "customer_id": "S06-C000500",
+    "full_name": "Viktoriia Oliinyk",
+    "city": "Dnipro",
+    "registered_at": "2026-07-15T09:17:24.082363+03:00"
+  },
+  {
+    "customer_id": "S06-C000501",
+    "full_name": "Volodymyr Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-05-17T23:35:31.511305+03:00"
+  },
+  {
+    "customer_id": "S06-C000502",
+    "full_name": "Andrii Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-07-06T11:37:24.673706+03:00"
+  },
+  {
+    "customer_id": "S06-C000503",
+    "full_name": "Andrii Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2024-11-18T10:57:10.156701+02:00"
+  },
+  {
+    "customer_id": "S06-C000504",
+    "full_name": "Nazar Melnyk",
+    "city": "Odesa",
+    "registered_at": "2025-04-18T18:40:25.363060+03:00"
+  },
+  {
+    "customer_id": "S06-C000505",
+    "full_name": "Denys Vasylenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-05-03T05:19:51.383042+03:00"
+  },
+  {
+    "customer_id": "S06-C000506",
+    "full_name": "Solomiia Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2024-07-01T21:44:08.355544+03:00"
+  },
+  {
+    "customer_id": "S06-C000507",
+    "full_name": "Natalia Kovalchuk",
+    "city": "Odesa",
+    "registered_at": "2025-03-09T15:04:05.291532+02:00"
+  },
+  {
+    "customer_id": "S06-C000508",
+    "full_name": "Oleksandr Lysenko",
+    "city": "Dnipro",
+    "registered_at": "2026-08-01T02:52:24.193678+03:00"
+  },
+  {
+    "customer_id": "S06-C000509",
+    "full_name": "Sofiia Havryliuk",
+    "city": "Kharkiv",
+    "registered_at": "2025-08-05T06:59:12.080623+03:00"
+  },
+  {
+    "customer_id": "S06-C000510",
+    "full_name": "Danylo Bondarenko",
+    "city": "Odesa",
+    "registered_at": "2024-08-30T13:45:22.074274+03:00"
+  },
+  {
+    "customer_id": "S06-C000511",
+    "full_name": "Mykhailo Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2026-08-23T11:48:12.555804+03:00"
+  },
+  {
+    "customer_id": "S06-C000512",
+    "full_name": "Yaroslav Melnyk",
+    "city": "Lviv",
+    "registered_at": "2025-11-20T04:15:24.369189+02:00"
+  },
+  {
+    "customer_id": "S06-C000513",
+    "full_name": "Danylo Kuzmenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-17T02:22:40.337701+03:00"
+  },
+  {
+    "customer_id": "S06-C000514",
+    "full_name": "Ivan Oliinyk",
+    "city": "Kharkiv",
+    "registered_at": "2024-04-21T04:29:13.626093+03:00"
+  },
+  {
+    "customer_id": "S06-C000515",
+    "full_name": "Mariia Petrenko",
+    "city": "Lviv",
+    "registered_at": "2025-05-19T04:13:25.670760+03:00"
+  },
+  {
+    "customer_id": "S06-C000516",
+    "full_name": "Marta Koval",
+    "city": "Kyiv",
+    "registered_at": "2024-07-03T18:22:23.890529+03:00"
+  },
+  {
+    "customer_id": "S06-C000517",
+    "full_name": "Iryna Moroz",
+    "city": "Kharkiv",
+    "registered_at": "2024-10-01T11:01:10.815208+03:00"
+  },
+  {
+    "customer_id": "S06-C000518",
+    "full_name": "Bohdan Moroz",
+    "city": "Lviv",
+    "registered_at": "2024-04-05T01:19:37.793893+03:00"
+  },
+  {
+    "customer_id": "S06-C000519",
+    "full_name": "Denys Bondarenko",
+    "city": "Dnipro",
+    "registered_at": "2026-04-28T19:03:39.135493+03:00"
+  },
+  {
+    "customer_id": "S06-C000520",
+    "full_name": "Yaroslav Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-04-18T20:40:15.432310+03:00"
+  },
+  {
+    "customer_id": "S06-C000521",
+    "full_name": "Bohdan Havryliuk",
+    "city": "Kharkiv",
+    "registered_at": "2025-08-09T16:00:17.162636+03:00"
+  },
+  {
+    "customer_id": "S06-C000522",
+    "full_name": "Taras Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2024-09-16T20:54:17.228887+03:00"
+  },
+  {
+    "customer_id": "S06-C000523",
+    "full_name": "Oleh Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2025-01-30T00:46:05.949329+02:00"
+  },
+  {
+    "customer_id": "S06-C000524",
+    "full_name": "Vasyl Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2024-04-25T09:45:58.065578+03:00"
+  },
+  {
+    "customer_id": "S06-C000525",
+    "full_name": "Viktor Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2026-01-06T05:24:36.234509+02:00"
+  },
+  {
+    "customer_id": "S06-C000526",
+    "full_name": "Oleksandr Oliinyk",
+    "city": "Odesa",
+    "registered_at": "2025-09-08T05:50:59.887466+03:00"
+  },
+  {
+    "customer_id": "S06-C000527",
+    "full_name": "Oleksandr Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2024-07-29T12:36:51.874051+03:00"
+  },
+  {
+    "customer_id": "S06-C000528",
+    "full_name": "Mykhailo Koval",
+    "city": "Kyiv",
+    "registered_at": "2025-08-24T23:55:34.276773+03:00"
+  },
+  {
+    "customer_id": "S06-C000529",
+    "full_name": "Ihor Lysenko",
+    "city": "Lviv",
+    "registered_at": "2024-05-08T06:38:51.263751+03:00"
+  },
+  {
+    "customer_id": "S06-C000530",
+    "full_name": "Kateryna Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-07-11T15:02:01.126323+03:00"
+  },
+  {
+    "customer_id": "S06-C000531",
+    "full_name": "Olena Boyko",
+    "city": "Kyiv",
+    "registered_at": "2026-05-24T04:01:22.847515+03:00"
+  },
+  {
+    "customer_id": "S06-C000532",
+    "full_name": "Andrii Kuzmenko",
+    "city": "Lviv",
+    "registered_at": "2025-05-24T03:09:03.283310+03:00"
+  },
+  {
+    "customer_id": "S06-C000533",
+    "full_name": "Ihor Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2024-05-17T15:41:49.958181+03:00"
+  },
+  {
+    "customer_id": "S06-C000534",
+    "full_name": "Denys Lysenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-08-15T21:06:23.413381+03:00"
+  },
+  {
+    "customer_id": "S06-C000535",
+    "full_name": "Kateryna Kravets",
+    "city": "Lviv",
+    "registered_at": "2025-04-18T20:57:46.861650+03:00"
+  },
+  {
+    "customer_id": "S06-C000536",
+    "full_name": "Taras Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2026-01-23T05:19:49.401273+02:00"
+  },
+  {
+    "customer_id": "S06-C000537",
+    "full_name": "Andrii Koval",
+    "city": "Dnipro",
+    "registered_at": "2025-11-15T03:11:16.178028+02:00"
+  },
+  {
+    "customer_id": "S06-C000538",
+    "full_name": "Taras Savchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-08-26T13:12:36.021198+03:00"
+  },
+  {
+    "customer_id": "S06-C000539",
+    "full_name": "Taras Kravets",
+    "city": "Kyiv",
+    "registered_at": "2025-01-26T07:18:02.728416+02:00"
+  },
+  {
+    "customer_id": "S06-C000540",
+    "full_name": "Tetiana Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-06-27T04:23:11.004438+03:00"
+  },
+  {
+    "customer_id": "S06-C000541",
+    "full_name": "Viktor Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2025-07-26T20:33:20.384267+03:00"
+  },
+  {
+    "customer_id": "S06-C000542",
+    "full_name": "Nazar Polishchuk",
+    "city": "Odesa",
+    "registered_at": "2025-12-12T08:22:22.162115+02:00"
+  },
+  {
+    "customer_id": "S06-C000543",
+    "full_name": "Taras Kravchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-04-16T05:06:28.870301+03:00"
+  },
+  {
+    "customer_id": "S06-C000544",
+    "full_name": "Natalia Lysenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-12-07T14:26:23.456490+02:00"
+  },
+  {
+    "customer_id": "S06-C000545",
+    "full_name": "Anna Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-09-16T02:50:58.188265+03:00"
+  },
+  {
+    "customer_id": "S06-C000546",
+    "full_name": "Kateryna Vasylenko",
+    "city": "Odesa",
+    "registered_at": "2025-09-30T00:14:32.886282+03:00"
+  },
+  {
+    "customer_id": "S06-C000547",
+    "full_name": "Roman Lysenko",
+    "city": "Lviv",
+    "registered_at": "2025-03-01T06:10:33.461033+02:00"
+  },
+  {
+    "customer_id": "S06-C000548",
+    "full_name": "Ivan Boyko",
+    "city": "Dnipro",
+    "registered_at": "2026-08-08T16:27:59.843776+03:00"
+  },
+  {
+    "customer_id": "S06-C000549",
+    "full_name": "Ihor Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-12-20T20:59:43.070201+02:00"
+  },
+  {
+    "customer_id": "S06-C000550",
+    "full_name": "Roman Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2024-07-25T09:12:31.036072+03:00"
+  },
+  {
+    "customer_id": "S06-C000551",
+    "full_name": "Anna Melnyk",
+    "city": "Odesa",
+    "registered_at": "2025-04-03T04:12:45.201563+03:00"
+  },
+  {
+    "customer_id": "S06-C000552",
+    "full_name": "Ivan Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2024-09-06T23:04:29.935656+03:00"
+  },
+  {
+    "customer_id": "S06-C000553",
+    "full_name": "Danylo Marchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-12-01T21:55:42.863443+02:00"
+  },
+  {
+    "customer_id": "S06-C000554",
+    "full_name": "Kateryna Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-09-28T18:52:29.993242+03:00"
+  },
+  {
+    "customer_id": "S06-C000555",
+    "full_name": "Tetiana Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-02-03T15:18:49.107186+02:00"
+  },
+  {
+    "customer_id": "S06-C000556",
+    "full_name": "Volodymyr Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-06-30T22:30:23.088502+03:00"
+  },
+  {
+    "customer_id": "S06-C000557",
+    "full_name": "Denys Zakharchenko",
+    "city": "Odesa",
+    "registered_at": "2024-07-14T05:01:09.834526+03:00"
+  },
+  {
+    "customer_id": "S06-C000558",
+    "full_name": "Andrii Yaremchuk",
+    "city": "Lviv",
+    "registered_at": "2026-08-17T01:37:47.010045+03:00"
+  },
+  {
+    "customer_id": "S06-C000559",
+    "full_name": "Andrii Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2024-06-29T14:58:40.995524+03:00"
+  },
+  {
+    "customer_id": "S06-C000560",
+    "full_name": "Mykhailo Lysenko",
+    "city": "Odesa",
+    "registered_at": "2026-06-08T00:14:06.093987+03:00"
+  },
+  {
+    "customer_id": "S06-C000561",
+    "full_name": "Mariia Moroz",
+    "city": "Kyiv",
+    "registered_at": "2026-04-02T14:40:47.960225+03:00"
+  },
+  {
+    "customer_id": "S06-C000562",
+    "full_name": "Mykhailo Marchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-07-18T06:03:13.914953+03:00"
+  },
+  {
+    "customer_id": "S06-C000563",
+    "full_name": "Artem Melnyk",
+    "city": "Kharkiv",
+    "registered_at": "2025-11-01T01:19:41.282624+02:00"
+  },
+  {
+    "customer_id": "S06-C000564",
+    "full_name": "Viktor Koval",
+    "city": "Lviv",
+    "registered_at": "2026-04-16T04:54:22.297048+03:00"
+  },
+  {
+    "customer_id": "S06-C000565",
+    "full_name": "Roman Lysenko",
+    "city": "Odesa",
+    "registered_at": "2025-05-23T04:40:38.229166+03:00"
+  },
+  {
+    "customer_id": "S06-C000566",
+    "full_name": "Viktoriia Boyko",
+    "city": "Lviv",
+    "registered_at": "2026-07-29T23:49:36.002936+03:00"
+  },
+  {
+    "customer_id": "S06-C000567",
+    "full_name": "Iryna Shevchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-10-30T13:05:30.174080+02:00"
+  },
+  {
+    "customer_id": "S06-C000568",
+    "full_name": "Viktor Koval",
+    "city": "Lviv",
+    "registered_at": "2026-08-28T12:37:27.449335+03:00"
+  },
+  {
+    "customer_id": "S06-C000569",
+    "full_name": "Natalia Boyko",
+    "city": "Lviv",
+    "registered_at": "2026-03-28T03:02:34.629912+02:00"
+  },
+  {
+    "customer_id": "S06-C000570",
+    "full_name": "Ihor Marchenko",
+    "city": "Dnipro",
+    "registered_at": "2026-06-06T02:29:04.272000+03:00"
+  },
+  {
+    "customer_id": "S06-C000571",
+    "full_name": "Danylo Moroz",
+    "city": "Dnipro",
+    "registered_at": "2025-03-16T08:56:32.107262+02:00"
+  },
+  {
+    "customer_id": "S06-C000572",
+    "full_name": "Viktoriia Koval",
+    "city": "Odesa",
+    "registered_at": "2024-11-06T01:35:44.476501+02:00"
+  },
+  {
+    "customer_id": "S06-C000573",
+    "full_name": "Volodymyr Petrenko",
+    "city": "Kyiv",
+    "registered_at": "2025-03-15T12:19:24.867001+02:00"
+  },
+  {
+    "customer_id": "S06-C000574",
+    "full_name": "Mykhailo Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-05-19T01:09:27.519363+03:00"
+  },
+  {
+    "customer_id": "S06-C000575",
+    "full_name": "Oleksandr Savchenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-10-07T15:38:30.286575+03:00"
+  },
+  {
+    "customer_id": "S06-C000576",
+    "full_name": "Oleksandr Petrenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-06-09T14:42:15.730729+03:00"
+  },
+  {
+    "customer_id": "S06-C000577",
+    "full_name": "Marta Bondarenko",
+    "city": "Odesa",
+    "registered_at": "2025-04-08T02:26:32.820323+03:00"
+  },
+  {
+    "customer_id": "S06-C000578",
+    "full_name": "Nazar Petrenko",
+    "city": "Lviv",
+    "registered_at": "2026-06-26T13:31:13.463785+03:00"
+  },
+  {
+    "customer_id": "S06-C000579",
+    "full_name": "Roman Savchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-03-15T03:53:55.430772+02:00"
+  },
+  {
+    "customer_id": "S06-C000580",
+    "full_name": "Marta Shevchenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-08-14T08:31:41.492024+03:00"
+  },
+  {
+    "customer_id": "S06-C000581",
+    "full_name": "Pavlo Moroz",
+    "city": "Odesa",
+    "registered_at": "2026-05-16T10:56:40.922406+03:00"
+  },
+  {
+    "customer_id": "S06-C000582",
+    "full_name": "Maksym Romanenko",
+    "city": "Dnipro",
+    "registered_at": "2026-02-19T21:52:46.615849+02:00"
+  },
+  {
+    "customer_id": "S06-C000583",
+    "full_name": "Andrii Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2026-03-25T00:24:14.970430+02:00"
+  },
+  {
+    "customer_id": "S06-C000584",
+    "full_name": "Vasyl Bondarenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-01-04T02:26:44.277612+02:00"
+  },
+  {
+    "customer_id": "S06-C000585",
+    "full_name": "Danylo Lysenko",
+    "city": "Odesa",
+    "registered_at": "2024-06-03T23:50:31.593565+03:00"
+  },
+  {
+    "customer_id": "S06-C000586",
+    "full_name": "Anna Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2025-12-23T13:03:42.175594+02:00"
+  },
+  {
+    "customer_id": "S06-C000587",
+    "full_name": "Artem Koval",
+    "city": "Lviv",
+    "registered_at": "2025-11-25T13:50:00.611604+02:00"
+  },
+  {
+    "customer_id": "S06-C000588",
+    "full_name": "Oleksandr Romanenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-08-25T02:49:01.875232+03:00"
+  },
+  {
+    "customer_id": "S06-C000589",
+    "full_name": "Olena Moroz",
+    "city": "Lviv",
+    "registered_at": "2026-06-13T21:58:16.552526+03:00"
+  },
+  {
+    "customer_id": "S06-C000590",
+    "full_name": "Kateryna Romanenko",
+    "city": "Kyiv",
+    "registered_at": "2025-02-06T04:07:48.348512+02:00"
+  },
+  {
+    "customer_id": "S06-C000591",
+    "full_name": "Viktor Kravchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-07-20T06:55:10.298432+03:00"
+  },
+  {
+    "customer_id": "S06-C000592",
+    "full_name": "Kateryna Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-04-24T02:44:10.832600+03:00"
+  },
+  {
+    "customer_id": "S06-C000593",
+    "full_name": "Olena Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2024-11-07T02:15:11.893839+02:00"
+  },
+  {
+    "customer_id": "S06-C000594",
+    "full_name": "Andrii Bondarenko",
+    "city": "Odesa",
+    "registered_at": "2024-08-26T09:53:36.361434+03:00"
+  },
+  {
+    "customer_id": "S06-C000595",
+    "full_name": "Bohdan Shevchenko",
+    "city": "Dnipro",
+    "registered_at": "2026-07-19T11:10:41.751212+03:00"
+  },
+  {
+    "customer_id": "S06-C000596",
+    "full_name": "Yaroslav Voloshyn",
+    "city": "Kyiv",
+    "registered_at": "2024-09-17T13:35:39.313848+03:00"
+  },
+  {
+    "customer_id": "S06-C000597",
+    "full_name": "Taras Hnatiuk",
+    "city": "Odesa",
+    "registered_at": "2025-06-26T07:38:25.032523+03:00"
+  },
+  {
+    "customer_id": "S06-C000598",
+    "full_name": "Oleksandr Romanenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-27T15:19:50.636831+03:00"
+  },
+  {
+    "customer_id": "S06-C000599",
+    "full_name": "Oleksandr Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2025-01-23T09:43:14.755773+02:00"
+  },
+  {
+    "customer_id": "S06-C000600",
+    "full_name": "Sofiia Romanenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-06-09T05:39:59.994485+03:00"
+  },
+  {
+    "customer_id": "S06-C000601",
+    "full_name": "Marko Hnatiuk",
+    "city": "Kharkiv",
+    "registered_at": "2026-06-26T12:23:48.400843+03:00"
+  },
+  {
+    "customer_id": "S06-C000602",
+    "full_name": "Taras Tkachenko",
+    "city": "Dnipro",
+    "registered_at": "2024-08-19T16:21:58.500323+03:00"
+  },
+  {
+    "customer_id": "S06-C000603",
+    "full_name": "Artem Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-11-07T02:02:58.905779+02:00"
+  },
+  {
+    "customer_id": "S06-C000604",
+    "full_name": "Volodymyr Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-01-04T22:52:20.734081+02:00"
+  },
+  {
+    "customer_id": "S06-C000605",
+    "full_name": "Ivan Zakharchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-05-18T08:04:40.764001+03:00"
+  },
+  {
+    "customer_id": "S06-C000606",
+    "full_name": "Pavlo Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2024-12-19T21:14:33.867015+02:00"
+  },
+  {
+    "customer_id": "S06-C000607",
+    "full_name": "Oleh Voloshyn",
+    "city": "Dnipro",
+    "registered_at": "2026-05-27T13:23:18.418581+03:00"
+  },
+  {
+    "customer_id": "S06-C000608",
+    "full_name": "Sofiia Tkachenko",
+    "city": "Lviv",
+    "registered_at": "2026-08-18T22:13:30.608625+03:00"
+  },
+  {
+    "customer_id": "S06-C000609",
+    "full_name": "Taras Tkachenko",
+    "city": "Odesa",
+    "registered_at": "2025-08-05T08:29:06.889440+03:00"
+  },
+  {
+    "customer_id": "S06-C000610",
+    "full_name": "Marko Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2025-12-08T10:03:17.159058+02:00"
+  },
+  {
+    "customer_id": "S06-C000611",
+    "full_name": "Maksym Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2025-03-04T02:24:46.119869+02:00"
+  },
+  {
+    "customer_id": "S06-C000612",
+    "full_name": "Volodymyr Kovalchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-05-12T22:32:41.271994+03:00"
+  },
+  {
+    "customer_id": "S06-C000613",
+    "full_name": "Natalia Kuzmenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-11-15T06:57:14.246886+02:00"
+  },
+  {
+    "customer_id": "S06-C000614",
+    "full_name": "Maksym Moroz",
+    "city": "Odesa",
+    "registered_at": "2025-10-08T06:31:59.465545+03:00"
+  },
+  {
+    "customer_id": "S06-C000615",
+    "full_name": "Artem Kravets",
+    "city": "Kyiv",
+    "registered_at": "2024-07-18T14:48:55.184677+03:00"
+  },
+  {
+    "customer_id": "S06-C000616",
+    "full_name": "Vasyl Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-08-18T05:58:38.615468+03:00"
+  },
+  {
+    "customer_id": "S06-C000617",
+    "full_name": "Nazar Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2024-05-26T21:45:21.738987+03:00"
+  },
+  {
+    "customer_id": "S06-C000618",
+    "full_name": "Ivan Boyko",
+    "city": "Odesa",
+    "registered_at": "2024-06-10T05:49:13.235824+03:00"
+  },
+  {
+    "customer_id": "S06-C000619",
+    "full_name": "Anna Marchenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-29T13:37:08.174954+03:00"
+  },
+  {
+    "customer_id": "S06-C000620",
+    "full_name": "Viktor Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2024-04-24T06:30:48.548098+03:00"
+  },
+  {
+    "customer_id": "S06-C000621",
+    "full_name": "Vasyl Shevchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-02-04T02:22:20.435119+02:00"
+  },
+  {
+    "customer_id": "S06-C000622",
+    "full_name": "Iryna Kuzmenko",
+    "city": "Dnipro",
+    "registered_at": "2024-06-20T02:53:08.881730+03:00"
+  },
+  {
+    "customer_id": "S06-C000623",
+    "full_name": "Solomiia Yaremchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-01-31T00:14:38.011722+02:00"
+  },
+  {
+    "customer_id": "S06-C000624",
+    "full_name": "Iryna Romanenko",
+    "city": "Dnipro",
+    "registered_at": "2024-10-16T05:32:35.515387+03:00"
+  },
+  {
+    "customer_id": "S06-C000625",
+    "full_name": "Volodymyr Petrenko",
+    "city": "Kyiv",
+    "registered_at": "2025-04-21T22:44:28.524907+03:00"
+  },
+  {
+    "customer_id": "S06-C000626",
+    "full_name": "Vasyl Lysenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-08-04T12:54:38.238200+03:00"
+  },
+  {
+    "customer_id": "S06-C000627",
+    "full_name": "Kateryna Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-05-09T08:24:18.295341+03:00"
+  },
+  {
+    "customer_id": "S06-C000628",
+    "full_name": "Denys Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-01-01T05:48:41.279809+02:00"
+  },
+  {
+    "customer_id": "S06-C000629",
+    "full_name": "Marko Melnyk",
+    "city": "Dnipro",
+    "registered_at": "2025-01-29T03:19:43.337695+02:00"
+  },
+  {
+    "customer_id": "S06-C000630",
+    "full_name": "Daria Petrenko",
+    "city": "Dnipro",
+    "registered_at": "2024-08-10T00:45:08.125306+03:00"
+  },
+  {
+    "customer_id": "S06-C000631",
+    "full_name": "Natalia Marchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-01-11T09:57:44.531276+02:00"
+  },
+  {
+    "customer_id": "S06-C000632",
+    "full_name": "Maksym Moroz",
+    "city": "Kharkiv",
+    "registered_at": "2024-05-09T13:42:08.416316+03:00"
+  },
+  {
+    "customer_id": "S06-C000633",
+    "full_name": "Nazar Voloshyn",
+    "city": "Kyiv",
+    "registered_at": "2024-09-09T14:46:32.068351+03:00"
+  },
+  {
+    "customer_id": "S06-C000634",
+    "full_name": "Bohdan Melnyk",
+    "city": "Dnipro",
+    "registered_at": "2025-05-19T16:13:40.493160+03:00"
+  },
+  {
+    "customer_id": "S06-C000635",
+    "full_name": "Viktor Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2024-06-20T02:07:09.901492+03:00"
+  },
+  {
+    "customer_id": "S06-C000636",
+    "full_name": "Taras Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2025-05-13T10:23:13.495042+03:00"
+  },
+  {
+    "customer_id": "S06-C000637",
+    "full_name": "Tetiana Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2026-01-03T11:27:13.429185+02:00"
+  },
+  {
+    "customer_id": "S06-C000638",
+    "full_name": "Maksym Polishchuk",
+    "city": "Lviv",
+    "registered_at": "2025-08-08T13:18:13.885706+03:00"
+  },
+  {
+    "customer_id": "S06-C000639",
+    "full_name": "Artem Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2024-07-09T03:02:22.953868+03:00"
+  },
+  {
+    "customer_id": "S06-C000640",
+    "full_name": "Oleh Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2024-09-26T04:24:52.420986+03:00"
+  },
+  {
+    "customer_id": "S06-C000641",
+    "full_name": "Marko Romanenko",
+    "city": "Odesa",
+    "registered_at": "2026-07-03T17:48:30.149235+03:00"
+  },
+  {
+    "customer_id": "S06-C000642",
+    "full_name": "Danylo Kravchenko",
+    "city": "Odesa",
+    "registered_at": "2026-04-13T21:27:11.130994+03:00"
+  },
+  {
+    "customer_id": "S06-C000643",
+    "full_name": "Mariia Romanenko",
+    "city": "Lviv",
+    "registered_at": "2025-03-10T12:39:54.313632+02:00"
+  },
+  {
+    "customer_id": "S06-C000644",
+    "full_name": "Iryna Petrenko",
+    "city": "Kyiv",
+    "registered_at": "2024-09-27T14:36:18.277384+03:00"
+  },
+  {
+    "customer_id": "S06-C000645",
+    "full_name": "Olena Koval",
+    "city": "Odesa",
+    "registered_at": "2026-06-28T09:23:45.684244+03:00"
+  },
+  {
+    "customer_id": "S06-C000646",
+    "full_name": "Ihor Boyko",
+    "city": "Kharkiv",
+    "registered_at": "2024-09-27T08:22:25.826724+03:00"
+  },
+  {
+    "customer_id": "S06-C000647",
+    "full_name": "Maksym Savchenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-04-15T16:45:29.524494+03:00"
+  },
+  {
+    "customer_id": "S06-C000648",
+    "full_name": "Taras Marchenko",
+    "city": "Dnipro",
+    "registered_at": "2025-12-23T21:05:46.475823+02:00"
+  },
+  {
+    "customer_id": "S06-C000649",
+    "full_name": "Viktoriia Oliinyk",
+    "city": "Dnipro",
+    "registered_at": "2025-09-11T05:10:27.769068+03:00"
+  },
+  {
+    "customer_id": "S06-C000650",
+    "full_name": "Bohdan Moroz",
+    "city": "Kyiv",
+    "registered_at": "2025-06-21T15:41:18.828618+03:00"
+  },
+  {
+    "customer_id": "S06-C000651",
+    "full_name": "Viktoriia Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-02-26T23:31:23.281723+02:00"
+  },
+  {
+    "customer_id": "S06-C000652",
+    "full_name": "Natalia Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2024-07-30T07:18:11.869754+03:00"
+  },
+  {
+    "customer_id": "S06-C000653",
+    "full_name": "Yaroslav Vasylenko",
+    "city": "Lviv",
+    "registered_at": "2024-04-24T09:11:51.859015+03:00"
+  },
+  {
+    "customer_id": "S06-C000654",
+    "full_name": "Roman Kravchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-12-17T07:02:18.588845+02:00"
+  },
+  {
+    "customer_id": "S06-C000655",
+    "full_name": "Natalia Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2026-01-15T08:54:11.788416+02:00"
+  },
+  {
+    "customer_id": "S06-C000656",
+    "full_name": "Marta Kovalchuk",
+    "city": "Lviv",
+    "registered_at": "2025-03-15T04:58:15.242612+02:00"
+  },
+  {
+    "customer_id": "S06-C000657",
+    "full_name": "Solomiia Petrenko",
+    "city": "Lviv",
+    "registered_at": "2025-11-28T21:54:30.701648+02:00"
+  },
+  {
+    "customer_id": "S06-C000658",
+    "full_name": "Taras Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2024-10-04T05:53:26.222322+03:00"
+  },
+  {
+    "customer_id": "S06-C000659",
+    "full_name": "Andrii Havryliuk",
+    "city": "Dnipro",
+    "registered_at": "2026-01-13T06:12:06.444561+02:00"
+  },
+  {
+    "customer_id": "S06-C000660",
+    "full_name": "Mariia Tkachenko",
+    "city": "Dnipro",
+    "registered_at": "2024-04-14T22:24:45.566290+03:00"
+  },
+  {
+    "customer_id": "S06-C000661",
+    "full_name": "Marta Voloshyn",
+    "city": "Lviv",
+    "registered_at": "2026-05-05T06:44:38.144485+03:00"
+  },
+  {
+    "customer_id": "S06-C000662",
+    "full_name": "Kateryna Shevchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-04-08T08:17:00.026523+03:00"
+  },
+  {
+    "customer_id": "S06-C000663",
+    "full_name": "Anna Kovalchuk",
+    "city": "Odesa",
+    "registered_at": "2024-12-16T01:24:41.571058+02:00"
+  },
+  {
+    "customer_id": "S06-C000664",
+    "full_name": "Daria Kravets",
+    "city": "Odesa",
+    "registered_at": "2025-05-23T11:17:51.276182+03:00"
+  },
+  {
+    "customer_id": "S06-C000665",
+    "full_name": "Maksym Savchenko",
+    "city": "Lviv",
+    "registered_at": "2025-01-10T06:19:55.523636+02:00"
+  },
+  {
+    "customer_id": "S06-C000666",
+    "full_name": "Nazar Havryliuk",
+    "city": "Dnipro",
+    "registered_at": "2024-04-22T07:57:43.068417+03:00"
+  },
+  {
+    "customer_id": "S06-C000667",
+    "full_name": "Vasyl Voloshyn",
+    "city": "Dnipro",
+    "registered_at": "2025-11-08T05:02:14.856933+02:00"
+  },
+  {
+    "customer_id": "S06-C000668",
+    "full_name": "Volodymyr Shevchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-08-20T07:26:03.063364+03:00"
+  },
+  {
+    "customer_id": "S06-C000669",
+    "full_name": "Mariia Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2024-05-15T19:32:35.740566+03:00"
+  },
+  {
+    "customer_id": "S06-C000670",
+    "full_name": "Iryna Yaremchuk",
+    "city": "Odesa",
+    "registered_at": "2026-06-29T17:12:29.532860+03:00"
+  },
+  {
+    "customer_id": "S06-C000671",
+    "full_name": "Solomiia Savchenko",
+    "city": "Dnipro",
+    "registered_at": "2026-01-08T21:57:13.666742+02:00"
+  },
+  {
+    "customer_id": "S06-C000672",
+    "full_name": "Tetiana Voloshyn",
+    "city": "Lviv",
+    "registered_at": "2024-03-12T05:58:43.367625+02:00"
+  },
+  {
+    "customer_id": "S06-C000673",
+    "full_name": "Marta Kravets",
+    "city": "Kyiv",
+    "registered_at": "2026-06-18T23:45:36.138171+03:00"
+  },
+  {
+    "customer_id": "S06-C000674",
+    "full_name": "Anna Lysenko",
+    "city": "Lviv",
+    "registered_at": "2025-08-28T18:44:35.995159+03:00"
+  },
+  {
+    "customer_id": "S06-C000675",
+    "full_name": "Iryna Yaremchuk",
+    "city": "Odesa",
+    "registered_at": "2026-08-16T13:33:34.684384+03:00"
+  },
+  {
+    "customer_id": "S06-C000676",
+    "full_name": "Iryna Savchenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-01-08T13:29:55.204160+02:00"
+  },
+  {
+    "customer_id": "S06-C000677",
+    "full_name": "Maksym Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2026-07-10T08:13:40.336973+03:00"
+  },
+  {
+    "customer_id": "S06-C000678",
+    "full_name": "Andrii Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2025-07-02T15:41:55.668484+03:00"
+  },
+  {
+    "customer_id": "S06-C000679",
+    "full_name": "Marta Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2024-05-05T09:28:14.366530+03:00"
+  },
+  {
+    "customer_id": "S06-C000680",
+    "full_name": "Nazar Kravets",
+    "city": "Kharkiv",
+    "registered_at": "2025-07-12T07:49:14.820937+03:00"
+  },
+  {
+    "customer_id": "S06-C000681",
+    "full_name": "Natalia Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2024-11-19T12:23:20.119999+02:00"
+  },
+  {
+    "customer_id": "S06-C000682",
+    "full_name": "Oleksandr Romanenko",
+    "city": "Lviv",
+    "registered_at": "2025-07-16T00:42:51.499682+03:00"
+  },
+  {
+    "customer_id": "S06-C000683",
+    "full_name": "Viktoriia Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-03-20T19:18:28.522698+02:00"
+  },
+  {
+    "customer_id": "S06-C000684",
+    "full_name": "Ihor Kuzmenko",
+    "city": "Lviv",
+    "registered_at": "2024-08-14T05:54:05.501922+03:00"
+  },
+  {
+    "customer_id": "S06-C000685",
+    "full_name": "Mariia Savchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-11-13T22:54:27.077161+02:00"
+  },
+  {
+    "customer_id": "S06-C000686",
+    "full_name": "Solomiia Moroz",
+    "city": "Kharkiv",
+    "registered_at": "2026-06-20T15:22:57.065786+03:00"
+  },
+  {
+    "customer_id": "S06-C000687",
+    "full_name": "Anna Kuzmenko",
+    "city": "Odesa",
+    "registered_at": "2025-06-10T21:21:44.306448+03:00"
+  },
+  {
+    "customer_id": "S06-C000688",
+    "full_name": "Marko Yaremchuk",
+    "city": "Kharkiv",
+    "registered_at": "2024-12-15T22:56:19.820435+02:00"
+  },
+  {
+    "customer_id": "S06-C000689",
+    "full_name": "Ihor Tkachenko",
+    "city": "Odesa",
+    "registered_at": "2026-05-12T11:04:38.412338+03:00"
+  },
+  {
+    "customer_id": "S06-C000690",
+    "full_name": "Artem Bondarenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-08-01T12:02:35.025815+03:00"
+  },
+  {
+    "customer_id": "S06-C000691",
+    "full_name": "Viktoriia Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2026-08-21T21:13:11.412785+03:00"
+  },
+  {
+    "customer_id": "S06-C000692",
+    "full_name": "Tetiana Voloshyn",
+    "city": "Kharkiv",
+    "registered_at": "2025-11-25T09:44:00.621361+02:00"
+  },
+  {
+    "customer_id": "S06-C000693",
+    "full_name": "Vasyl Petrenko",
+    "city": "Lviv",
+    "registered_at": "2026-05-24T03:22:15.295532+03:00"
+  },
+  {
+    "customer_id": "S06-C000694",
+    "full_name": "Oleh Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2025-08-22T12:40:19.302236+03:00"
+  },
+  {
+    "customer_id": "S06-C000695",
+    "full_name": "Kateryna Petrenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-02-08T03:41:14.441603+02:00"
+  },
+  {
+    "customer_id": "S06-C000696",
+    "full_name": "Danylo Shevchenko",
+    "city": "Odesa",
+    "registered_at": "2025-10-24T20:42:39.846413+03:00"
+  },
+  {
+    "customer_id": "S06-C000697",
+    "full_name": "Bohdan Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2024-09-22T10:43:55.820889+03:00"
+  },
+  {
+    "customer_id": "S06-C000698",
+    "full_name": "Natalia Havryliuk",
+    "city": "Odesa",
+    "registered_at": "2024-10-28T18:25:33.696105+02:00"
+  },
+  {
+    "customer_id": "S06-C000699",
+    "full_name": "Viktoriia Polishchuk",
+    "city": "Kharkiv",
+    "registered_at": "2025-12-19T07:08:58.022273+02:00"
+  },
+  {
+    "customer_id": "S06-C000700",
+    "full_name": "Sofiia Marchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-05-21T02:59:27.058657+03:00"
+  },
+  {
+    "customer_id": "S06-C000701",
+    "full_name": "Artem Melnyk",
+    "city": "Lviv",
+    "registered_at": "2024-10-06T13:05:18.247664+03:00"
+  },
+  {
+    "customer_id": "S06-C000702",
+    "full_name": "Volodymyr Moroz",
+    "city": "Kyiv",
+    "registered_at": "2025-11-23T17:46:45.300024+02:00"
+  },
+  {
+    "customer_id": "S06-C000703",
+    "full_name": "Danylo Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-03-23T06:21:06.313382+02:00"
+  },
+  {
+    "customer_id": "S06-C000704",
+    "full_name": "Bohdan Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2024-06-09T14:51:25.204766+03:00"
+  },
+  {
+    "customer_id": "S06-C000705",
+    "full_name": "Kateryna Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-07-24T21:04:29.325682+03:00"
+  },
+  {
+    "customer_id": "S06-C000706",
+    "full_name": "Ihor Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-10-14T12:18:58.642700+03:00"
+  },
+  {
+    "customer_id": "S06-C000707",
+    "full_name": "Tetiana Koval",
+    "city": "Dnipro",
+    "registered_at": "2024-12-27T22:16:58.383793+02:00"
+  },
+  {
+    "customer_id": "S06-C000708",
+    "full_name": "Oleh Kravets",
+    "city": "Lviv",
+    "registered_at": "2025-11-17T14:18:07.568757+02:00"
+  },
+  {
+    "customer_id": "S06-C000709",
+    "full_name": "Ihor Lysenko",
+    "city": "Dnipro",
+    "registered_at": "2026-06-14T20:58:57.196216+03:00"
+  },
+  {
+    "customer_id": "S06-C000710",
+    "full_name": "Bohdan Hnatiuk",
+    "city": "Kyiv",
+    "registered_at": "2025-03-04T10:35:12.297788+02:00"
+  },
+  {
+    "customer_id": "S06-C000711",
+    "full_name": "Natalia Kovalchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-06-04T03:18:46.711632+03:00"
+  },
+  {
+    "customer_id": "S06-C000712",
+    "full_name": "Mariia Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-01-31T17:28:50.504575+02:00"
+  },
+  {
+    "customer_id": "S06-C000713",
+    "full_name": "Bohdan Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2025-02-22T15:37:30.795716+02:00"
+  },
+  {
+    "customer_id": "S06-C000714",
+    "full_name": "Kateryna Melnyk",
+    "city": "Kharkiv",
+    "registered_at": "2025-02-10T02:21:38.084689+02:00"
+  },
+  {
+    "customer_id": "S06-C000715",
+    "full_name": "Viktoriia Kravchenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-08-24T11:36:40.330138+03:00"
+  },
+  {
+    "customer_id": "S06-C000716",
+    "full_name": "Mykhailo Marchenko",
+    "city": "Odesa",
+    "registered_at": "2025-01-20T13:46:37.979869+02:00"
+  },
+  {
+    "customer_id": "S06-C000717",
+    "full_name": "Yaroslav Marchenko",
+    "city": "Kyiv",
+    "registered_at": "2026-01-31T03:10:58.823248+02:00"
+  },
+  {
+    "customer_id": "S06-C000718",
+    "full_name": "Volodymyr Oliinyk",
+    "city": "Odesa",
+    "registered_at": "2026-06-01T03:23:00.138393+03:00"
+  },
+  {
+    "customer_id": "S06-C000719",
+    "full_name": "Iryna Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2024-03-29T13:29:44.123087+02:00"
+  },
+  {
+    "customer_id": "S06-C000720",
+    "full_name": "Taras Zakharchenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-07-22T10:10:42.104916+03:00"
+  },
+  {
+    "customer_id": "S06-C000721",
+    "full_name": "Roman Boyko",
+    "city": "Kyiv",
+    "registered_at": "2025-06-28T20:35:37.851639+03:00"
+  },
+  {
+    "customer_id": "S06-C000722",
+    "full_name": "Denys Vasylenko",
+    "city": "Kyiv",
+    "registered_at": "2026-03-30T22:18:54.322273+03:00"
+  },
+  {
+    "customer_id": "S06-C000723",
+    "full_name": "Tetiana Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-11-18T17:58:25.802371+02:00"
+  },
+  {
+    "customer_id": "S06-C000724",
+    "full_name": "Ivan Oliinyk",
+    "city": "Kharkiv",
+    "registered_at": "2025-07-17T10:26:30.676938+03:00"
+  },
+  {
+    "customer_id": "S06-C000725",
+    "full_name": "Tetiana Polishchuk",
+    "city": "Kharkiv",
+    "registered_at": "2024-04-19T17:43:08.845766+03:00"
+  },
+  {
+    "customer_id": "S06-C000726",
+    "full_name": "Mariia Yaremchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-08-22T01:35:40.072426+03:00"
+  },
+  {
+    "customer_id": "S06-C000727",
+    "full_name": "Viktor Boyko",
+    "city": "Odesa",
+    "registered_at": "2025-07-11T23:07:03.217252+03:00"
+  },
+  {
+    "customer_id": "S06-C000728",
+    "full_name": "Iryna Romanenko",
+    "city": "Lviv",
+    "registered_at": "2025-06-28T15:54:55.983584+03:00"
+  },
+  {
+    "customer_id": "S06-C000729",
+    "full_name": "Viktoriia Boyko",
+    "city": "Kharkiv",
+    "registered_at": "2024-10-03T10:41:11.420555+03:00"
+  },
+  {
+    "customer_id": "S06-C000730",
+    "full_name": "Artem Moroz",
+    "city": "Kyiv",
+    "registered_at": "2024-04-05T18:41:10.749576+03:00"
+  },
+  {
+    "customer_id": "S06-C000731",
+    "full_name": "Iryna Marchenko",
+    "city": "Odesa",
+    "registered_at": "2025-07-20T06:46:31.279035+03:00"
+  },
+  {
+    "customer_id": "S06-C000732",
+    "full_name": "Denys Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-05-30T13:01:43.556701+03:00"
+  },
+  {
+    "customer_id": "S06-C000733",
+    "full_name": "Iryna Yaremchuk",
+    "city": "Dnipro",
+    "registered_at": "2026-04-18T01:56:46.017691+03:00"
+  },
+  {
+    "customer_id": "S06-C000734",
+    "full_name": "Roman Oliinyk",
+    "city": "Odesa",
+    "registered_at": "2026-08-10T13:08:17.221541+03:00"
+  },
+  {
+    "customer_id": "S06-C000735",
+    "full_name": "Roman Havryliuk",
+    "city": "Odesa",
+    "registered_at": "2026-08-27T18:13:47.398279+03:00"
+  },
+  {
+    "customer_id": "S06-C000736",
+    "full_name": "Kateryna Polishchuk",
+    "city": "Kyiv",
+    "registered_at": "2025-10-16T10:16:34.374798+03:00"
+  },
+  {
+    "customer_id": "S06-C000737",
+    "full_name": "Tetiana Koval",
+    "city": "Lviv",
+    "registered_at": "2025-11-11T02:02:13.580411+02:00"
+  },
+  {
+    "customer_id": "S06-C000738",
+    "full_name": "Denys Melnyk",
+    "city": "Kyiv",
+    "registered_at": "2025-09-26T22:05:34.083974+03:00"
+  },
+  {
+    "customer_id": "S06-C000739",
+    "full_name": "Oleh Havryliuk",
+    "city": "Lviv",
+    "registered_at": "2024-06-22T06:03:47.659098+03:00"
+  },
+  {
+    "customer_id": "S06-C000740",
+    "full_name": "Oleksandr Voloshyn",
+    "city": "Odesa",
+    "registered_at": "2024-09-29T20:45:27.202278+03:00"
+  },
+  {
+    "customer_id": "S06-C000741",
+    "full_name": "Mykhailo Tkachenko",
+    "city": "Lviv",
+    "registered_at": "2025-11-02T07:53:35.017665+02:00"
+  },
+  {
+    "customer_id": "S06-C000742",
+    "full_name": "Olena Polishchuk",
+    "city": "Kharkiv",
+    "registered_at": "2026-05-06T22:17:05.624386+03:00"
+  },
+  {
+    "customer_id": "S06-C000743",
+    "full_name": "Natalia Voloshyn",
+    "city": "Kyiv",
+    "registered_at": "2026-06-11T09:45:48.399205+03:00"
+  },
+  {
+    "customer_id": "S06-C000744",
+    "full_name": "Taras Yaremchuk",
+    "city": "Odesa",
+    "registered_at": "2025-08-25T06:37:08.704360+03:00"
+  },
+  {
+    "customer_id": "S06-C000745",
+    "full_name": "Taras Oliinyk",
+    "city": "Kharkiv",
+    "registered_at": "2026-05-01T13:36:31.466718+03:00"
+  },
+  {
+    "customer_id": "S06-C000746",
+    "full_name": "Mariia Bondarenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-07-09T09:49:04.359702+03:00"
+  },
+  {
+    "customer_id": "S06-C000747",
+    "full_name": "Maksym Vasylenko",
+    "city": "Odesa",
+    "registered_at": "2025-10-08T03:16:54.439767+03:00"
+  },
+  {
+    "customer_id": "S06-C000748",
+    "full_name": "Olena Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2025-06-30T10:03:24.113547+03:00"
+  },
+  {
+    "customer_id": "S06-C000749",
+    "full_name": "Daria Petrenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-01-31T19:15:36.424213+02:00"
+  },
+  {
+    "customer_id": "S06-C000750",
+    "full_name": "Daria Yaremchuk",
+    "city": "Odesa",
+    "registered_at": "2024-12-20T13:28:16.199094+02:00"
+  },
+  {
+    "customer_id": "S06-C000751",
+    "full_name": "Mariia Lysenko",
+    "city": "Kyiv",
+    "registered_at": "2024-12-19T22:16:59.588120+02:00"
+  },
+  {
+    "customer_id": "S06-C000752",
+    "full_name": "Mykhailo Zakharchenko",
+    "city": "Lviv",
+    "registered_at": "2025-04-25T21:27:45.150705+03:00"
+  },
+  {
+    "customer_id": "S06-C000753",
+    "full_name": "Anna Lysenko",
+    "city": "Dnipro",
+    "registered_at": "2025-05-31T22:53:14.255168+03:00"
+  },
+  {
+    "customer_id": "S06-C000754",
+    "full_name": "Taras Vasylenko",
+    "city": "Dnipro",
+    "registered_at": "2024-07-14T20:52:18.643882+03:00"
+  },
+  {
+    "customer_id": "S06-C000755",
+    "full_name": "Ihor Kravets",
+    "city": "Lviv",
+    "registered_at": "2025-08-30T07:45:45.451736+03:00"
+  },
+  {
+    "customer_id": "S06-C000756",
+    "full_name": "Andrii Polishchuk",
+    "city": "Lviv",
+    "registered_at": "2025-04-17T12:21:33.534415+03:00"
+  },
+  {
+    "customer_id": "S06-C000757",
+    "full_name": "Roman Romanenko",
+    "city": "Kharkiv",
+    "registered_at": "2026-01-08T17:55:05.572394+02:00"
+  },
+  {
+    "customer_id": "S06-C000758",
+    "full_name": "Olena Shevchenko",
+    "city": "Lviv",
+    "registered_at": "2024-11-11T14:18:24.942665+02:00"
+  },
+  {
+    "customer_id": "S06-C000759",
+    "full_name": "Olena Koval",
+    "city": "Dnipro",
+    "registered_at": "2026-08-22T06:28:40.853135+03:00"
+  },
+  {
+    "customer_id": "S06-C000760",
+    "full_name": "Ivan Yaremchuk",
+    "city": "Lviv",
+    "registered_at": "2026-06-04T15:59:19.742411+03:00"
+  },
+  {
+    "customer_id": "S06-C000761",
+    "full_name": "Danylo Havryliuk",
+    "city": "Odesa",
+    "registered_at": "2024-04-28T03:47:32.159770+03:00"
+  },
+  {
+    "customer_id": "S06-C000762",
+    "full_name": "Vasyl Bondarenko",
+    "city": "Kyiv",
+    "registered_at": "2024-03-26T22:35:06.488256+02:00"
+  },
+  {
+    "customer_id": "S06-C000763",
+    "full_name": "Natalia Moroz",
+    "city": "Kyiv",
+    "registered_at": "2024-12-13T21:12:05.742502+02:00"
+  },
+  {
+    "customer_id": "S06-C000764",
+    "full_name": "Solomiia Tkachenko",
+    "city": "Kharkiv",
+    "registered_at": "2025-03-09T09:44:48.617568+02:00"
+  },
+  {
+    "customer_id": "S06-C000765",
+    "full_name": "Volodymyr Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-03-17T20:16:46.525939+02:00"
+  },
+  {
+    "customer_id": "S06-C000766",
+    "full_name": "Natalia Oliinyk",
+    "city": "Kyiv",
+    "registered_at": "2024-05-01T14:24:59.187504+03:00"
+  },
+  {
+    "customer_id": "S06-C000767",
+    "full_name": "Ivan Moroz",
+    "city": "Odesa",
+    "registered_at": "2025-04-25T08:00:08.213894+03:00"
+  },
+  {
+    "customer_id": "S06-C000768",
+    "full_name": "Solomiia Zakharchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-08-18T12:39:04.155238+03:00"
+  },
+  {
+    "customer_id": "S06-C000769",
+    "full_name": "Viktor Boyko",
+    "city": "Kyiv",
+    "registered_at": "2025-08-22T12:55:42.778096+03:00"
+  },
+  {
+    "customer_id": "S06-C000770",
+    "full_name": "Natalia Koval",
+    "city": "Odesa",
+    "registered_at": "2025-12-19T15:48:59.668778+02:00"
+  },
+  {
+    "customer_id": "S06-C000771",
+    "full_name": "Ihor Savchenko",
+    "city": "Kyiv",
+    "registered_at": "2024-09-27T11:43:24.256635+03:00"
+  },
+  {
+    "customer_id": "S06-C000772",
+    "full_name": "Iryna Tkachenko",
+    "city": "Kyiv",
+    "registered_at": "2026-05-14T11:38:10.773538+03:00"
+  },
+  {
+    "customer_id": "S06-C000773",
+    "full_name": "Iryna Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2024-05-26T16:58:14.600660+03:00"
+  },
+  {
+    "customer_id": "S06-C000774",
+    "full_name": "Mariia Petrenko",
+    "city": "Lviv",
+    "registered_at": "2024-09-11T21:26:21.043774+03:00"
+  },
+  {
+    "customer_id": "S06-C000775",
+    "full_name": "Solomiia Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2026-02-23T02:49:58.048447+02:00"
+  },
+  {
+    "customer_id": "S06-C000776",
+    "full_name": "Maksym Kuzmenko",
+    "city": "Dnipro",
+    "registered_at": "2025-04-25T15:21:50.594922+03:00"
+  },
+  {
+    "customer_id": "S06-C000777",
+    "full_name": "Olena Petrenko",
+    "city": "Lviv",
+    "registered_at": "2026-06-27T11:22:09.562268+03:00"
+  },
+  {
+    "customer_id": "S06-C000778",
+    "full_name": "Olena Romanenko",
+    "city": "Lviv",
+    "registered_at": "2026-03-22T11:43:20.369400+02:00"
+  },
+  {
+    "customer_id": "S06-C000779",
+    "full_name": "Pavlo Kuzmenko",
+    "city": "Dnipro",
+    "registered_at": "2025-05-07T04:39:48.862592+03:00"
+  },
+  {
+    "customer_id": "S06-C000780",
+    "full_name": "Andrii Moroz",
+    "city": "Lviv",
+    "registered_at": "2025-10-12T07:56:54.191880+03:00"
+  },
+  {
+    "customer_id": "S06-C000781",
+    "full_name": "Taras Polishchuk",
+    "city": "Lviv",
+    "registered_at": "2024-04-17T21:59:16.082617+03:00"
+  },
+  {
+    "customer_id": "S06-C000782",
+    "full_name": "Tetiana Savchenko",
+    "city": "Kharkiv",
+    "registered_at": "2024-12-17T04:30:25.788910+02:00"
+  },
+  {
+    "customer_id": "S06-C000783",
+    "full_name": "Roman Tkachenko",
+    "city": "Odesa",
+    "registered_at": "2024-11-20T04:54:22.273016+02:00"
+  },
+  {
+    "customer_id": "S06-C000784",
+    "full_name": "Ihor Polishchuk",
+    "city": "Dnipro",
+    "registered_at": "2025-05-05T06:19:04.084283+03:00"
+  },
+  {
+    "customer_id": "S06-C000785",
+    "full_name": "Mykhailo Tkachenko",
+    "city": "Lviv",
+    "registered_at": "2024-05-03T22:39:31.987052+03:00"
+  },
+  {
+    "customer_id": "S06-C000786",
+    "full_name": "Anna Moroz",
+    "city": "Odesa",
+    "registered_at": "2026-03-19T22:02:09.731144+02:00"
+  },
+  {
+    "customer_id": "S06-C000787",
+    "full_name": "Olena Havryliuk",
+    "city": "Kyiv",
+    "registered_at": "2025-06-12T00:36:19.296099+03:00"
+  },
+  {
+    "customer_id": "S06-C000788",
+    "full_name": "Kateryna Moroz",
+    "city": "Lviv",
+    "registered_at": "2026-03-09T17:18:03.414452+02:00"
+  },
+  {
+    "customer_id": "S06-C000789",
+    "full_name": "Daria Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2026-07-02T19:20:37.691884+03:00"
+  },
+  {
+    "customer_id": "S06-C000790",
+    "full_name": "Natalia Kravchenko",
+    "city": "Dnipro",
+    "registered_at": "2024-11-19T16:55:58.658288+02:00"
+  },
+  {
+    "customer_id": "S06-C000791",
+    "full_name": "Marta Hnatiuk",
+    "city": "Kyiv",
+    "registered_at": "2025-11-11T10:11:12.793993+02:00"
+  },
+  {
+    "customer_id": "S06-C000792",
+    "full_name": "Mykhailo Kuzmenko",
+    "city": "Kyiv",
+    "registered_at": "2026-06-15T09:51:53.367364+03:00"
+  },
+  {
+    "customer_id": "S06-C000793",
+    "full_name": "Ivan Bondarenko",
+    "city": "Lviv",
+    "registered_at": "2024-04-01T13:31:33.473055+03:00"
+  },
+  {
+    "customer_id": "S06-C000794",
+    "full_name": "Oleksandr Kravchenko",
+    "city": "Lviv",
+    "registered_at": "2024-06-04T04:27:24.102624+03:00"
+  },
+  {
+    "customer_id": "S06-C000795",
+    "full_name": "Kateryna Koval",
+    "city": "Kyiv",
+    "registered_at": "2026-06-07T14:17:08.680281+03:00"
+  },
+  {
+    "customer_id": "S06-C000796",
+    "full_name": "Oleh Marchenko",
+    "city": "Lviv",
+    "registered_at": "2025-05-24T14:35:08.191980+03:00"
+  },
+  {
+    "customer_id": "S06-C000797",
+    "full_name": "Viktoriia Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2025-12-12T00:08:52.206480+02:00"
+  },
+  {
+    "customer_id": "S06-C000798",
+    "full_name": "Viktoriia Oliinyk",
+    "city": "Lviv",
+    "registered_at": "2026-07-26T20:36:32.695604+03:00"
+  },
+  {
+    "customer_id": "S06-C000799",
+    "full_name": "Ivan Hnatiuk",
+    "city": "Odesa",
+    "registered_at": "2024-09-18T21:32:22.343647+03:00"
+  },
+  {
+    "customer_id": "S06-C000800",
+    "full_name": "Maksym Marchenko",
+    "city": "Odesa",
+    "registered_at": "2025-03-29T08:27:45.608102+02:00"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "student_id": "S06",
+  "package_filename": "cityflow_S06_batch_01_normal_v1.zip",
+  "api_params": {
+    "date_from": "2026-09-01T00:00:00Z",
+    "date_to": "2026-09-07T23:59:59.999999Z",
+    "available_before": "2026-09-08T23:59:59Z",
+    "limit": 100,
+    "incident": "false"
+  },
+  "api_version": "CityFlow v1.0; endpoint /api/v1/delivery-events; X-API-Key",
+  "lab_fault_profile": "429 один раз на першій сторінці; 500 один раз на другій. Reset: restart API."
+}

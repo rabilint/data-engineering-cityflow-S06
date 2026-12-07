@@ -1,0 +1,34 @@
+{
+  "student_id": "S06",
+  "exported_at": "2026-11-29T14:10:22.127652+00:00",
+  "files": {
+    "core_customers.json": {
+      "rows": 799,
+      "sha256": "f952b9b7f015fb6d828bd66754ee206d4dc52f720a877418834abf1f5fa99f78"
+    },
+    "core_merchants.json": {
+      "rows": 42,
+      "sha256": "cb98d3880dc1cd374c9733d205e65c014e97d55f44a8ac9eaad099dffa19e7e0"
+    },
+    "core_products.json": {
+      "rows": 501,
+      "sha256": "74d95d62c6612b2602d514e870985dad5e6cb892b1173b90e0650a27dec834d1"
+    },
+    "core_orders.json": {
+      "rows": 5993,
+      "sha256": "2664967f7ba99d3472d070316b20a952a2783a7033d54749cc928351994e7e64"
+    },
+    "core_order_items.json": {
+      "rows": 13834,
+      "sha256": "6daa53a6eda431623db7ab9ddc685055571294a9cafc78e1b300b678fe82ad0b"
+    },
+    "api_orders.json": {
+      "rows": 420,
+      "sha256": "a7a0ed88e9f0bf52c4cf9ccab8caece7fca0156885524f3b82c7cce09c8d745b"
+    },
+    "events.json": {
+      "rows": 4101,
+      "sha256": "d555bb9f902567a4e903c8fd82b9ea726699ceb1f442cf702f8f567dd7bb8ba7"
+    }
+  }
+}

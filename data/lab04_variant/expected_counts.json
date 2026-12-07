@@ -1,0 +1,18 @@
+{
+  "student_id": "S06",
+  "scope": "Лише normal batch і зафіксоване API-вікно цієї ЛР4.",
+  "file_records": {
+    "orders": 420,
+    "order_items": 957
+  },
+  "api_records": 4101,
+  "api_unique_events": 4101,
+  "api_duplicate_records": 0,
+  "api_pages_at_limit_100": 42,
+  "staging_unique": {
+    "orders": 420,
+    "order_items": 957,
+    "delivery_events": 4101
+  },
+  "package_sha256": "f4991c19e6ff94abc3675a46fb9366fea65a176f45ce800fb96a279616c2543e"
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "8ee40d75-fbab-4d66-ba43-f0ad3790925f",
+  "student_id": "S06",
+  "scope": "project",
+  "dry_run": true,
+  "contract_version": "cityflow_v1",
+  "reference_time": "2026-10-15T08:00:00Z",
+  "status": "WARN",
+  "block_reasons": [],
+  "summary": {
+    "orders": {
+      "input": 6413,
+      "accepted": 6413,
+      "rejected": 0,
+      "duplicate": 0
+    },
+    "order_items": {
+      "input": 13834,
+      "accepted": 13834,
+      "rejected": 0,
+      "duplicate": 0
+    },
+    "delivery_events": {
+      "input": 4101,
+      "accepted": 3527,
+      "rejected": 574,
+      "duplicate": 0
+    }
+  },
+  "rule_results": {
+    "Q01": {
+      "severity": "BLOCK",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q02": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q03": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q04": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q05": {
+      "severity": "DUPLICATE",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q06": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q07": {
+      "severity": "REJECT",
+      "failed_count": 544,
+      "details": null
+    },
+    "Q08": {
+      "severity": "REJECT",
+      "failed_count": 30,
+      "details": null
+    },
+    "Q09": {
+      "severity": "WARN",
+      "failed_count": 1,
+      "details": {
+        "mismatched_orders": 1
+      }
+    },
+    "Q10": {
+      "severity": "WARN",
+      "failed_count": 1,
+      "details": {
+        "max_available_at": "2026-09-07T23:39:43+00:00",
+        "reference_time": "2026-10-15T08:00:00+00:00",
+        "age_days": 37.35
+      }
+    }
+  },
+  "report_path": "lab5\\runtime\\reports\\8ee40d75-fbab-4d66-ba43-f0ad3790925f.json"
+}

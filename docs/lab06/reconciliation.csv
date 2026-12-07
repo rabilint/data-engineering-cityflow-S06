@@ -1,0 +1,13 @@
+check_name,entity,currency,source_value,dwh_value,diff
+row_count,orders,ALL,6413,6413,0
+row_count,order_items,ALL,13834,13834,0
+except_all_source_minus_dwh,orders,ALL,0,0,0
+except_all_dwh_minus_source,orders,ALL,0,0,0
+except_all_source_minus_dwh,order_items,ALL,0,0,0
+except_all_dwh_minus_source,order_items,ALL,0,0,0
+sum_total_amount,orders,EUR,309.55,309.55,0.00
+sum_total_amount,orders,UAH,3840825.75,3840825.75,0.00
+sum_total_amount,orders,USD,773.50,773.50,0.00
+sum_line_total,order_items,EUR,251.62,251.62,0.00
+sum_line_total,order_items,UAH,3152245.13,3152245.13,0.00
+sum_line_total,order_items,USD,631.55,631.55,0.00

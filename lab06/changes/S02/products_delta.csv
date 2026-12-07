@@ -1,0 +1,31 @@
+source_batch_id,source_available_at,product_id,merchant_id,product_name,category,unit_price_uah,is_active,updated_at,change_type
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000179,S02-M00016,Bananas 1kg,produce,34.9,True,2026-09-23T06:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000106,S02-M00010,Pet Shampoo,pet_care,154.28,True,2026-09-22T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000419,S02-M00036,Treats,pet_food,230.01,True,2026-09-22T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000316,S02-M00026,Chicken Pizza,pizza,353.5,True,2026-09-25T02:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000447,S02-M00038,California Roll,sushi,357.44,True,2026-09-24T13:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000438,S02-M00037,Pet Shampoo,pet_care,118.84,True,2026-09-24T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000160,S02-M00014,Chicken Bowl,salads,150.2,True,2026-09-22T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000477,S02-M00040,Salmon Roll,sushi,293.21,True,2026-09-23T23:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000147,S02-M00013,Wholegrain Bread,bakery,78.95,True,2026-09-24T07:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000323,S02-M00027,Americano,coffee,43.41,True,2026-09-22T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000329,S02-M00027,Cinnamon Roll,pastries,75.9,True,2026-09-22T15:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000026,S02-M00003,Magnesium,vitamins,273.13,True,2026-09-24T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000390,S02-M00033,Toy,pet_accessories,119.74,False,2026-09-23T09:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000064,S02-M00006,Energy Drink,beverages,34.55,True,2026-09-23T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000143,S02-M00013,Greek Yogurt,dairy,169.03,True,2026-09-24T02:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000247,S02-M00021,Veggie Roll,sushi,309.54,True,2026-09-24T17:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000442,S02-M00037,Pet Shampoo,pet_care,308.19,True,2026-09-23T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000246,S02-M00021,Pepperoni,pizza,334.33,True,2026-09-24T05:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000265,S02-M00022,Tiramisu,desserts,199.21,True,2026-09-24T22:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000171,S02-M00015,Paper Towels,household,79.94,True,2026-09-23T19:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000223,S02-M00019,California Roll,sushi,514.69,True,2026-09-24T18:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000128,S02-M00012,Rice Bowl,ready_meals,105.22,True,2026-09-25T03:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000292,S02-M00024,Green Bowl,salads,228.96,True,2026-09-23T20:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000452,S02-M00038,Cheesecake,desserts,89.88,True,2026-09-23T20:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000151,S02-M00014,Margherita,pizza,285.24,True,2026-09-25T04:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000496,S02-M00042,Chicken Pizza,pizza,434.22,True,2026-09-23T16:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000264,S02-M00022,Brownie,desserts,201.13,True,2026-09-23T14:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000239,S02-M00020,Paw Balm,pet_care,135.22,True,2026-09-22T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000418,S02-M00036,Treats,pet_food,121.13,True,2026-09-23T11:00:00Z,price_or_status_change
+batch_03_dimensions,2026-09-22T08:00:00Z,S02-P000373,S02-M00031,Baby Wipes,baby_care,140.48,True,2026-09-24T11:00:00Z,price_or_status_change

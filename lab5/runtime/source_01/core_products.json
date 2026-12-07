@@ -1,0 +1,3509 @@
+[
+  {
+    "product_id": "S06-P000001",
+    "merchant_id": "S06-M00001",
+    "product_name": "Tiramisu",
+    "unit_price_uah": "118.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000002",
+    "merchant_id": "S06-M00001",
+    "product_name": "Classic Burger",
+    "unit_price_uah": "154.27",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000003",
+    "merchant_id": "S06-M00001",
+    "product_name": "Veggie Burger",
+    "unit_price_uah": "193.97",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000004",
+    "merchant_id": "S06-M00001",
+    "product_name": "Greek Salad",
+    "unit_price_uah": "156.22",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000005",
+    "merchant_id": "S06-M00001",
+    "product_name": "Caesar Salad",
+    "unit_price_uah": "151.60",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000006",
+    "merchant_id": "S06-M00001",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "139.99",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000007",
+    "merchant_id": "S06-M00001",
+    "product_name": "Brownie",
+    "unit_price_uah": "130.96",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000008",
+    "merchant_id": "S06-M00001",
+    "product_name": "Greek Salad",
+    "unit_price_uah": "161.91",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000009",
+    "merchant_id": "S06-M00001",
+    "product_name": "Veggie Burger",
+    "unit_price_uah": "207.84",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000010",
+    "merchant_id": "S06-M00001",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "195.66",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000011",
+    "merchant_id": "S06-M00001",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "119.89",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000012",
+    "merchant_id": "S06-M00001",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "156.54",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000013",
+    "merchant_id": "S06-M00001",
+    "product_name": "Chicken Burger",
+    "unit_price_uah": "151.92",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000014",
+    "merchant_id": "S06-M00001",
+    "product_name": "Greek Salad",
+    "unit_price_uah": "142.02",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000015",
+    "merchant_id": "S06-M00002",
+    "product_name": "Caesar Salad",
+    "unit_price_uah": "131.37",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000016",
+    "merchant_id": "S06-M00002",
+    "product_name": "Brownie",
+    "unit_price_uah": "180.05",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000017",
+    "merchant_id": "S06-M00002",
+    "product_name": "Apple Pie",
+    "unit_price_uah": "108.14",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000018",
+    "merchant_id": "S06-M00002",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "517.68",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000019",
+    "merchant_id": "S06-M00002",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "365.89",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000020",
+    "merchant_id": "S06-M00002",
+    "product_name": "California Roll",
+    "unit_price_uah": "283.03",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000021",
+    "merchant_id": "S06-M00002",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "264.85",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000022",
+    "merchant_id": "S06-M00002",
+    "product_name": "Margherita",
+    "unit_price_uah": "235.50",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000023",
+    "merchant_id": "S06-M00003",
+    "product_name": "Muffin",
+    "unit_price_uah": "108.50",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000024",
+    "merchant_id": "S06-M00003",
+    "product_name": "Latte",
+    "unit_price_uah": "49.96",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000025",
+    "merchant_id": "S06-M00003",
+    "product_name": "Honey Cake",
+    "unit_price_uah": "244.74",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000026",
+    "merchant_id": "S06-M00003",
+    "product_name": "Espresso",
+    "unit_price_uah": "77.69",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000027",
+    "merchant_id": "S06-M00003",
+    "product_name": "Baguette",
+    "unit_price_uah": "91.02",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000028",
+    "merchant_id": "S06-M00003",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "37.50",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000029",
+    "merchant_id": "S06-M00003",
+    "product_name": "Cappuccino",
+    "unit_price_uah": "78.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000030",
+    "merchant_id": "S06-M00003",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "137.62",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000031",
+    "merchant_id": "S06-M00003",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "92.82",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000032",
+    "merchant_id": "S06-M00003",
+    "product_name": "Espresso",
+    "unit_price_uah": "48.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000033",
+    "merchant_id": "S06-M00003",
+    "product_name": "Latte",
+    "unit_price_uah": "99.38",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000034",
+    "merchant_id": "S06-M00003",
+    "product_name": "Berry Cake",
+    "unit_price_uah": "745.07",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000035",
+    "merchant_id": "S06-M00003",
+    "product_name": "Sourdough",
+    "unit_price_uah": "55.05",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000036",
+    "merchant_id": "S06-M00003",
+    "product_name": "Ciabatta",
+    "unit_price_uah": "28.72",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000037",
+    "merchant_id": "S06-M00003",
+    "product_name": "Honey Cake",
+    "unit_price_uah": "183.39",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000038",
+    "merchant_id": "S06-M00004",
+    "product_name": "Crackers",
+    "unit_price_uah": "118.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000039",
+    "merchant_id": "S06-M00004",
+    "product_name": "Energy Drink",
+    "unit_price_uah": "47.89",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000040",
+    "merchant_id": "S06-M00004",
+    "product_name": "Crackers",
+    "unit_price_uah": "98.15",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000041",
+    "merchant_id": "S06-M00004",
+    "product_name": "Juice",
+    "unit_price_uah": "98.07",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000042",
+    "merchant_id": "S06-M00004",
+    "product_name": "Cleaning Spray",
+    "unit_price_uah": "269.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000043",
+    "merchant_id": "S06-M00004",
+    "product_name": "Coffee",
+    "unit_price_uah": "25.05",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000044",
+    "merchant_id": "S06-M00004",
+    "product_name": "Nuts",
+    "unit_price_uah": "97.63",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000045",
+    "merchant_id": "S06-M00004",
+    "product_name": "Soup",
+    "unit_price_uah": "251.60",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000046",
+    "merchant_id": "S06-M00004",
+    "product_name": "Pasta Box",
+    "unit_price_uah": "187.84",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000047",
+    "merchant_id": "S06-M00004",
+    "product_name": "Potato Chips",
+    "unit_price_uah": "53.92",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000048",
+    "merchant_id": "S06-M00004",
+    "product_name": "Energy Drink",
+    "unit_price_uah": "84.31",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000049",
+    "merchant_id": "S06-M00004",
+    "product_name": "Sandwich",
+    "unit_price_uah": "144.33",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000050",
+    "merchant_id": "S06-M00004",
+    "product_name": "Coffee",
+    "unit_price_uah": "33.16",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000051",
+    "merchant_id": "S06-M00005",
+    "product_name": "Chicken Burger",
+    "unit_price_uah": "159.91",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000052",
+    "merchant_id": "S06-M00005",
+    "product_name": "Veggie Burger",
+    "unit_price_uah": "153.49",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000053",
+    "merchant_id": "S06-M00005",
+    "product_name": "California Roll",
+    "unit_price_uah": "312.85",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000054",
+    "merchant_id": "S06-M00005",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "181.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000055",
+    "merchant_id": "S06-M00005",
+    "product_name": "Caesar Salad",
+    "unit_price_uah": "259.21",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000056",
+    "merchant_id": "S06-M00005",
+    "product_name": "Chicken Bowl",
+    "unit_price_uah": "129.90",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000057",
+    "merchant_id": "S06-M00005",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "473.65",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000058",
+    "merchant_id": "S06-M00005",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "258.19",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000059",
+    "merchant_id": "S06-M00006",
+    "product_name": "Potatoes 2kg",
+    "unit_price_uah": "19.72",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000060",
+    "merchant_id": "S06-M00006",
+    "product_name": "Potatoes 2kg",
+    "unit_price_uah": "55.95",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000061",
+    "merchant_id": "S06-M00006",
+    "product_name": "Croissant",
+    "unit_price_uah": "52.65",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000062",
+    "merchant_id": "S06-M00006",
+    "product_name": "Coffee Beans",
+    "unit_price_uah": "111.03",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000063",
+    "merchant_id": "S06-M00006",
+    "product_name": "Croissant",
+    "unit_price_uah": "139.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000064",
+    "merchant_id": "S06-M00006",
+    "product_name": "Greek Yogurt",
+    "unit_price_uah": "176.71",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000065",
+    "merchant_id": "S06-M00006",
+    "product_name": "Sourdough Bread",
+    "unit_price_uah": "87.47",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000066",
+    "merchant_id": "S06-M00006",
+    "product_name": "Paper Towels",
+    "unit_price_uah": "197.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000067",
+    "merchant_id": "S06-M00006",
+    "product_name": "Potatoes 2kg",
+    "unit_price_uah": "28.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000068",
+    "merchant_id": "S06-M00007",
+    "product_name": "Bananas 1kg",
+    "unit_price_uah": "63.82",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000069",
+    "merchant_id": "S06-M00007",
+    "product_name": "Milk 1L",
+    "unit_price_uah": "39.90",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000070",
+    "merchant_id": "S06-M00007",
+    "product_name": "Milk 1L",
+    "unit_price_uah": "132.27",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000071",
+    "merchant_id": "S06-M00007",
+    "product_name": "Orange Juice",
+    "unit_price_uah": "118.47",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000072",
+    "merchant_id": "S06-M00007",
+    "product_name": "Dish Soap",
+    "unit_price_uah": "79.07",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000073",
+    "merchant_id": "S06-M00007",
+    "product_name": "Tea",
+    "unit_price_uah": "62.60",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000074",
+    "merchant_id": "S06-M00007",
+    "product_name": "Coffee Beans",
+    "unit_price_uah": "58.19",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000075",
+    "merchant_id": "S06-M00007",
+    "product_name": "Croissant",
+    "unit_price_uah": "32.86",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000076",
+    "merchant_id": "S06-M00007",
+    "product_name": "Paper Towels",
+    "unit_price_uah": "276.02",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000077",
+    "merchant_id": "S06-M00007",
+    "product_name": "Tomatoes 1kg",
+    "unit_price_uah": "97.07",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000078",
+    "merchant_id": "S06-M00007",
+    "product_name": "Baguette",
+    "unit_price_uah": "81.82",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000079",
+    "merchant_id": "S06-M00007",
+    "product_name": "Mineral Water",
+    "unit_price_uah": "80.90",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000080",
+    "merchant_id": "S06-M00007",
+    "product_name": "Mineral Water",
+    "unit_price_uah": "133.21",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000081",
+    "merchant_id": "S06-M00008",
+    "product_name": "Classic Burger",
+    "unit_price_uah": "262.29",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000082",
+    "merchant_id": "S06-M00008",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "223.91",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000083",
+    "merchant_id": "S06-M00008",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "143.61",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000084",
+    "merchant_id": "S06-M00008",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "210.39",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000085",
+    "merchant_id": "S06-M00008",
+    "product_name": "Four Cheese",
+    "unit_price_uah": "200.47",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000086",
+    "merchant_id": "S06-M00008",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "326.87",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000087",
+    "merchant_id": "S06-M00008",
+    "product_name": "Greek Salad",
+    "unit_price_uah": "132.35",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000088",
+    "merchant_id": "S06-M00008",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "128.14",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000089",
+    "merchant_id": "S06-M00008",
+    "product_name": "Tiramisu",
+    "unit_price_uah": "153.60",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000090",
+    "merchant_id": "S06-M00008",
+    "product_name": "Apple Pie",
+    "unit_price_uah": "127.10",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000091",
+    "merchant_id": "S06-M00008",
+    "product_name": "Greek Salad",
+    "unit_price_uah": "214.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000092",
+    "merchant_id": "S06-M00008",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "446.38",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000093",
+    "merchant_id": "S06-M00008",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "279.38",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000094",
+    "merchant_id": "S06-M00008",
+    "product_name": "Chicken Bowl",
+    "unit_price_uah": "217.48",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000095",
+    "merchant_id": "S06-M00009",
+    "product_name": "Nuts",
+    "unit_price_uah": "59.97",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000096",
+    "merchant_id": "S06-M00009",
+    "product_name": "Cleaning Spray",
+    "unit_price_uah": "58.33",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000097",
+    "merchant_id": "S06-M00009",
+    "product_name": "Energy Drink",
+    "unit_price_uah": "72.16",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000098",
+    "merchant_id": "S06-M00009",
+    "product_name": "Nuts",
+    "unit_price_uah": "164.02",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000099",
+    "merchant_id": "S06-M00009",
+    "product_name": "Cleaning Spray",
+    "unit_price_uah": "188.55",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000100",
+    "merchant_id": "S06-M00009",
+    "product_name": "Coffee",
+    "unit_price_uah": "137.03",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000101",
+    "merchant_id": "S06-M00009",
+    "product_name": "Light Bulb",
+    "unit_price_uah": "216.53",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000102",
+    "merchant_id": "S06-M00009",
+    "product_name": "Crackers",
+    "unit_price_uah": "63.73",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000103",
+    "merchant_id": "S06-M00009",
+    "product_name": "Water",
+    "unit_price_uah": "71.61",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000104",
+    "merchant_id": "S06-M00009",
+    "product_name": "Nuts",
+    "unit_price_uah": "117.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000105",
+    "merchant_id": "S06-M00009",
+    "product_name": "Batteries",
+    "unit_price_uah": "76.28",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000106",
+    "merchant_id": "S06-M00009",
+    "product_name": "Juice",
+    "unit_price_uah": "87.31",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000107",
+    "merchant_id": "S06-M00009",
+    "product_name": "Chocolate",
+    "unit_price_uah": "114.64",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000108",
+    "merchant_id": "S06-M00009",
+    "product_name": "Batteries",
+    "unit_price_uah": "92.93",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000109",
+    "merchant_id": "S06-M00009",
+    "product_name": "Energy Drink",
+    "unit_price_uah": "57.35",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000110",
+    "merchant_id": "S06-M00009",
+    "product_name": "Juice",
+    "unit_price_uah": "39.92",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000111",
+    "merchant_id": "S06-M00010",
+    "product_name": "Baguette",
+    "unit_price_uah": "28.98",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000112",
+    "merchant_id": "S06-M00010",
+    "product_name": "Laundry Gel",
+    "unit_price_uah": "50.12",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000113",
+    "merchant_id": "S06-M00010",
+    "product_name": "Laundry Gel",
+    "unit_price_uah": "191.11",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000114",
+    "merchant_id": "S06-M00010",
+    "product_name": "Avocado",
+    "unit_price_uah": "52.09",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000115",
+    "merchant_id": "S06-M00010",
+    "product_name": "Mineral Water",
+    "unit_price_uah": "96.87",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000116",
+    "merchant_id": "S06-M00010",
+    "product_name": "Greek Yogurt",
+    "unit_price_uah": "165.13",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000117",
+    "merchant_id": "S06-M00010",
+    "product_name": "Tomatoes 1kg",
+    "unit_price_uah": "113.19",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000118",
+    "merchant_id": "S06-M00010",
+    "product_name": "Greek Yogurt",
+    "unit_price_uah": "80.55",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000119",
+    "merchant_id": "S06-M00011",
+    "product_name": "Margherita",
+    "unit_price_uah": "285.02",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000120",
+    "merchant_id": "S06-M00011",
+    "product_name": "Four Cheese",
+    "unit_price_uah": "253.47",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000121",
+    "merchant_id": "S06-M00011",
+    "product_name": "Chicken Burger",
+    "unit_price_uah": "212.27",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000122",
+    "merchant_id": "S06-M00011",
+    "product_name": "Caesar Salad",
+    "unit_price_uah": "130.94",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000123",
+    "merchant_id": "S06-M00011",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "197.87",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000124",
+    "merchant_id": "S06-M00011",
+    "product_name": "Four Cheese",
+    "unit_price_uah": "196.44",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000125",
+    "merchant_id": "S06-M00011",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "311.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000126",
+    "merchant_id": "S06-M00011",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "143.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000127",
+    "merchant_id": "S06-M00011",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "267.33",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000128",
+    "merchant_id": "S06-M00012",
+    "product_name": "Paper Towels",
+    "unit_price_uah": "93.67",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000129",
+    "merchant_id": "S06-M00012",
+    "product_name": "Cheese 250g",
+    "unit_price_uah": "120.10",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000130",
+    "merchant_id": "S06-M00012",
+    "product_name": "Sourdough Bread",
+    "unit_price_uah": "50.00",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000131",
+    "merchant_id": "S06-M00012",
+    "product_name": "Sourdough Bread",
+    "unit_price_uah": "48.24",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000132",
+    "merchant_id": "S06-M00012",
+    "product_name": "Apples 1kg",
+    "unit_price_uah": "98.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000133",
+    "merchant_id": "S06-M00012",
+    "product_name": "Baguette",
+    "unit_price_uah": "25.17",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000134",
+    "merchant_id": "S06-M00012",
+    "product_name": "Kefir 1L",
+    "unit_price_uah": "151.13",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000135",
+    "merchant_id": "S06-M00012",
+    "product_name": "Cheese 250g",
+    "unit_price_uah": "76.09",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000136",
+    "merchant_id": "S06-M00012",
+    "product_name": "Mineral Water",
+    "unit_price_uah": "56.66",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000137",
+    "merchant_id": "S06-M00012",
+    "product_name": "Wholegrain Bread",
+    "unit_price_uah": "26.15",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000138",
+    "merchant_id": "S06-M00012",
+    "product_name": "Tomatoes 1kg",
+    "unit_price_uah": "54.85",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000139",
+    "merchant_id": "S06-M00012",
+    "product_name": "Apples 1kg",
+    "unit_price_uah": "51.35",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000140",
+    "merchant_id": "S06-M00012",
+    "product_name": "Sourdough Bread",
+    "unit_price_uah": "45.66",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000141",
+    "merchant_id": "S06-M00012",
+    "product_name": "Avocado",
+    "unit_price_uah": "20.78",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000142",
+    "merchant_id": "S06-M00012",
+    "product_name": "Kefir 1L",
+    "unit_price_uah": "112.09",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000143",
+    "merchant_id": "S06-M00012",
+    "product_name": "Croissant",
+    "unit_price_uah": "70.52",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000144",
+    "merchant_id": "S06-M00013",
+    "product_name": "Rice Bowl",
+    "unit_price_uah": "109.96",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000145",
+    "merchant_id": "S06-M00013",
+    "product_name": "Soup",
+    "unit_price_uah": "94.96",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000146",
+    "merchant_id": "S06-M00013",
+    "product_name": "Energy Drink",
+    "unit_price_uah": "90.50",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000147",
+    "merchant_id": "S06-M00013",
+    "product_name": "Rice Bowl",
+    "unit_price_uah": "200.34",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000148",
+    "merchant_id": "S06-M00013",
+    "product_name": "Water",
+    "unit_price_uah": "144.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000149",
+    "merchant_id": "S06-M00013",
+    "product_name": "Crackers",
+    "unit_price_uah": "32.38",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000150",
+    "merchant_id": "S06-M00013",
+    "product_name": "Soup",
+    "unit_price_uah": "79.33",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000151",
+    "merchant_id": "S06-M00013",
+    "product_name": "Nuts",
+    "unit_price_uah": "31.13",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000152",
+    "merchant_id": "S06-M00013",
+    "product_name": "Water",
+    "unit_price_uah": "43.44",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000153",
+    "merchant_id": "S06-M00013",
+    "product_name": "Potato Chips",
+    "unit_price_uah": "33.73",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000154",
+    "merchant_id": "S06-M00013",
+    "product_name": "Chocolate",
+    "unit_price_uah": "103.54",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000155",
+    "merchant_id": "S06-M00014",
+    "product_name": "Flea Care",
+    "unit_price_uah": "58.62",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000156",
+    "merchant_id": "S06-M00014",
+    "product_name": "Cat Food",
+    "unit_price_uah": "433.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000157",
+    "merchant_id": "S06-M00014",
+    "product_name": "Dog Food",
+    "unit_price_uah": "75.68",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000158",
+    "merchant_id": "S06-M00014",
+    "product_name": "Pet Bed",
+    "unit_price_uah": "188.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000159",
+    "merchant_id": "S06-M00014",
+    "product_name": "Dog Food",
+    "unit_price_uah": "385.63",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000160",
+    "merchant_id": "S06-M00014",
+    "product_name": "Pet Bed",
+    "unit_price_uah": "92.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000161",
+    "merchant_id": "S06-M00014",
+    "product_name": "Paw Balm",
+    "unit_price_uah": "392.00",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000162",
+    "merchant_id": "S06-M00014",
+    "product_name": "Dental Care",
+    "unit_price_uah": "390.86",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000163",
+    "merchant_id": "S06-M00014",
+    "product_name": "Pet Shampoo",
+    "unit_price_uah": "288.40",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000164",
+    "merchant_id": "S06-M00014",
+    "product_name": "Cat Food",
+    "unit_price_uah": "93.97",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000165",
+    "merchant_id": "S06-M00014",
+    "product_name": "Collar",
+    "unit_price_uah": "332.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000166",
+    "merchant_id": "S06-M00014",
+    "product_name": "Leash",
+    "unit_price_uah": "491.56",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000167",
+    "merchant_id": "S06-M00014",
+    "product_name": "Collar",
+    "unit_price_uah": "778.33",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000168",
+    "merchant_id": "S06-M00015",
+    "product_name": "Chicken Bowl",
+    "unit_price_uah": "141.92",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000169",
+    "merchant_id": "S06-M00015",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "120.54",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000170",
+    "merchant_id": "S06-M00015",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "184.19",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000171",
+    "merchant_id": "S06-M00015",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "523.82",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000172",
+    "merchant_id": "S06-M00015",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "267.98",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000173",
+    "merchant_id": "S06-M00015",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "230.93",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000174",
+    "merchant_id": "S06-M00015",
+    "product_name": "Brownie",
+    "unit_price_uah": "185.24",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000175",
+    "merchant_id": "S06-M00015",
+    "product_name": "Brownie",
+    "unit_price_uah": "190.19",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000176",
+    "merchant_id": "S06-M00015",
+    "product_name": "Greek Salad",
+    "unit_price_uah": "254.02",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000177",
+    "merchant_id": "S06-M00016",
+    "product_name": "Vitamin D",
+    "unit_price_uah": "295.40",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000178",
+    "merchant_id": "S06-M00016",
+    "product_name": "Baby Wipes",
+    "unit_price_uah": "187.31",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000179",
+    "merchant_id": "S06-M00016",
+    "product_name": "Magnesium",
+    "unit_price_uah": "195.63",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000180",
+    "merchant_id": "S06-M00016",
+    "product_name": "Omega 3",
+    "unit_price_uah": "188.90",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000181",
+    "merchant_id": "S06-M00016",
+    "product_name": "Skin Cream",
+    "unit_price_uah": "252.27",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000182",
+    "merchant_id": "S06-M00016",
+    "product_name": "Magnesium",
+    "unit_price_uah": "266.13",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000183",
+    "merchant_id": "S06-M00016",
+    "product_name": "Baby Wipes",
+    "unit_price_uah": "584.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000184",
+    "merchant_id": "S06-M00016",
+    "product_name": "Diapers",
+    "unit_price_uah": "191.42",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000185",
+    "merchant_id": "S06-M00016",
+    "product_name": "Omega 3",
+    "unit_price_uah": "189.37",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000186",
+    "merchant_id": "S06-M00016",
+    "product_name": "Toothpaste",
+    "unit_price_uah": "200.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000187",
+    "merchant_id": "S06-M00016",
+    "product_name": "Omega 3",
+    "unit_price_uah": "375.14",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000188",
+    "merchant_id": "S06-M00017",
+    "product_name": "Flea Care",
+    "unit_price_uah": "251.31",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000189",
+    "merchant_id": "S06-M00017",
+    "product_name": "Cat Food",
+    "unit_price_uah": "188.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000190",
+    "merchant_id": "S06-M00017",
+    "product_name": "Toy",
+    "unit_price_uah": "684.39",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000191",
+    "merchant_id": "S06-M00017",
+    "product_name": "Paw Balm",
+    "unit_price_uah": "81.56",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000192",
+    "merchant_id": "S06-M00017",
+    "product_name": "Dog Food",
+    "unit_price_uah": "212.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000193",
+    "merchant_id": "S06-M00017",
+    "product_name": "Wet Food",
+    "unit_price_uah": "108.51",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000194",
+    "merchant_id": "S06-M00017",
+    "product_name": "Dog Food",
+    "unit_price_uah": "594.99",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000195",
+    "merchant_id": "S06-M00017",
+    "product_name": "Flea Care",
+    "unit_price_uah": "161.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000196",
+    "merchant_id": "S06-M00017",
+    "product_name": "Leash",
+    "unit_price_uah": "640.03",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000197",
+    "merchant_id": "S06-M00017",
+    "product_name": "Pet Bed",
+    "unit_price_uah": "96.07",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000198",
+    "merchant_id": "S06-M00017",
+    "product_name": "Dental Care",
+    "unit_price_uah": "214.66",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000199",
+    "merchant_id": "S06-M00017",
+    "product_name": "Toy",
+    "unit_price_uah": "148.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000200",
+    "merchant_id": "S06-M00017",
+    "product_name": "Pet Shampoo",
+    "unit_price_uah": "167.64",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000201",
+    "merchant_id": "S06-M00017",
+    "product_name": "Toy",
+    "unit_price_uah": "512.20",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000202",
+    "merchant_id": "S06-M00017",
+    "product_name": "Wet Food",
+    "unit_price_uah": "516.15",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000203",
+    "merchant_id": "S06-M00017",
+    "product_name": "Flea Care",
+    "unit_price_uah": "91.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000204",
+    "merchant_id": "S06-M00018",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "239.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000205",
+    "merchant_id": "S06-M00018",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "326.41",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000206",
+    "merchant_id": "S06-M00018",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "401.41",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000207",
+    "merchant_id": "S06-M00018",
+    "product_name": "Caesar Salad",
+    "unit_price_uah": "167.41",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000208",
+    "merchant_id": "S06-M00018",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "124.85",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000209",
+    "merchant_id": "S06-M00018",
+    "product_name": "Veggie Burger",
+    "unit_price_uah": "200.58",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000210",
+    "merchant_id": "S06-M00018",
+    "product_name": "California Roll",
+    "unit_price_uah": "235.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000211",
+    "merchant_id": "S06-M00018",
+    "product_name": "Brownie",
+    "unit_price_uah": "92.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000212",
+    "merchant_id": "S06-M00018",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "402.70",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000213",
+    "merchant_id": "S06-M00018",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "468.87",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000214",
+    "merchant_id": "S06-M00018",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "171.15",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000215",
+    "merchant_id": "S06-M00018",
+    "product_name": "Veggie Pizza",
+    "unit_price_uah": "215.66",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000216",
+    "merchant_id": "S06-M00018",
+    "product_name": "Brownie",
+    "unit_price_uah": "107.10",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000217",
+    "merchant_id": "S06-M00018",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "261.28",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000218",
+    "merchant_id": "S06-M00018",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "539.24",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000219",
+    "merchant_id": "S06-M00019",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "400.35",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000220",
+    "merchant_id": "S06-M00019",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "260.83",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000221",
+    "merchant_id": "S06-M00019",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "135.58",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000222",
+    "merchant_id": "S06-M00019",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "231.70",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000223",
+    "merchant_id": "S06-M00019",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "292.84",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000224",
+    "merchant_id": "S06-M00019",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "238.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000225",
+    "merchant_id": "S06-M00019",
+    "product_name": "Classic Burger",
+    "unit_price_uah": "283.35",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000226",
+    "merchant_id": "S06-M00019",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "316.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000227",
+    "merchant_id": "S06-M00019",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "210.58",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000228",
+    "merchant_id": "S06-M00019",
+    "product_name": "Brownie",
+    "unit_price_uah": "94.22",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000229",
+    "merchant_id": "S06-M00020",
+    "product_name": "Greek Salad",
+    "unit_price_uah": "136.86",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000230",
+    "merchant_id": "S06-M00020",
+    "product_name": "Caesar Salad",
+    "unit_price_uah": "168.84",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000231",
+    "merchant_id": "S06-M00020",
+    "product_name": "Veggie Burger",
+    "unit_price_uah": "153.73",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000232",
+    "merchant_id": "S06-M00020",
+    "product_name": "Veggie Pizza",
+    "unit_price_uah": "200.92",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000233",
+    "merchant_id": "S06-M00020",
+    "product_name": "Chicken Burger",
+    "unit_price_uah": "293.40",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000234",
+    "merchant_id": "S06-M00020",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "354.39",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000235",
+    "merchant_id": "S06-M00020",
+    "product_name": "Margherita",
+    "unit_price_uah": "231.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000236",
+    "merchant_id": "S06-M00020",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "147.13",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000237",
+    "merchant_id": "S06-M00020",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "309.51",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000238",
+    "merchant_id": "S06-M00020",
+    "product_name": "Margherita",
+    "unit_price_uah": "321.15",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000239",
+    "merchant_id": "S06-M00021",
+    "product_name": "Avocado",
+    "unit_price_uah": "109.45",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000240",
+    "merchant_id": "S06-M00021",
+    "product_name": "Trash Bags",
+    "unit_price_uah": "137.58",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000241",
+    "merchant_id": "S06-M00021",
+    "product_name": "Coffee Beans",
+    "unit_price_uah": "29.37",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000242",
+    "merchant_id": "S06-M00021",
+    "product_name": "Dish Soap",
+    "unit_price_uah": "65.98",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000243",
+    "merchant_id": "S06-M00021",
+    "product_name": "Laundry Gel",
+    "unit_price_uah": "199.04",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000244",
+    "merchant_id": "S06-M00021",
+    "product_name": "Orange Juice",
+    "unit_price_uah": "31.68",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000245",
+    "merchant_id": "S06-M00021",
+    "product_name": "Baguette",
+    "unit_price_uah": "86.26",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000246",
+    "merchant_id": "S06-M00021",
+    "product_name": "Croissant",
+    "unit_price_uah": "111.36",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000247",
+    "merchant_id": "S06-M00021",
+    "product_name": "Dish Soap",
+    "unit_price_uah": "196.01",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000248",
+    "merchant_id": "S06-M00021",
+    "product_name": "Cheese 250g",
+    "unit_price_uah": "41.99",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000249",
+    "merchant_id": "S06-M00021",
+    "product_name": "Trash Bags",
+    "unit_price_uah": "123.07",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000250",
+    "merchant_id": "S06-M00021",
+    "product_name": "Dish Soap",
+    "unit_price_uah": "107.45",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000251",
+    "merchant_id": "S06-M00021",
+    "product_name": "Butter",
+    "unit_price_uah": "89.74",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000252",
+    "merchant_id": "S06-M00022",
+    "product_name": "Cheese 250g",
+    "unit_price_uah": "48.58",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000253",
+    "merchant_id": "S06-M00022",
+    "product_name": "Wholegrain Bread",
+    "unit_price_uah": "47.20",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000254",
+    "merchant_id": "S06-M00022",
+    "product_name": "Croissant",
+    "unit_price_uah": "29.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000255",
+    "merchant_id": "S06-M00022",
+    "product_name": "Baguette",
+    "unit_price_uah": "88.27",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000256",
+    "merchant_id": "S06-M00022",
+    "product_name": "Paper Towels",
+    "unit_price_uah": "95.53",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000257",
+    "merchant_id": "S06-M00022",
+    "product_name": "Baguette",
+    "unit_price_uah": "32.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000258",
+    "merchant_id": "S06-M00022",
+    "product_name": "Dish Soap",
+    "unit_price_uah": "147.91",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000259",
+    "merchant_id": "S06-M00022",
+    "product_name": "Wholegrain Bread",
+    "unit_price_uah": "86.11",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000260",
+    "merchant_id": "S06-M00022",
+    "product_name": "Tomatoes 1kg",
+    "unit_price_uah": "45.00",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000261",
+    "merchant_id": "S06-M00022",
+    "product_name": "Dish Soap",
+    "unit_price_uah": "169.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000262",
+    "merchant_id": "S06-M00022",
+    "product_name": "Apples 1kg",
+    "unit_price_uah": "64.90",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000263",
+    "merchant_id": "S06-M00022",
+    "product_name": "Laundry Gel",
+    "unit_price_uah": "70.06",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000264",
+    "merchant_id": "S06-M00022",
+    "product_name": "Butter",
+    "unit_price_uah": "106.91",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000265",
+    "merchant_id": "S06-M00022",
+    "product_name": "Croissant",
+    "unit_price_uah": "48.26",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000266",
+    "merchant_id": "S06-M00022",
+    "product_name": "Sourdough Bread",
+    "unit_price_uah": "45.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000267",
+    "merchant_id": "S06-M00022",
+    "product_name": "Avocado",
+    "unit_price_uah": "61.94",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000268",
+    "merchant_id": "S06-M00023",
+    "product_name": "Flea Care",
+    "unit_price_uah": "415.97",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000269",
+    "merchant_id": "S06-M00023",
+    "product_name": "Treats",
+    "unit_price_uah": "82.24",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000270",
+    "merchant_id": "S06-M00023",
+    "product_name": "Pet Bed",
+    "unit_price_uah": "585.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000271",
+    "merchant_id": "S06-M00023",
+    "product_name": "Dog Food",
+    "unit_price_uah": "305.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000272",
+    "merchant_id": "S06-M00023",
+    "product_name": "Pet Shampoo",
+    "unit_price_uah": "94.41",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000273",
+    "merchant_id": "S06-M00023",
+    "product_name": "Dental Care",
+    "unit_price_uah": "388.53",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000274",
+    "merchant_id": "S06-M00023",
+    "product_name": "Leash",
+    "unit_price_uah": "429.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000275",
+    "merchant_id": "S06-M00023",
+    "product_name": "Pet Shampoo",
+    "unit_price_uah": "64.45",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000276",
+    "merchant_id": "S06-M00023",
+    "product_name": "Wet Food",
+    "unit_price_uah": "66.47",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000277",
+    "merchant_id": "S06-M00023",
+    "product_name": "Paw Balm",
+    "unit_price_uah": "336.68",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000278",
+    "merchant_id": "S06-M00023",
+    "product_name": "Wet Food",
+    "unit_price_uah": "182.95",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000279",
+    "merchant_id": "S06-M00023",
+    "product_name": "Pet Bed",
+    "unit_price_uah": "173.19",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000280",
+    "merchant_id": "S06-M00024",
+    "product_name": "Bananas 1kg",
+    "unit_price_uah": "45.40",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000281",
+    "merchant_id": "S06-M00024",
+    "product_name": "Apples 1kg",
+    "unit_price_uah": "35.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000282",
+    "merchant_id": "S06-M00024",
+    "product_name": "Milk 1L",
+    "unit_price_uah": "127.20",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000283",
+    "merchant_id": "S06-M00024",
+    "product_name": "Sourdough Bread",
+    "unit_price_uah": "75.83",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000284",
+    "merchant_id": "S06-M00024",
+    "product_name": "Greek Yogurt",
+    "unit_price_uah": "98.91",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000285",
+    "merchant_id": "S06-M00024",
+    "product_name": "Mineral Water",
+    "unit_price_uah": "66.74",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000286",
+    "merchant_id": "S06-M00024",
+    "product_name": "Avocado",
+    "unit_price_uah": "51.85",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000287",
+    "merchant_id": "S06-M00024",
+    "product_name": "Potatoes 2kg",
+    "unit_price_uah": "59.78",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000288",
+    "merchant_id": "S06-M00024",
+    "product_name": "Mineral Water",
+    "unit_price_uah": "26.03",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000289",
+    "merchant_id": "S06-M00024",
+    "product_name": "Paper Towels",
+    "unit_price_uah": "323.05",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000290",
+    "merchant_id": "S06-M00024",
+    "product_name": "Mineral Water",
+    "unit_price_uah": "140.21",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000291",
+    "merchant_id": "S06-M00024",
+    "product_name": "Potatoes 2kg",
+    "unit_price_uah": "27.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000292",
+    "merchant_id": "S06-M00024",
+    "product_name": "Cheese 250g",
+    "unit_price_uah": "38.03",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000293",
+    "merchant_id": "S06-M00025",
+    "product_name": "Espresso",
+    "unit_price_uah": "98.72",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000294",
+    "merchant_id": "S06-M00025",
+    "product_name": "Sourdough",
+    "unit_price_uah": "44.51",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000295",
+    "merchant_id": "S06-M00025",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "124.44",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000296",
+    "merchant_id": "S06-M00025",
+    "product_name": "Berry Cake",
+    "unit_price_uah": "574.34",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000297",
+    "merchant_id": "S06-M00025",
+    "product_name": "Rye Bread",
+    "unit_price_uah": "38.49",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000298",
+    "merchant_id": "S06-M00025",
+    "product_name": "Danish",
+    "unit_price_uah": "62.01",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000299",
+    "merchant_id": "S06-M00025",
+    "product_name": "Latte",
+    "unit_price_uah": "65.78",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000300",
+    "merchant_id": "S06-M00025",
+    "product_name": "Croissant",
+    "unit_price_uah": "54.95",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000301",
+    "merchant_id": "S06-M00025",
+    "product_name": "Latte",
+    "unit_price_uah": "92.21",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000302",
+    "merchant_id": "S06-M00025",
+    "product_name": "Chocolate Cake",
+    "unit_price_uah": "583.97",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000303",
+    "merchant_id": "S06-M00026",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "212.90",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000304",
+    "merchant_id": "S06-M00026",
+    "product_name": "Veggie Burger",
+    "unit_price_uah": "214.04",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000305",
+    "merchant_id": "S06-M00026",
+    "product_name": "Chicken Burger",
+    "unit_price_uah": "260.63",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000306",
+    "merchant_id": "S06-M00026",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "238.31",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000307",
+    "merchant_id": "S06-M00026",
+    "product_name": "Veggie Burger",
+    "unit_price_uah": "299.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000308",
+    "merchant_id": "S06-M00026",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "318.63",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000309",
+    "merchant_id": "S06-M00026",
+    "product_name": "Margherita",
+    "unit_price_uah": "251.28",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000310",
+    "merchant_id": "S06-M00026",
+    "product_name": "Apple Pie",
+    "unit_price_uah": "115.20",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000311",
+    "merchant_id": "S06-M00027",
+    "product_name": "Greek Yogurt",
+    "unit_price_uah": "93.40",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000312",
+    "merchant_id": "S06-M00027",
+    "product_name": "Avocado",
+    "unit_price_uah": "49.19",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000313",
+    "merchant_id": "S06-M00027",
+    "product_name": "Paper Towels",
+    "unit_price_uah": "131.31",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000314",
+    "merchant_id": "S06-M00027",
+    "product_name": "Sourdough Bread",
+    "unit_price_uah": "59.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000315",
+    "merchant_id": "S06-M00027",
+    "product_name": "Coffee Beans",
+    "unit_price_uah": "61.80",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000316",
+    "merchant_id": "S06-M00027",
+    "product_name": "Trash Bags",
+    "unit_price_uah": "373.00",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000317",
+    "merchant_id": "S06-M00027",
+    "product_name": "Baguette",
+    "unit_price_uah": "25.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000318",
+    "merchant_id": "S06-M00027",
+    "product_name": "Trash Bags",
+    "unit_price_uah": "107.65",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000319",
+    "merchant_id": "S06-M00028",
+    "product_name": "Chocolate",
+    "unit_price_uah": "125.51",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000320",
+    "merchant_id": "S06-M00028",
+    "product_name": "Tissues",
+    "unit_price_uah": "73.04",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000321",
+    "merchant_id": "S06-M00028",
+    "product_name": "Crackers",
+    "unit_price_uah": "117.59",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000322",
+    "merchant_id": "S06-M00028",
+    "product_name": "Tissues",
+    "unit_price_uah": "64.59",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000323",
+    "merchant_id": "S06-M00028",
+    "product_name": "Soup",
+    "unit_price_uah": "254.62",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000325",
+    "merchant_id": "S06-M00028",
+    "product_name": "Crackers",
+    "unit_price_uah": "54.36",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000326",
+    "merchant_id": "S06-M00028",
+    "product_name": "Chocolate",
+    "unit_price_uah": "32.20",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000327",
+    "merchant_id": "S06-M00029",
+    "product_name": "Rice Bowl",
+    "unit_price_uah": "112.63",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000328",
+    "merchant_id": "S06-M00029",
+    "product_name": "Water",
+    "unit_price_uah": "31.20",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000329",
+    "merchant_id": "S06-M00029",
+    "product_name": "Batteries",
+    "unit_price_uah": "272.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000330",
+    "merchant_id": "S06-M00029",
+    "product_name": "Coffee",
+    "unit_price_uah": "126.97",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000331",
+    "merchant_id": "S06-M00029",
+    "product_name": "Rice Bowl",
+    "unit_price_uah": "119.70",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000332",
+    "merchant_id": "S06-M00029",
+    "product_name": "Light Bulb",
+    "unit_price_uah": "203.82",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000333",
+    "merchant_id": "S06-M00029",
+    "product_name": "Pasta Box",
+    "unit_price_uah": "150.97",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000334",
+    "merchant_id": "S06-M00029",
+    "product_name": "Pasta Box",
+    "unit_price_uah": "185.09",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000335",
+    "merchant_id": "S06-M00029",
+    "product_name": "Pasta Box",
+    "unit_price_uah": "209.30",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000336",
+    "merchant_id": "S06-M00029",
+    "product_name": "Energy Drink",
+    "unit_price_uah": "58.15",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000337",
+    "merchant_id": "S06-M00029",
+    "product_name": "Water",
+    "unit_price_uah": "114.08",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000338",
+    "merchant_id": "S06-M00029",
+    "product_name": "Crackers",
+    "unit_price_uah": "52.33",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000339",
+    "merchant_id": "S06-M00029",
+    "product_name": "Energy Drink",
+    "unit_price_uah": "102.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000340",
+    "merchant_id": "S06-M00029",
+    "product_name": "Tissues",
+    "unit_price_uah": "235.94",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000341",
+    "merchant_id": "S06-M00029",
+    "product_name": "Light Bulb",
+    "unit_price_uah": "188.11",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000342",
+    "merchant_id": "S06-M00029",
+    "product_name": "Cleaning Spray",
+    "unit_price_uah": "295.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000343",
+    "merchant_id": "S06-M00030",
+    "product_name": "Sourdough",
+    "unit_price_uah": "59.46",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000344",
+    "merchant_id": "S06-M00030",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "130.96",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000345",
+    "merchant_id": "S06-M00030",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "37.30",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000346",
+    "merchant_id": "S06-M00030",
+    "product_name": "Cappuccino",
+    "unit_price_uah": "93.55",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000347",
+    "merchant_id": "S06-M00030",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "124.44",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000348",
+    "merchant_id": "S06-M00030",
+    "product_name": "Espresso",
+    "unit_price_uah": "48.93",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000349",
+    "merchant_id": "S06-M00030",
+    "product_name": "Americano",
+    "unit_price_uah": "83.90",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000350",
+    "merchant_id": "S06-M00030",
+    "product_name": "Cappuccino",
+    "unit_price_uah": "63.10",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000351",
+    "merchant_id": "S06-M00030",
+    "product_name": "Danish",
+    "unit_price_uah": "77.34",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000352",
+    "merchant_id": "S06-M00030",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "201.85",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000353",
+    "merchant_id": "S06-M00030",
+    "product_name": "Honey Cake",
+    "unit_price_uah": "172.23",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000354",
+    "merchant_id": "S06-M00030",
+    "product_name": "Chocolate Cake",
+    "unit_price_uah": "217.34",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000355",
+    "merchant_id": "S06-M00030",
+    "product_name": "Espresso",
+    "unit_price_uah": "51.42",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000356",
+    "merchant_id": "S06-M00030",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "124.07",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000357",
+    "merchant_id": "S06-M00031",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "152.14",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000358",
+    "merchant_id": "S06-M00031",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "359.21",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000359",
+    "merchant_id": "S06-M00031",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "170.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000360",
+    "merchant_id": "S06-M00031",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "393.61",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000361",
+    "merchant_id": "S06-M00031",
+    "product_name": "California Roll",
+    "unit_price_uah": "371.02",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000362",
+    "merchant_id": "S06-M00031",
+    "product_name": "Brownie",
+    "unit_price_uah": "144.84",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000363",
+    "merchant_id": "S06-M00031",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "225.48",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000364",
+    "merchant_id": "S06-M00031",
+    "product_name": "Pepperoni",
+    "unit_price_uah": "413.36",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000366",
+    "merchant_id": "S06-M00031",
+    "product_name": "Margherita",
+    "unit_price_uah": "351.68",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000367",
+    "merchant_id": "S06-M00031",
+    "product_name": "Classic Burger",
+    "unit_price_uah": "286.22",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000368",
+    "merchant_id": "S06-M00031",
+    "product_name": "Margherita",
+    "unit_price_uah": "171.77",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000369",
+    "merchant_id": "S06-M00031",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "291.72",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000370",
+    "merchant_id": "S06-M00031",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "133.83",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000371",
+    "merchant_id": "S06-M00032",
+    "product_name": "Sandwich",
+    "unit_price_uah": "82.90",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000372",
+    "merchant_id": "S06-M00032",
+    "product_name": "Chocolate",
+    "unit_price_uah": "53.63",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000373",
+    "merchant_id": "S06-M00032",
+    "product_name": "Nuts",
+    "unit_price_uah": "129.04",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000374",
+    "merchant_id": "S06-M00032",
+    "product_name": "Rice Bowl",
+    "unit_price_uah": "158.40",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000375",
+    "merchant_id": "S06-M00032",
+    "product_name": "Light Bulb",
+    "unit_price_uah": "297.65",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000376",
+    "merchant_id": "S06-M00032",
+    "product_name": "Sandwich",
+    "unit_price_uah": "118.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000377",
+    "merchant_id": "S06-M00032",
+    "product_name": "Chocolate",
+    "unit_price_uah": "68.28",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000378",
+    "merchant_id": "S06-M00032",
+    "product_name": "Juice",
+    "unit_price_uah": "43.76",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000379",
+    "merchant_id": "S06-M00032",
+    "product_name": "Sandwich",
+    "unit_price_uah": "134.37",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000380",
+    "merchant_id": "S06-M00032",
+    "product_name": "Juice",
+    "unit_price_uah": "47.53",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000381",
+    "merchant_id": "S06-M00033",
+    "product_name": "Baguette",
+    "unit_price_uah": "132.40",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000382",
+    "merchant_id": "S06-M00033",
+    "product_name": "Avocado",
+    "unit_price_uah": "21.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000383",
+    "merchant_id": "S06-M00033",
+    "product_name": "Bananas 1kg",
+    "unit_price_uah": "67.45",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000384",
+    "merchant_id": "S06-M00033",
+    "product_name": "Cola",
+    "unit_price_uah": "132.33",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000385",
+    "merchant_id": "S06-M00033",
+    "product_name": "Laundry Gel",
+    "unit_price_uah": "202.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000386",
+    "merchant_id": "S06-M00033",
+    "product_name": "Trash Bags",
+    "unit_price_uah": "82.05",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000387",
+    "merchant_id": "S06-M00033",
+    "product_name": "Trash Bags",
+    "unit_price_uah": "86.27",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000388",
+    "merchant_id": "S06-M00033",
+    "product_name": "Sourdough Bread",
+    "unit_price_uah": "94.16",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000389",
+    "merchant_id": "S06-M00034",
+    "product_name": "Margherita",
+    "unit_price_uah": "317.36",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000390",
+    "merchant_id": "S06-M00034",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "385.67",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000391",
+    "merchant_id": "S06-M00034",
+    "product_name": "Chicken Bowl",
+    "unit_price_uah": "157.97",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000392",
+    "merchant_id": "S06-M00034",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "206.24",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000393",
+    "merchant_id": "S06-M00034",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "303.54",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000394",
+    "merchant_id": "S06-M00034",
+    "product_name": "Veggie Burger",
+    "unit_price_uah": "278.50",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000395",
+    "merchant_id": "S06-M00034",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "252.25",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000396",
+    "merchant_id": "S06-M00034",
+    "product_name": "Chicken Bowl",
+    "unit_price_uah": "218.55",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000397",
+    "merchant_id": "S06-M00034",
+    "product_name": "Classic Burger",
+    "unit_price_uah": "180.64",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000398",
+    "merchant_id": "S06-M00034",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "356.24",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000399",
+    "merchant_id": "S06-M00034",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "355.31",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000400",
+    "merchant_id": "S06-M00034",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "387.10",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000401",
+    "merchant_id": "S06-M00034",
+    "product_name": "Margherita",
+    "unit_price_uah": "396.78",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000402",
+    "merchant_id": "S06-M00035",
+    "product_name": "Omega 3",
+    "unit_price_uah": "523.86",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000403",
+    "merchant_id": "S06-M00035",
+    "product_name": "Hand Soap",
+    "unit_price_uah": "102.48",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000404",
+    "merchant_id": "S06-M00035",
+    "product_name": "Baby Cream",
+    "unit_price_uah": "568.05",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000405",
+    "merchant_id": "S06-M00035",
+    "product_name": "Magnesium",
+    "unit_price_uah": "164.21",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000406",
+    "merchant_id": "S06-M00035",
+    "product_name": "Vitamin C",
+    "unit_price_uah": "243.73",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000407",
+    "merchant_id": "S06-M00035",
+    "product_name": "Skin Cream",
+    "unit_price_uah": "218.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000408",
+    "merchant_id": "S06-M00035",
+    "product_name": "Skin Cream",
+    "unit_price_uah": "103.16",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000409",
+    "merchant_id": "S06-M00035",
+    "product_name": "Baby Wipes",
+    "unit_price_uah": "314.10",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000410",
+    "merchant_id": "S06-M00035",
+    "product_name": "Diapers",
+    "unit_price_uah": "378.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000411",
+    "merchant_id": "S06-M00035",
+    "product_name": "Baby Cream",
+    "unit_price_uah": "180.04",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000412",
+    "merchant_id": "S06-M00035",
+    "product_name": "Omega 3",
+    "unit_price_uah": "291.04",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000413",
+    "merchant_id": "S06-M00036",
+    "product_name": "Four Cheese",
+    "unit_price_uah": "240.64",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000414",
+    "merchant_id": "S06-M00036",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "246.19",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000415",
+    "merchant_id": "S06-M00036",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "105.02",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000416",
+    "merchant_id": "S06-M00036",
+    "product_name": "Four Cheese",
+    "unit_price_uah": "261.62",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000417",
+    "merchant_id": "S06-M00036",
+    "product_name": "Chicken Burger",
+    "unit_price_uah": "183.29",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000418",
+    "merchant_id": "S06-M00036",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "180.32",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000419",
+    "merchant_id": "S06-M00036",
+    "product_name": "Brownie",
+    "unit_price_uah": "171.84",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000420",
+    "merchant_id": "S06-M00036",
+    "product_name": "Four Cheese",
+    "unit_price_uah": "223.66",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000421",
+    "merchant_id": "S06-M00037",
+    "product_name": "Orange Juice",
+    "unit_price_uah": "187.01",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000422",
+    "merchant_id": "S06-M00037",
+    "product_name": "Tomatoes 1kg",
+    "unit_price_uah": "28.61",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000423",
+    "merchant_id": "S06-M00037",
+    "product_name": "Apples 1kg",
+    "unit_price_uah": "91.10",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000424",
+    "merchant_id": "S06-M00037",
+    "product_name": "Tomatoes 1kg",
+    "unit_price_uah": "36.74",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000425",
+    "merchant_id": "S06-M00037",
+    "product_name": "Mineral Water",
+    "unit_price_uah": "57.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000426",
+    "merchant_id": "S06-M00037",
+    "product_name": "Trash Bags",
+    "unit_price_uah": "141.52",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000427",
+    "merchant_id": "S06-M00037",
+    "product_name": "Dish Soap",
+    "unit_price_uah": "53.22",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000428",
+    "merchant_id": "S06-M00037",
+    "product_name": "Dish Soap",
+    "unit_price_uah": "80.59",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000429",
+    "merchant_id": "S06-M00037",
+    "product_name": "Wholegrain Bread",
+    "unit_price_uah": "65.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000430",
+    "merchant_id": "S06-M00038",
+    "product_name": "Thermometer",
+    "unit_price_uah": "66.01",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000431",
+    "merchant_id": "S06-M00038",
+    "product_name": "Toothpaste",
+    "unit_price_uah": "200.51",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000432",
+    "merchant_id": "S06-M00038",
+    "product_name": "Diapers",
+    "unit_price_uah": "99.94",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000433",
+    "merchant_id": "S06-M00038",
+    "product_name": "Toothpaste",
+    "unit_price_uah": "81.57",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000434",
+    "merchant_id": "S06-M00038",
+    "product_name": "Omega 3",
+    "unit_price_uah": "142.27",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000435",
+    "merchant_id": "S06-M00038",
+    "product_name": "Baby Shampoo",
+    "unit_price_uah": "150.84",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000436",
+    "merchant_id": "S06-M00038",
+    "product_name": "Baby Shampoo",
+    "unit_price_uah": "648.98",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000437",
+    "merchant_id": "S06-M00038",
+    "product_name": "Shampoo",
+    "unit_price_uah": "326.14",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000438",
+    "merchant_id": "S06-M00038",
+    "product_name": "Antiseptic",
+    "unit_price_uah": "376.86",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000439",
+    "merchant_id": "S06-M00038",
+    "product_name": "Toothpaste",
+    "unit_price_uah": "91.35",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000440",
+    "merchant_id": "S06-M00038",
+    "product_name": "Bandage Set",
+    "unit_price_uah": "75.85",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000441",
+    "merchant_id": "S06-M00038",
+    "product_name": "Antiseptic",
+    "unit_price_uah": "256.17",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000442",
+    "merchant_id": "S06-M00038",
+    "product_name": "Baby Shampoo",
+    "unit_price_uah": "275.44",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000443",
+    "merchant_id": "S06-M00038",
+    "product_name": "Baby Shampoo",
+    "unit_price_uah": "276.84",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000444",
+    "merchant_id": "S06-M00038",
+    "product_name": "Skin Cream",
+    "unit_price_uah": "230.15",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000445",
+    "merchant_id": "S06-M00039",
+    "product_name": "Chicken Bowl",
+    "unit_price_uah": "137.44",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000446",
+    "merchant_id": "S06-M00039",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "382.62",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000447",
+    "merchant_id": "S06-M00039",
+    "product_name": "Classic Burger",
+    "unit_price_uah": "287.17",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000448",
+    "merchant_id": "S06-M00039",
+    "product_name": "Brownie",
+    "unit_price_uah": "121.26",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000449",
+    "merchant_id": "S06-M00039",
+    "product_name": "California Roll",
+    "unit_price_uah": "453.41",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000450",
+    "merchant_id": "S06-M00039",
+    "product_name": "Veggie Pizza",
+    "unit_price_uah": "288.69",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000451",
+    "merchant_id": "S06-M00039",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "216.43",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000452",
+    "merchant_id": "S06-M00039",
+    "product_name": "Classic Burger",
+    "unit_price_uah": "290.04",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000453",
+    "merchant_id": "S06-M00039",
+    "product_name": "Chicken Bowl",
+    "unit_price_uah": "257.26",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000454",
+    "merchant_id": "S06-M00039",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "497.41",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000455",
+    "merchant_id": "S06-M00039",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "331.93",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000456",
+    "merchant_id": "S06-M00039",
+    "product_name": "Cheese Burger",
+    "unit_price_uah": "157.38",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000457",
+    "merchant_id": "S06-M00040",
+    "product_name": "Toy",
+    "unit_price_uah": "146.77",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000458",
+    "merchant_id": "S06-M00040",
+    "product_name": "Dental Care",
+    "unit_price_uah": "110.75",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000459",
+    "merchant_id": "S06-M00040",
+    "product_name": "Treats",
+    "unit_price_uah": "84.56",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000460",
+    "merchant_id": "S06-M00040",
+    "product_name": "Wet Food",
+    "unit_price_uah": "738.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000461",
+    "merchant_id": "S06-M00040",
+    "product_name": "Pet Bed",
+    "unit_price_uah": "145.28",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000462",
+    "merchant_id": "S06-M00040",
+    "product_name": "Leash",
+    "unit_price_uah": "267.82",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000463",
+    "merchant_id": "S06-M00040",
+    "product_name": "Dog Food",
+    "unit_price_uah": "230.08",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000464",
+    "merchant_id": "S06-M00040",
+    "product_name": "Leash",
+    "unit_price_uah": "220.65",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000465",
+    "merchant_id": "S06-M00040",
+    "product_name": "Wet Food",
+    "unit_price_uah": "352.10",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000466",
+    "merchant_id": "S06-M00040",
+    "product_name": "Wet Food",
+    "unit_price_uah": "198.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000467",
+    "merchant_id": "S06-M00040",
+    "product_name": "Collar",
+    "unit_price_uah": "170.95",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000468",
+    "merchant_id": "S06-M00040",
+    "product_name": "Dog Food",
+    "unit_price_uah": "476.38",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000469",
+    "merchant_id": "S06-M00040",
+    "product_name": "Dental Care",
+    "unit_price_uah": "301.51",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000470",
+    "merchant_id": "S06-M00040",
+    "product_name": "Dog Food",
+    "unit_price_uah": "176.28",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000471",
+    "merchant_id": "S06-M00040",
+    "product_name": "Paw Balm",
+    "unit_price_uah": "328.82",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000472",
+    "merchant_id": "S06-M00040",
+    "product_name": "Flea Care",
+    "unit_price_uah": "324.72",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000473",
+    "merchant_id": "S06-M00041",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "160.54",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000474",
+    "merchant_id": "S06-M00041",
+    "product_name": "Tiramisu",
+    "unit_price_uah": "122.41",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000475",
+    "merchant_id": "S06-M00041",
+    "product_name": "Chicken Pizza",
+    "unit_price_uah": "266.07",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000476",
+    "merchant_id": "S06-M00041",
+    "product_name": "Veggie Roll",
+    "unit_price_uah": "308.50",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000477",
+    "merchant_id": "S06-M00041",
+    "product_name": "Veggie Pizza",
+    "unit_price_uah": "375.23",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000478",
+    "merchant_id": "S06-M00041",
+    "product_name": "Cheesecake",
+    "unit_price_uah": "100.26",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000479",
+    "merchant_id": "S06-M00041",
+    "product_name": "Classic Burger",
+    "unit_price_uah": "315.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000480",
+    "merchant_id": "S06-M00041",
+    "product_name": "Apple Pie",
+    "unit_price_uah": "149.45",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000481",
+    "merchant_id": "S06-M00041",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "412.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000482",
+    "merchant_id": "S06-M00041",
+    "product_name": "Four Cheese",
+    "unit_price_uah": "213.83",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000483",
+    "merchant_id": "S06-M00041",
+    "product_name": "Veggie Pizza",
+    "unit_price_uah": "266.50",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000484",
+    "merchant_id": "S06-M00041",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "328.15",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000485",
+    "merchant_id": "S06-M00041",
+    "product_name": "Green Bowl",
+    "unit_price_uah": "171.35",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000486",
+    "merchant_id": "S06-M00041",
+    "product_name": "Salmon Roll",
+    "unit_price_uah": "434.43",
+    "is_active": false
+  },
+  {
+    "product_id": "S06-P000487",
+    "merchant_id": "S06-M00041",
+    "product_name": "Shrimp Set",
+    "unit_price_uah": "374.42",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000488",
+    "merchant_id": "S06-M00042",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "123.72",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000489",
+    "merchant_id": "S06-M00042",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "121.28",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000490",
+    "merchant_id": "S06-M00042",
+    "product_name": "Americano",
+    "unit_price_uah": "73.95",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000491",
+    "merchant_id": "S06-M00042",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "59.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000492",
+    "merchant_id": "S06-M00042",
+    "product_name": "Croissant",
+    "unit_price_uah": "141.84",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000493",
+    "merchant_id": "S06-M00042",
+    "product_name": "Danish",
+    "unit_price_uah": "66.59",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000494",
+    "merchant_id": "S06-M00042",
+    "product_name": "Sourdough",
+    "unit_price_uah": "37.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000495",
+    "merchant_id": "S06-M00042",
+    "product_name": "Cinnamon Roll",
+    "unit_price_uah": "99.23",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000496",
+    "merchant_id": "S06-M00042",
+    "product_name": "Cappuccino",
+    "unit_price_uah": "57.21",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000497",
+    "merchant_id": "S06-M00042",
+    "product_name": "Danish",
+    "unit_price_uah": "114.81",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000498",
+    "merchant_id": "S06-M00042",
+    "product_name": "Espresso",
+    "unit_price_uah": "57.18",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000499",
+    "merchant_id": "S06-M00042",
+    "product_name": "Muffin",
+    "unit_price_uah": "103.12",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000500",
+    "merchant_id": "S06-M00042",
+    "product_name": "Croissant",
+    "unit_price_uah": "104.05",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000501",
+    "merchant_id": "S06-M00042",
+    "product_name": "Muffin",
+    "unit_price_uah": "111.69",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000502",
+    "merchant_id": "S06-M00042",
+    "product_name": "Muffin",
+    "unit_price_uah": "73.54",
+    "is_active": true
+  },
+  {
+    "product_id": "S06-P000503",
+    "merchant_id": "S06-M00042",
+    "product_name": "Croissant",
+    "unit_price_uah": "71.32",
+    "is_active": false
+  }
+]

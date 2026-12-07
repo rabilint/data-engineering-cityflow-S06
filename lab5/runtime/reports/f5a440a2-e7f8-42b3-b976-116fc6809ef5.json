@@ -1,0 +1,91 @@
+{
+  "run_id": "f5a440a2-e7f8-42b3-b976-116fc6809ef5",
+  "student_id": "S06",
+  "scope": "project",
+  "dry_run": false,
+  "contract_version": "cityflow_v1",
+  "reference_time": "2026-09-08T08:00:00Z",
+  "status": "BLOCKED",
+  "block_reasons": [
+    "Missing export file: core_customers.json",
+    "Missing export file: core_merchants.json",
+    "Missing export file: core_products.json",
+    "Missing export file: core_orders.json",
+    "Missing export file: core_order_items.json",
+    "Missing export file: api_orders.json",
+    "Missing export file: events.json"
+  ],
+  "summary": {
+    "orders": {
+      "input": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "duplicate": 0
+    },
+    "order_items": {
+      "input": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "duplicate": 0
+    },
+    "delivery_events": {
+      "input": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "duplicate": 0
+    }
+  },
+  "rule_results": {
+    "Q01": {
+      "severity": "BLOCK",
+      "failed_count": 7,
+      "details": null
+    },
+    "Q02": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q03": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q04": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q05": {
+      "severity": "DUPLICATE",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q06": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q07": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q08": {
+      "severity": "REJECT",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q09": {
+      "severity": "WARN",
+      "failed_count": 0,
+      "details": null
+    },
+    "Q10": {
+      "severity": "WARN",
+      "failed_count": 0,
+      "details": null
+    }
+  },
+  "report_path": "lab5\\runtime\\reports\\f5a440a2-e7f8-42b3-b976-116fc6809ef5.json"
+}

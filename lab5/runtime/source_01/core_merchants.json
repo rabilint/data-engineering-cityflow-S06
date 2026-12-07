@@ -1,0 +1,254 @@
+[
+  {
+    "merchant_id": "S06-M00001",
+    "merchant_name": "Family Point 01",
+    "city": "Odesa",
+    "opened_at": "2024-05-17T13:01:55.569007+03:00"
+  },
+  {
+    "merchant_id": "S06-M00002",
+    "merchant_name": "Fresh Place 02",
+    "city": "Lviv",
+    "opened_at": "2020-08-25T02:26:08.474721+03:00"
+  },
+  {
+    "merchant_id": "S06-M00003",
+    "merchant_name": "Morning Bakery 03",
+    "city": "Kyiv",
+    "opened_at": "2019-09-26T15:36:44.017857+03:00"
+  },
+  {
+    "merchant_id": "S06-M00004",
+    "merchant_name": "Daily Express 04",
+    "city": "Lviv",
+    "opened_at": "2022-01-23T22:07:17.709382+02:00"
+  },
+  {
+    "merchant_id": "S06-M00005",
+    "merchant_name": "Craft Point 05",
+    "city": "Kharkiv",
+    "opened_at": "2020-09-25T05:51:01.583987+03:00"
+  },
+  {
+    "merchant_id": "S06-M00006",
+    "merchant_name": "Good Foods 06",
+    "city": "Kyiv",
+    "opened_at": "2020-05-13T10:36:44.050140+03:00"
+  },
+  {
+    "merchant_id": "S06-M00007",
+    "merchant_name": "Daily Grocer 07",
+    "city": "Kyiv",
+    "opened_at": "2020-01-19T17:30:38.791823+02:00"
+  },
+  {
+    "merchant_id": "S06-M00008",
+    "merchant_name": "Fresh Place 08",
+    "city": "Lviv",
+    "opened_at": "2021-11-04T18:54:00.124176+02:00"
+  },
+  {
+    "merchant_id": "S06-M00009",
+    "merchant_name": "Daily Shop 09",
+    "city": "Kharkiv",
+    "opened_at": "2021-04-18T01:55:58.384561+03:00"
+  },
+  {
+    "merchant_id": "S06-M00010",
+    "merchant_name": "Daily Market 10",
+    "city": "Dnipro",
+    "opened_at": "2025-07-29T13:54:44.349268+03:00"
+  },
+  {
+    "merchant_id": "S06-M00011",
+    "merchant_name": "Craft Place 11",
+    "city": "Kyiv",
+    "opened_at": "2024-06-06T07:40:22.893061+03:00"
+  },
+  {
+    "merchant_id": "S06-M00012",
+    "merchant_name": "Fresh Market 12",
+    "city": "Lviv",
+    "opened_at": "2025-05-11T15:30:11.612916+03:00"
+  },
+  {
+    "merchant_id": "S06-M00013",
+    "merchant_name": "Express Stop 13",
+    "city": "Lviv",
+    "opened_at": "2019-10-12T08:03:34.509286+03:00"
+  },
+  {
+    "merchant_id": "S06-M00014",
+    "merchant_name": "Good Pet Store 14",
+    "city": "Kharkiv",
+    "opened_at": "2020-08-18T01:40:42.146777+03:00"
+  },
+  {
+    "merchant_id": "S06-M00015",
+    "merchant_name": "Fresh Place 15",
+    "city": "Kyiv",
+    "opened_at": "2020-01-30T21:10:43.491234+02:00"
+  },
+  {
+    "merchant_id": "S06-M00016",
+    "merchant_name": "City Health 16",
+    "city": "Odesa",
+    "opened_at": "2020-05-29T05:29:14.882531+03:00"
+  },
+  {
+    "merchant_id": "S06-M00017",
+    "merchant_name": "Happy Pet Store 17",
+    "city": "Odesa",
+    "opened_at": "2023-09-05T17:52:46.152600+03:00"
+  },
+  {
+    "merchant_id": "S06-M00018",
+    "merchant_name": "Golden Bistro 18",
+    "city": "Kyiv",
+    "opened_at": "2022-08-30T16:52:32.715821+03:00"
+  },
+  {
+    "merchant_id": "S06-M00019",
+    "merchant_name": "Family Point 19",
+    "city": "Kyiv",
+    "opened_at": "2022-12-21T11:32:03.082625+02:00"
+  },
+  {
+    "merchant_id": "S06-M00020",
+    "merchant_name": "Street Point 20",
+    "city": "Lviv",
+    "opened_at": "2020-05-07T13:35:10.691939+03:00"
+  },
+  {
+    "merchant_id": "S06-M00021",
+    "merchant_name": "Daily Market 21",
+    "city": "Lviv",
+    "opened_at": "2019-12-26T14:47:27.572528+02:00"
+  },
+  {
+    "merchant_id": "S06-M00022",
+    "merchant_name": "Good Basket 22",
+    "city": "Kyiv",
+    "opened_at": "2024-05-11T18:41:14.286437+03:00"
+  },
+  {
+    "merchant_id": "S06-M00023",
+    "merchant_name": "Happy Paws 23",
+    "city": "Lviv",
+    "opened_at": "2019-10-24T06:27:08.665709+03:00"
+  },
+  {
+    "merchant_id": "S06-M00024",
+    "merchant_name": "Fresh Basket 24",
+    "city": "Lviv",
+    "opened_at": "2021-11-17T00:25:48.722052+02:00"
+  },
+  {
+    "merchant_id": "S06-M00025",
+    "merchant_name": "Local Bakery 25",
+    "city": "Odesa",
+    "opened_at": "2024-04-02T02:19:34.358441+03:00"
+  },
+  {
+    "merchant_id": "S06-M00026",
+    "merchant_name": "Fresh Table 26",
+    "city": "Kharkiv",
+    "opened_at": "2024-11-18T07:37:36.747281+02:00"
+  },
+  {
+    "merchant_id": "S06-M00027",
+    "merchant_name": "Family Foods 27",
+    "city": "Dnipro",
+    "opened_at": "2023-07-12T07:02:47.272004+03:00"
+  },
+  {
+    "merchant_id": "S06-M00028",
+    "merchant_name": "Express Express 28",
+    "city": "Lviv",
+    "opened_at": "2022-10-17T19:59:25.287807+03:00"
+  },
+  {
+    "merchant_id": "S06-M00029",
+    "merchant_name": "City Stop 29",
+    "city": "Kyiv",
+    "opened_at": "2020-03-21T22:49:46.027664+02:00"
+  },
+  {
+    "merchant_id": "S06-M00030",
+    "merchant_name": "Craft Bakery 30",
+    "city": "Dnipro",
+    "opened_at": "2024-04-01T05:48:27.384769+03:00"
+  },
+  {
+    "merchant_id": "S06-M00031",
+    "merchant_name": "Craft Kitchen 31",
+    "city": "Lviv",
+    "opened_at": "2021-11-03T16:53:02.710334+02:00"
+  },
+  {
+    "merchant_id": "S06-M00032",
+    "merchant_name": "Daily Stop 32",
+    "city": "Kyiv",
+    "opened_at": "2023-03-29T12:46:00.037181+03:00"
+  },
+  {
+    "merchant_id": "S06-M00033",
+    "merchant_name": "Fresh Grocer 33",
+    "city": "Odesa",
+    "opened_at": "2025-01-08T09:02:31.753822+02:00"
+  },
+  {
+    "merchant_id": "S06-M00034",
+    "merchant_name": "Craft Table 34",
+    "city": "Dnipro",
+    "opened_at": "2022-09-17T04:31:51.675410+03:00"
+  },
+  {
+    "merchant_id": "S06-M00035",
+    "merchant_name": "Family Care 35",
+    "city": "Kyiv",
+    "opened_at": "2020-11-04T00:00:44.019967+02:00"
+  },
+  {
+    "merchant_id": "S06-M00036",
+    "merchant_name": "Local Point 36",
+    "city": "Odesa",
+    "opened_at": "2022-07-21T13:28:12.443446+03:00"
+  },
+  {
+    "merchant_id": "S06-M00037",
+    "merchant_name": "Daily Foods 37",
+    "city": "Lviv",
+    "opened_at": "2020-06-22T12:37:46.228727+03:00"
+  },
+  {
+    "merchant_id": "S06-M00038",
+    "merchant_name": "Family Care 38",
+    "city": "Odesa",
+    "opened_at": "2023-05-06T22:34:43.610082+03:00"
+  },
+  {
+    "merchant_id": "S06-M00039",
+    "merchant_name": "Golden Table 39",
+    "city": "Kyiv",
+    "opened_at": "2022-05-27T16:27:51.554972+03:00"
+  },
+  {
+    "merchant_id": "S06-M00040",
+    "merchant_name": "Happy Paws 40",
+    "city": "Kyiv",
+    "opened_at": "2023-09-03T15:35:17.537091+03:00"
+  },
+  {
+    "merchant_id": "S06-M00041",
+    "merchant_name": "Craft Kitchen 41",
+    "city": "Lviv",
+    "opened_at": "2023-02-12T00:54:47.569735+02:00"
+  },
+  {
+    "merchant_id": "S06-M00042",
+    "merchant_name": "Golden Oven 42",
+    "city": "Lviv",
+    "opened_at": "2020-12-19T07:29:00.054274+02:00"
+  }
+]
