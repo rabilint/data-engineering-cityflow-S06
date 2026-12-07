@@ -13,3 +13,10 @@ __pycache__/
 *.py[cod]
 дан?/ 
 дан?/ 
+
+# Lab07
+.venv-dbt/
+dbt/profiles.yml
+dbt/target/
+dbt/logs/
+logs/

@@ -1,0 +1,100 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Staging view over fact_orders (dwh.fact_orders in dev, lab07_check.fact_orders in check)."
+  - name: stg_items
+    description: "Staging view over dwh.fact_order_items."
+    columns:
+      - name: order_item_id
+        data_tests:
+          - not_null
+          - unique
+      - name: product_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: source('warehouse', 'dim_product')
+                field: product_key
+      - name: order_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('int_orders')
+                field: order_id
+  - name: stg_events
+    description: "Staging view over validated.delivery_events."
+
+  - name: int_orders
+    description: "Incremental order fact table using delete+insert strategy and warehouse_modified_at watermark."
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+      - name: currency
+        data_tests:
+          - accepted_values:
+              name: valid_int_orders_currency
+              arguments:
+                values: ['UAH', 'EUR', 'USD']
+      - name: customer_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: source('warehouse', 'dim_customer')
+                field: customer_key
+      - name: merchant_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: source('warehouse', 'dim_merchant')
+                field: merchant_key
+      - name: date_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: source('warehouse', 'dim_date')
+                field: date_key
+
+  - name: int_items_by_order
+    description: "Order-level aggregation of known item quantities (1 row per order_id with items)."
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_delivery_times
+    description: "Delivery duration calculation per delivery_id from courier_picked_up to delivered."
+    columns:
+      - name: delivery_id
+        data_tests:
+          - not_null
+          - unique
+      - name: order_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('int_orders')
+                field: order_id
+
+  - name: mart_orders_daily
+    description: "Daily delivered orders mart. Grain: report_date (Europe/Kyiv) x merchant_key x currency."
+    columns:
+      - name: report_date
+        data_tests: [not_null]
+      - name: merchant_key
+        data_tests: [not_null]
+      - name: currency
+        data_tests: [not_null]
+
+  - name: mart_delivery_daily
+    description: "Daily delivery duration mart (all order statuses). Grain: report_date (Europe/Kyiv) x merchant_key x currency."
+    columns:
+      - name: report_date
+        data_tests: [not_null]
+      - name: merchant_key
+        data_tests: [not_null]
+      - name: currency
+        data_tests: [not_null]
